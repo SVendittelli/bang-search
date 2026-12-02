@@ -101,13 +101,13 @@ export const bangs = [
     "d": "admin.starlingbank.com",
     "s": "Prod Engineering Portal",
     "t": "ep",
-    "u": "https://demo-engineering.possiblefs.com/{{{s}}}"
+    "u": "https://engineering-admin.starlingbank.com/{{{s}}}"
   },
   {
     "d": "admin.starlingbank.com",
     "s": "Prod Engineering Portal",
     "t": "pep",
-    "u": "https://demo-engineering.possiblefs.com/{{{s}}}"
+    "u": "https://engineering-admin.starlingbank.com/{{{s}}}"
   },
   {
     "d": "www.amazon.co.uk",

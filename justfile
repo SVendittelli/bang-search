@@ -17,7 +17,7 @@ dev:
 
 # Update bangs from DuckDuckGo
 update-bangs:
-    node scripts/update-bangs.mjs
+    NODE_OPTIONS=--use-system-ca node scripts/update-bangs.mjs
 
 # Update the service worker cache file list
 update-sw-cache:

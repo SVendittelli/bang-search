@@ -84,7 +84,7 @@ export const customBangs = [
     d: "admin.starlingbank.com",
     s: "Prod Engineering Portal",
     t: ["ep", "pep"],
-    u: "https://demo-engineering.possiblefs.com/{{{s}}}",
+    u: "https://engineering-admin.starlingbank.com/{{{s}}}",
   },
   // Use UK amazon
   {
