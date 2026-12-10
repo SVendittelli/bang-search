@@ -243,7 +243,7 @@ for (const from of currencies) {
       d: "www.xe.com",
       s: "XE",
       t: `${from.toLocaleLowerCase()}2${to.toLocaleLowerCase()}`,
-      u: `http://www.xe.com/en-gb/currencyconverter/convert/?From=${from}&To=${to}&Amount={{{s}}}`,
+      u: `https://www.xe.com/en-gb/currencyconverter/convert/?From=${from}&To=${to}&Amount={{{s}}}`,
     });
   }
 }

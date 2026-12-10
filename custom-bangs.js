@@ -26,10 +26,10 @@ export const customBangs = [
     u: "https://www.google.co.uk/search?q={{{s}}}+-ai",
   },
   {
-    d: "maps.google.co.uk",
+    d: "www.google.co.uk/maps",
     s: "Google Maps",
     t: ["m", "gm", "maps"],
-    u: "https://maps.google.co.uk/maps?q={{{s}}}",
+    u: "https://www.google.co.uk/maps?q={{{s}}}",
   },
   // Work
   {
@@ -103,7 +103,7 @@ export const customBangs = [
     d: "www.audible.co.uk",
     s: "Audible UK",
     t: ["au", "audible"],
-    u: "http://www.audible.co.uk/search/?advsearchKeywords={{{s}}}&filterby=field-keywords&x=0&y=0",
+    u: "https://www.audible.co.uk/search/?advsearchKeywords={{{s}}}&filterby=field-keywords&x=0&y=0",
   },
   // Use UK justwatch
   {
@@ -209,7 +209,7 @@ export const customBangs = [
     d: "www.legislation.gov.uk",
     s: "UK Legislation (Official Archive)",
     t: ["law", "laws"],
-    u: "http://www.legislation.gov.uk/all?title={{{s}}}",
+    u: "https://www.legislation.gov.uk/all?title={{{s}}}",
   },
   {
     d: "www.rbwm.gov.uk",
