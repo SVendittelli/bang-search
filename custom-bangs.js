@@ -245,6 +245,31 @@ export const customBangs = [
     t: ["vint", "vinted"],
     u: "https://www.vinted.co.uk/catalog?search_text={{{s}}}",
   },
+  // WeTrakr
+  {
+    d: "wetrakr.com",
+    s: "WeTrakr",
+    t: ["wt", "wetrakr"],
+    u: "https://wetrakr.com/search?q={{{s}}}",
+  },
+  {
+    d: "wetrakr.com",
+    s: "WeTrakr Movies",
+    t: ["wtm", "wetrakrmovies"],
+    u: "https://wetrakr.com/search/movies?q={{{s}}}",
+  },
+  {
+    d: "wetrakr.com",
+    s: "WeTrakr Shows",
+    t: ["wts", "wetrakrshows"],
+    u: "https://wetrakr.com/search/shows?q={{{s}}}",
+  },
+  {
+    d: "wetrakr.com",
+    s: "WeTrakr People",
+    t: ["wtp", "wetrakrpeople"],
+    u: "https://wetrakr.com/search/people?q={{{s}}}",
+  },
   // Hardcover
   {
     d: "hardcover.app",

@@ -356,6 +356,54 @@ export const bangs = [
     "u": "https://www.vinted.co.uk/catalog?search_text={{{s}}}"
   },
   {
+    "d": "wetrakr.com",
+    "s": "WeTrakr",
+    "t": "wt",
+    "u": "https://wetrakr.com/search?q={{{s}}}"
+  },
+  {
+    "d": "wetrakr.com",
+    "s": "WeTrakr",
+    "t": "wetrakr",
+    "u": "https://wetrakr.com/search?q={{{s}}}"
+  },
+  {
+    "d": "wetrakr.com",
+    "s": "WeTrakr Movies",
+    "t": "wtm",
+    "u": "https://wetrakr.com/search/movies?q={{{s}}}"
+  },
+  {
+    "d": "wetrakr.com",
+    "s": "WeTrakr Movies",
+    "t": "wetrakrmovies",
+    "u": "https://wetrakr.com/search/movies?q={{{s}}}"
+  },
+  {
+    "d": "wetrakr.com",
+    "s": "WeTrakr Shows",
+    "t": "wts",
+    "u": "https://wetrakr.com/search/shows?q={{{s}}}"
+  },
+  {
+    "d": "wetrakr.com",
+    "s": "WeTrakr Shows",
+    "t": "wetrakrshows",
+    "u": "https://wetrakr.com/search/shows?q={{{s}}}"
+  },
+  {
+    "d": "wetrakr.com",
+    "s": "WeTrakr People",
+    "t": "wtp",
+    "u": "https://wetrakr.com/search/people?q={{{s}}}"
+  },
+  {
+    "d": "wetrakr.com",
+    "s": "WeTrakr People",
+    "t": "wetrakrpeople",
+    "u": "https://wetrakr.com/search/people?q={{{s}}}"
+  },
+  {
     "d": "hardcover.app",
     "s": "Hardcover",
     "t": "hardcover",
@@ -78626,12 +78674,6 @@ export const bangs = [
     "u": "http://whatthefuckshouldilistentorightnow.com/artist.php?artist={{{s}}}"
   },
   {
-    "d": "en.m.wiktionary.org",
-    "s": "Wiktionary Mobile",
-    "t": "wtm",
-    "u": "https://en.m.wiktionary.org/wiki/{{{s}}}"
-  },
-  {
     "d": "nl.wiktionary.org",
     "s": "WikiWoordenboek",
     "t": "wtnl",
@@ -78720,12 +78762,6 @@ export const bangs = [
     "s": "Wiktionary tiếng Việt",
     "t": "wtvi",
     "u": "https://vi.wiktionary.org/w/index.php?search={{{s}}}"
-  },
-  {
-    "d": "en.wiktionary.org",
-    "s": "Wiktionary",
-    "t": "wt",
-    "u": "https://en.wiktionary.org/w/index.php?search={{{s}}}&title=Special%3ASearch&go=Go"
   },
   {
     "d": "wiki.warthunder.com",
