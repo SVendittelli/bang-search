@@ -26771,7 +26771,7 @@ export const bangs = [
     "d": "www.google.de",
     "s": "Google DE",
     "t": "gde",
-    "u": "http://www.google.de/search?source=hp&q={{{s}}}&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+    "u": "https://www.google.de/search?source=hp&q={{{s}}}&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "d": "www.google.de",
@@ -27431,7 +27431,7 @@ export const bangs = [
     "d": "www.google.fr",
     "s": "Google FR",
     "t": "gfr",
-    "u": "http://www.google.fr/search?source=hp&q={{{s}}}&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+    "u": "https://www.google.fr/search?source=hp&q={{{s}}}&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "d": "www.gurufocus.com",
@@ -27824,10 +27824,10 @@ export const bangs = [
     "u": "http://gigaom.com/?s={{{s}}}"
   },
   {
-    "d": "google.com",
+    "d": "www.google.com",
     "s": "Google Images",
     "t": "gi",
-    "u": "https://google.com/search?tbm=isch&q={{{s}}}&tbs=imgo:1"
+    "u": "https://www.google.com/search?q={{{s}}}&tbs=imgo:1&udm=2"
   },
   {
     "d": "www.gesetze-im-internet.de",
@@ -28304,10 +28304,10 @@ export const bangs = [
     "u": "https://www.google.com/maps?q={{{s}}}"
   },
   {
-    "d": "maps.google.com",
+    "d": "www.google.com",
     "s": "Google Maps",
     "t": "gmaps",
-    "u": "http://maps.google.com/maps?q={{{s}}}"
+    "u": "https://www.google.com/maps?q={{{s}}}"
   },
   {
     "d": "search.gmarket.co.kr",
@@ -33242,10 +33242,10 @@ export const bangs = [
     "u": "https://www.homehardware.ca/search?query={{{s}}}"
   },
   {
-    "d": "www.haskell.org",
+    "d": "hoogle.haskell.org",
     "s": "Hoogle",
     "t": "h",
-    "u": "http://www.haskell.org/hoogle/?hoogle={{{s}}}"
+    "u": "https://hoogle.haskell.org/?hoogle={{{s}}}"
   },
   {
     "d": "translate.google.com",
@@ -43442,10 +43442,10 @@ export const bangs = [
     "u": "https://mapfan.com/map/words/{{{s}}}/spots"
   },
   {
-    "d": "maps.google.com",
+    "d": "www.google.com",
     "s": "Google Maps",
     "t": "map",
-    "u": "http://maps.google.com/maps?q={{{s}}}"
+    "u": "https://www.google.com/maps?q={{{s}}}"
   },
   {
     "d": "www.mapion.co.jp",
@@ -71240,10 +71240,10 @@ export const bangs = [
     "u": "https://www.thewanderingrv.com/search/{{{s}}}"
   },
   {
-    "d": "twitter.com",
+    "d": "x.com",
     "s": "Twitter",
     "t": "tw",
-    "u": "https://twitter.com/search?q={{{s}}}"
+    "u": "https://x.com/search?q={{{s}}}"
   },
   {
     "d": "twitter.com",
@@ -75485,7 +75485,7 @@ export const bangs = [
     "d": "en.wikipedia.org",
     "s": "Wikipedia (EN)",
     "t": "wen",
-    "u": "http://en.wikipedia.org/wiki/Special:Search?search={{{s}}}&go=Go"
+    "u": "https://en.wikipedia.org/wiki/Special:Search?search={{{s}}}&go=Go"
   },
   {
     "d": "eo.wikipedia.org",
@@ -75689,7 +75689,7 @@ export const bangs = [
     "d": "fr.wikipedia.org",
     "s": "Wikipedia (FR)",
     "t": "wfr",
-    "u": "http://fr.wikipedia.org/wiki/Special:Search?search={{{s}}}&go=Go"
+    "u": "https://fr.wikipedia.org/wiki/Special:Search?search={{{s}}}&go=Go"
   },
   {
     "d": "warframe.market",
@@ -76349,7 +76349,7 @@ export const bangs = [
     "d": "en.wikipedia.org",
     "s": "Wikipedia",
     "t": "wikipedia",
-    "u": "http://en.wikipedia.org/wiki/Special:Search?search={{{s}}}&go=Go"
+    "u": "https://en.wikipedia.org/wiki/Special:Search?search={{{s}}}&go=Go"
   },
   {
     "d": "wikipediocracy.com",
@@ -76589,7 +76589,7 @@ export const bangs = [
     "d": "en.wikipedia.org",
     "s": "Wikipedia",
     "t": "wiki",
-    "u": "http://en.wikipedia.org/wiki/Special:Search?search={{{s}}}&go=Go"
+    "u": "https://en.wikipedia.org/wiki/Special:Search?search={{{s}}}&go=Go"
   },
   {
     "d": "wiki.zimbra.com",
@@ -76721,7 +76721,7 @@ export const bangs = [
     "d": "en.wiktionary.org",
     "s": "Wiktionary",
     "t": "wikt",
-    "u": "http://en.wiktionary.org/wiki/Special:Search?search={{{s}}}&go=Define"
+    "u": "https://en.wiktionary.org/wiki/Special:Search?search={{{s}}}&go=Define"
   },
   {
     "d": "www.onlinelibrary.wiley.com",
