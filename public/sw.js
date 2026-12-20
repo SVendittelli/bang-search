@@ -1,7 +1,7 @@
 // Service Worker for Bang Search PWA
 // Provides offline functionality and fast loading
 
-const CACHE_NAME = "bang-search-8a46268";
+const CACHE_NAME = "bang-search-6224ad8";
 const urlsToCache = [
   "/",
   "/bang.js",

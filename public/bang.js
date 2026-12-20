@@ -447,7 +447,7 @@ export const bangs = [
   },
   {
     "d": "www.101domain.com",
-    "s": "101 Domain",
+    "s": "101domain",
     "t": "101",
     "u": "http://www.101domain.com/domain-availability-search.htm?q={{{s}}}&sa.x=0&sa.y=0"
   },
@@ -897,7 +897,7 @@ export const bangs = [
   },
   {
     "d": "boards.4chan.org",
-    "s": "4chan /b/ board",
+    "s": "4chan /b/",
     "t": "4chrandom",
     "u": "https://boards.4chan.org/b/catalog#s={{{s}}}"
   },
@@ -1047,7 +1047,7 @@ export const bangs = [
   },
   {
     "d": "www.gta5-mods.com",
-    "s": "GTA 5 Mods",
+    "s": "GTA5-Mods",
     "t": "5mods",
     "u": "https://www.gta5-mods.com/search/{{{s}}}"
   },
@@ -1221,7 +1221,7 @@ export const bangs = [
   },
   {
     "d": "alternativeto.net",
-    "s": "AlternativeTo.net",
+    "s": "AlternativeTo",
     "t": "a2",
     "u": "http://alternativeto.net/browse/search/?q={{{s}}}&ignoreExactMatch=true"
   },
@@ -1329,7 +1329,7 @@ export const bangs = [
   },
   {
     "d": "www.amazon.com.au",
-    "s": "Amazon Australia",
+    "s": "Amazon.com.au",
     "t": "aau",
     "u": "https://www.amazon.com.au/s?k={{{s}}}"
   },
@@ -1509,7 +1509,7 @@ export const bangs = [
   },
   {
     "d": "www.abretelibro.com",
-    "s": "Ábretelibro",
+    "s": "Ábrete libro",
     "t": "abretelibro",
     "u": "http://www.abretelibro.com/foro/search.php?keywords={{{s}}}&sf=titleonly"
   },
@@ -1809,7 +1809,7 @@ export const bangs = [
   },
   {
     "d": "developer.apple.com",
-    "s": "Apple Developer Center",
+    "s": "Apple Developer",
     "t": "adc",
     "u": "https://developer.apple.com/search/index.php?q={{{s}}}"
   },
@@ -1989,13 +1989,13 @@ export const bangs = [
   },
   {
     "d": "ui.adsabs.harvard.edu",
-    "s": "ADS bumblebee",
+    "s": "NASA ADS",
     "t": "ads",
     "u": "https://ui.adsabs.harvard.edu/#search/q={{{s}}}"
   },
   {
     "d": "ui.adsabs.harvard.edu",
-    "s": "Nasa ADS Beta",
+    "s": "NASA ADS",
     "t": "adsbeta",
     "u": "https://ui.adsabs.harvard.edu/#search/q={{{s}}}"
   },
@@ -2067,7 +2067,7 @@ export const bangs = [
   },
   {
     "d": "www.aliexpress.com",
-    "s": "aliexpress.com",
+    "s": "AliExpress",
     "t": "ae",
     "u": "https://www.aliexpress.com/wholesale?SearchText={{{s}}}"
   },
@@ -2109,7 +2109,7 @@ export const bangs = [
   },
   {
     "d": "www.amazon.es",
-    "s": "Amazon ES",
+    "s": "Amazon.es",
     "t": "a.es",
     "u": "https://www.amazon.es/s?k={{{s}}}"
   },
@@ -2235,13 +2235,13 @@ export const bangs = [
   },
   {
     "d": "www.amazon.de",
-    "s": "Amazon Germany",
+    "s": "Amazon.de",
     "t": "age",
     "u": "https://www.amazon.de/s?k={{{s}}}"
   },
   {
     "d": "www.amazon.de",
-    "s": "Amazon Germany",
+    "s": "Amazon.de",
     "t": "ager",
     "u": "https://www.amazon.de/s?k={{{s}}}"
   },
@@ -2349,7 +2349,7 @@ export const bangs = [
   },
   {
     "d": "aidenpromotions.com",
-    "s": "Aiden Promtions",
+    "s": "Aiden Promotions (Phones)",
     "t": "aiden",
     "u": "https://aidenpromotions.com/blog/?s=phones {{{s}}}"
   },
@@ -2499,7 +2499,7 @@ export const bangs = [
   },
   {
     "d": "www.amazon.it",
-    "s": "Amazon IT",
+    "s": "Amazon.it",
     "t": "a.it",
     "u": "https://www.amazon.it/s?k={{{s}}}"
   },
@@ -2535,7 +2535,7 @@ export const bangs = [
   },
   {
     "d": "www.amazon.co.jp",
-    "s": "http://amazon.co.jp",
+    "s": "Amazon.co.jp",
     "t": "aj",
     "u": "https://www.amazon.co.jp/s?k={{{s}}}"
   },
@@ -2649,7 +2649,7 @@ export const bangs = [
   },
   {
     "d": "www.ah.nl",
-    "s": "Albert Hein",
+    "s": "Albert Heijn",
     "t": "alberthein",
     "u": "http://www.ah.nl/zoeken?rq={{{s}}}"
   },
@@ -2691,7 +2691,7 @@ export const bangs = [
   },
   {
     "d": "eow.alc.co.jp",
-    "s": "Alc Japanese English Dictionary",
+    "s": "英辞郎 on the WEB (ALC)",
     "t": "alc",
     "u": "http://eow.alc.co.jp/search?q={{{s}}}"
   },
@@ -2763,7 +2763,7 @@ export const bangs = [
   },
   {
     "d": "www.aliexpress.com",
-    "s": "Aliexpress",
+    "s": "AliExpress",
     "t": "ali",
     "u": "https://www.aliexpress.com/wholesale?SearchText={{{s}}}"
   },
@@ -2937,7 +2937,7 @@ export const bangs = [
   },
   {
     "d": "www.allmusic.com",
-    "s": "All Music",
+    "s": "AllMusic",
     "t": "allmus",
     "u": "https://www.allmusic.com/search/all/{{{s}}}"
   },
@@ -2955,7 +2955,7 @@ export const bangs = [
   },
   {
     "d": "www.allocine.fr",
-    "s": "Allocine.com",
+    "s": "Allociné",
     "t": "allocine",
     "u": "http://www.allocine.fr/recherche/?q={{{s}}}"
   },
@@ -2985,13 +2985,13 @@ export const bangs = [
   },
   {
     "d": "www.almaany.com",
-    "s": "almaany",
+    "s": "Almaany Arabic-Arabic",
     "t": "almaanyar",
     "u": "http://www.almaany.com/ar/dict/ar-ar/{{{s}}}"
   },
   {
     "d": "www.almaany.com",
-    "s": "Almaany",
+    "s": "Almaany Arabic-English",
     "t": "almaanyen",
     "u": "http://www.almaany.com/ar/dict/ar-en/{{{s}}}/"
   },
@@ -3069,13 +3069,13 @@ export const bangs = [
   },
   {
     "d": "alternativeto.net",
-    "s": "AlternativeTo.net",
+    "s": "AlternativeTo",
     "t": "alternative",
     "u": "http://alternativeto.net/searchresult.aspx?search={{{s}}}"
   },
   {
     "d": "alternativeto.net",
-    "s": "alternativeto.net",
+    "s": "AlternativeTo",
     "t": "alternativeto",
     "u": "http://alternativeto.net/browse/search?q={{{s}}}"
   },
@@ -3099,7 +3099,7 @@ export const bangs = [
   },
   {
     "d": "alternativeto.net",
-    "s": "Alternative To",
+    "s": "AlternativeTo",
     "t": "alto",
     "u": "http://alternativeto.net/browse/search?q={{{s}}} "
   },
@@ -3147,7 +3147,7 @@ export const bangs = [
   },
   {
     "d": "www.amazon.de",
-    "s": "Amazon Deutschland",
+    "s": "Amazon.de",
     "t": "ama",
     "u": "https://www.amazon.de/s?k={{{s}}}"
   },
@@ -3357,7 +3357,7 @@ export const bangs = [
   },
   {
     "d": "americastestkitchen.com",
-    "s": "AmericasTestKitchen",
+    "s": "America's Test Kitchen",
     "t": "americastestkitchen",
     "u": "http://americastestkitchen.com/search?q={{{s}}}"
   },
@@ -3423,7 +3423,7 @@ export const bangs = [
   },
   {
     "d": "haveibeenpwned.com",
-    "s": "Have I Been Pwned?",
+    "s": "Have I Been Pwned",
     "t": "amipwned",
     "u": "https://haveibeenpwned.com/account/{{{s}}}"
   },
@@ -3507,7 +3507,7 @@ export const bangs = [
   },
   {
     "d": "www.amp-what.com",
-    "s": "&what;",
+    "s": "Amp What",
     "t": "ampwhat",
     "u": "http://www.amp-what.com/unicode/search/{{{s}}}"
   },
@@ -3579,7 +3579,7 @@ export const bangs = [
   },
   {
     "d": "www.amazon.com",
-    "s": "Amazon",
+    "s": "Amazon.com",
     "t": "amz",
     "u": "https://www.amazon.com/s?k={{{s}}}"
   },
@@ -3609,7 +3609,7 @@ export const bangs = [
   },
   {
     "d": "anaconda.org",
-    "s": "Anaconda Cloud",
+    "s": "Anaconda.org",
     "t": "anaconda",
     "u": "https://anaconda.org/search?q={{{s}}}"
   },
@@ -3747,7 +3747,7 @@ export const bangs = [
   },
   {
     "d": "www.rigvedawiki.net",
-    "s": "Angelhalo Wiki",
+    "s": "Rigveda Wiki",
     "t": "angelhalowiki",
     "u": "http://www.rigvedawiki.net/r1/wiki.php/{{{s}}}"
   },
@@ -3777,7 +3777,7 @@ export const bangs = [
   },
   {
     "d": "angular.io",
-    "s": "Angular.io",
+    "s": "Angular",
     "t": "angular",
     "u": "https://angular.io/api?query={{{s}}}"
   },
@@ -3825,7 +3825,7 @@ export const bangs = [
   },
   {
     "d": "anilist.co",
-    "s": "anilist.co",
+    "s": "AniList",
     "t": "anilist",
     "u": "https://anilist.co/search/anime?sort=SEARCH_MATCH&search={{{s}}}"
   },
@@ -3867,7 +3867,7 @@ export const bangs = [
   },
   {
     "d": "www.anime-planet.com",
-    "s": "Anime Planet",
+    "s": "Anime-Planet",
     "t": "anime-planet",
     "u": "http://www.anime-planet.com/anime/all?name={{{s}}}"
   },
@@ -4149,7 +4149,7 @@ export const bangs = [
   },
   {
     "d": "www.archlinux.org",
-    "s": "ArchLinux Packages",
+    "s": "Arch Linux Packages",
     "t": "apackages",
     "u": "http://www.archlinux.org/packages/?sort=&q={{{s}}}&maintainer=&last_update=&flagged=&limit=50"
   },
@@ -4179,7 +4179,7 @@ export const bangs = [
   },
   {
     "d": "www.archlinux.org",
-    "s": "Archlinux packages",
+    "s": "Arch Linux Packages",
     "t": "apck",
     "u": "https://www.archlinux.org/packages/?sort=&q={{{s}}}&maintainer=&last_update=&flagged=&limit=50"
   },
@@ -4263,7 +4263,7 @@ export const bangs = [
   },
   {
     "d": "archlinux.org",
-    "s": "Arch Package Search",
+    "s": "Arch Linux Packages",
     "t": "apkg",
     "u": "https://archlinux.org/packages/?sort=&q={{{s}}}&maintainer=&flagged="
   },
@@ -4275,7 +4275,7 @@ export const bangs = [
   },
   {
     "d": "www.apkmirror.com",
-    "s": "APK Mirror",
+    "s": "APKMirror",
     "t": "apkmirror",
     "u": "http://www.apkmirror.com/?s={{{s}}}"
   },
@@ -4305,7 +4305,7 @@ export const bangs = [
   },
   {
     "d": "www.anime-planet.com",
-    "s": "Animeplanet",
+    "s": "Anime-Planet",
     "t": "apln",
     "u": "https://www.anime-planet.com/anime/all?name={{{s}}}"
   },
@@ -4605,7 +4605,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate ar->en",
     "t": "ar2en",
     "u": "https://translate.google.com/#ar/en/{{{s}}}"
   },
@@ -4635,7 +4635,7 @@ export const bangs = [
   },
   {
     "d": "allrecipes.com",
-    "s": "all recipes",
+    "s": "Allrecipes",
     "t": "ar",
     "u": "http://allrecipes.com/search/default.aspx?qt=k&wt={{{s}}}&rt=r&origin=Recipe%20Search%20Results"
   },
@@ -4647,7 +4647,7 @@ export const bangs = [
   },
   {
     "d": "www.almaany.com",
-    "s": "almaany.com",
+    "s": "Almaany Arabic-Arabic",
     "t": "ar-ar",
     "u": "http://www.almaany.com/ar/dict/ar-ar/{{{s}}}"
   },
@@ -4713,13 +4713,13 @@ export const bangs = [
   },
   {
     "d": "wiki.archlinux.org",
-    "s": "ArchLinux Wiki",
+    "s": "Arch Linux Wiki",
     "t": "arch",
     "u": "https://wiki.archlinux.org/index.php?title=Special%3ASearch&search={{{s}}}&go=Go"
   },
   {
     "d": "aur.archlinux.org",
-    "s": "ArchLinux User Repository",
+    "s": "Arch Linux User Repository",
     "t": "archaur",
     "u": "https://aur.archlinux.org/packages.php?O=0&K={{{s}}}&do_Search=Go"
   },
@@ -4797,7 +4797,7 @@ export const bangs = [
   },
   {
     "d": "archive.org",
-    "s": "Internet ",
+    "s": "Internet Archive",
     "t": "archive",
     "u": "https://archive.org/search.php?query={{{s}}}"
   },
@@ -4821,7 +4821,7 @@ export const bangs = [
   },
   {
     "d": "web.archive.org",
-    "s": "archive.org",
+    "s": "Wayback Machine",
     "t": "archiveweb",
     "u": "https://web.archive.org/web/*/{{{s}}}"
   },
@@ -4833,7 +4833,7 @@ export const bangs = [
   },
   {
     "d": "bbs.archlinux.org",
-    "s": "Archlinux Forums",
+    "s": "Arch Linux Forums",
     "t": "archlinux",
     "u": "https://bbs.archlinux.org/search.php?action=search&keywords={{{s}}}&author=&search_in=0&sort_by=0&sort_dir=DESC&show_as=topics&search=Submit"
   },
@@ -4929,7 +4929,7 @@ export const bangs = [
   },
   {
     "d": "www.almaany.com",
-    "s": "Almaany English-Arabic",
+    "s": "Almaany Arabic-English",
     "t": "ar-en",
     "u": "https://www.almaany.com/ar/dict/ar-en/{{{s}}}"
   },
@@ -5043,7 +5043,7 @@ export const bangs = [
   },
   {
     "d": "ffxiv.gamerescape.com",
-    "s": "GamerEscape",
+    "s": "Gamer Escape FFXIV Wiki",
     "t": "arr",
     "u": "http://ffxiv.gamerescape.com/wiki/Special:Search?search={{{s}}}"
   },
@@ -5145,7 +5145,7 @@ export const bangs = [
   },
   {
     "d": "www.arturogoga.com",
-    "s": "arturogoga.com",
+    "s": "arturogoga",
     "t": "arturogoga",
     "u": "https://www.arturogoga.com/?s={{{s}}}"
   },
@@ -5169,13 +5169,13 @@ export const bangs = [
   },
   {
     "d": "www.arukereso.hu",
-    "s": "Arukereso",
+    "s": "Árukereső",
     "t": "arukereso",
     "u": "https://www.arukereso.hu/CategorySearch.php?st={{{s}}}"
   },
   {
     "d": "arxiv.org",
-    "s": "arXiv.org",
+    "s": "arXiv",
     "t": "arx",
     "u": "http://arxiv.org/search?query={{{s}}}&searchtype=all"
   },
@@ -5247,7 +5247,7 @@ export const bangs = [
   },
   {
     "d": "smile.amazon.de",
-    "s": "AmazonSmile Deutschland",
+    "s": "Amazon Smile Deutschland",
     "t": "asde",
     "u": "https://smile.amazon.de/s/field-keywords={{{s}}}"
   },
@@ -5535,7 +5535,7 @@ export const bangs = [
   },
   {
     "d": "atmospherejs.com",
-    "s": "atmosphereJS",
+    "s": "AtmosphereJS",
     "t": "atjs",
     "u": "https://atmospherejs.com/?q={{{s}}}"
   },
@@ -5553,7 +5553,7 @@ export const bangs = [
   },
   {
     "d": "atlas.torproject.org",
-    "s": "Atlas",
+    "s": "Atlas (Tor Project)",
     "t": "atlas",
     "u": "https://atlas.torproject.org/#search/{{{s}}}"
   },
@@ -5667,7 +5667,7 @@ export const bangs = [
   },
   {
     "d": "askubuntu.com",
-    "s": "AskUbuntu",
+    "s": "Ask Ubuntu",
     "t": "aubuntu",
     "u": "http://askubuntu.com/search?q={{{s}}}"
   },
@@ -5913,7 +5913,7 @@ export const bangs = [
   },
   {
     "d": "www.avclub.com",
-    "s": "A.V. Club",
+    "s": "The A.V. Club",
     "t": "av",
     "u": "https://www.avclub.com/search?q={{{s}}}"
   },
@@ -6033,7 +6033,7 @@ export const bangs = [
   },
   {
     "d": "flightaware.com",
-    "s": "flightaware",
+    "s": "FlightAware Airports",
     "t": "aware",
     "u": "http://flightaware.com/live/airport/{{{s}}}"
   },
@@ -6057,7 +6057,7 @@ export const bangs = [
   },
   {
     "d": "ruby.libhunt.com",
-    "s": "Awesome Ruby",
+    "s": "Awesome Ruby (LibHun)",
     "t": "awerb",
     "u": "https://ruby.libhunt.com/search?query={{{s}}}"
   },
@@ -6081,7 +6081,7 @@ export const bangs = [
   },
   {
     "d": "images.search.yahoo.com",
-    "s": "Yahoo Images",
+    "s": "Yahoo! Images",
     "t": "awimg",
     "u": "http://images.search.yahoo.com/search/images;_ylt=A0PDoS1.milPyVkAh7OJzbkF?p={{{s}}}&fr=alltheweb&ei=utf-8&n=30&x=wrt&y=Search"
   },
@@ -6129,19 +6129,19 @@ export const bangs = [
   },
   {
     "d": "www.amazon.de",
-    "s": "Amazon Deutschland",
+    "s": "Amazon.de",
     "t": "azd",
     "u": "https://www.amazon.de/s?k={{{s}}}"
   },
   {
     "d": "www.amazon.es",
-    "s": "Amazon Spain",
+    "s": "Amazon.es",
     "t": "aze",
     "u": "https://www.amazon.es/s?k={{{s}}}"
   },
   {
     "d": "www.amazon.fr",
-    "s": "Amazon fr",
+    "s": "Amazon.fr",
     "t": "azf",
     "u": "https://www.amazon.fr/s?k={{{s}}}"
   },
@@ -6159,7 +6159,7 @@ export const bangs = [
   },
   {
     "d": "search.azlyrics.com",
-    "s": "Az Lyrics",
+    "s": "AZLyrics",
     "t": "azl",
     "u": "http://search.azlyrics.com/search.php?q={{{s}}}"
   },
@@ -6195,7 +6195,7 @@ export const bangs = [
   },
   {
     "d": "www.amazon.co.uk",
-    "s": "Amazon UK",
+    "s": "Amazon.co.uk",
     "t": "azuk",
     "u": "https://www.amazon.co.uk/s?k={{{s}}}"
   },
@@ -6261,7 +6261,7 @@ export const bangs = [
   },
   {
     "d": "beeradvocate.com",
-    "s": "Beer Advocate",
+    "s": "BeerAdvocate",
     "t": "ba",
     "u": "http://beeradvocate.com/search?q={{{s}}}&qt=beer"
   },
@@ -6315,7 +6315,7 @@ export const bangs = [
   },
   {
     "d": "pl.bab.la",
-    "s": "Bab.la",
+    "s": "bab.la en-pl",
     "t": "babpl",
     "u": "http://pl.bab.la/slownik/angielski-polski/{{{s}}}"
   },
@@ -6327,7 +6327,7 @@ export const bangs = [
   },
   {
     "d": "sv.bab.la",
-    "s": "bab.la",
+    "s": "bab.la en-sv",
     "t": "babsv",
     "u": "http://sv.bab.la/lexikon/engelsk-svensk/{{{s}}}"
   },
@@ -6465,25 +6465,25 @@ export const bangs = [
   },
   {
     "d": "de.pons.com",
-    "s": "Pons.eu",
+    "s": "PONS en-fr",
     "t": "bangfren",
     "u": "https://de.pons.com/%C3%BCbersetzung?q={{{s}}}&l=enfr&in=&lf=fr"
   },
   {
     "d": "www.banggood.com",
-    "s": "Bang good",
+    "s": "Banggood",
     "t": "banggood",
     "u": "http://www.banggood.com/index.php?keywords={{{s}}}&cat_id=0&com=search"
   },
   {
     "d": "de.pons.com",
-    "s": "Pons",
+    "s": "PONS de-la",
     "t": "banglg",
     "u": "http://de.pons.com/übersetzung?q={{{s}}}&l=dela&in=&lf=de"
   },
   {
     "d": "pipl.com",
-    "s": "Pipl - Profile Search enguine ",
+    "s": "Pipl - Profile Search Engine",
     "t": "BangPeople",
     "u": "https://pipl.com/search/?q={{{s}}}"
   },
@@ -6555,7 +6555,7 @@ export const bangs = [
   },
   {
     "d": "cryptography.cc",
-    "s": "cryotography.cc",
+    "s": "cryptography.cc",
     "t": "base64e",
     "u": "https://cryptography.cc/convert?text={{{s}}}&algorithm=base64encode"
   },
@@ -6591,7 +6591,7 @@ export const bangs = [
   },
   {
     "d": "www.basketball-reference.com",
-    "s": "Basketball Reference",
+    "s": "Basketball-Reference",
     "t": "basketballreference",
     "u": "https://www.basketball-reference.com/search/search.fcgi?hint=&search={{{s}}}"
   },
@@ -6669,7 +6669,7 @@ export const bangs = [
   },
   {
     "d": "www.basketball-reference.com",
-    "s": "Basketball Reference",
+    "s": "Basketball-Reference",
     "t": "bballref",
     "u": "https://www.basketball-reference.com/search/search.fcgi?hint=&search={{{s}}}&pid=&idx= "
   },
@@ -6681,7 +6681,7 @@ export const bangs = [
   },
   {
     "d": "www.breitbart.com",
-    "s": "Breitbart",
+    "s": "Breitbart News",
     "t": "bbart",
     "u": "http://www.breitbart.com/search/?s={{{s}}}"
   },
@@ -6813,7 +6813,7 @@ export const bangs = [
   },
   {
     "d": "www.baseball-reference.com",
-    "s": "Baseball Reference",
+    "s": "Baseball-Reference",
     "t": "bbref",
     "u": "https://www.baseball-reference.com/search/search.fcgi?hint=&search={{{s}}}"
   },
@@ -6843,13 +6843,13 @@ export const bangs = [
   },
   {
     "d": "www.bestbuy.com",
-    "s": "Best Buy",
+    "s": "Best Buy (Apple)",
     "t": "bbuy",
     "u": "http://www.bestbuy.com/site/Brands/Apple/pcmcat128500050005.c?id=pcmcat128500050005&pageType=REDIRECT&issolr=1&searchterm={{{s}}}"
   },
   {
     "d": "www.bestbuy.com",
-    "s": "Bestbuy",
+    "s": "Best Buy",
     "t": "bby",
     "u": "http://www.bestbuy.com/site/olspage.jsp?id=pcat17071&type=page&st={{{s}}}&sc=Global&cp=1&nrp=15&sp=&qp=&list=n&iht=y&usc=All+Categories&ks=960"
   },
@@ -7023,7 +7023,7 @@ export const bangs = [
   },
   {
     "d": "www.bedetheque.com",
-    "s": "Bedetheque",
+    "s": "Bédéthèque",
     "t": "bdg",
     "u": "http://www.bedetheque.com/search/tout?RechTexte={{{s}}}&RechWhere=0 "
   },
@@ -7077,7 +7077,7 @@ export const bangs = [
   },
   {
     "d": "dblp.uni-trier.de",
-    "s": "BDLP",
+    "s": "DBLP Computer Science Bibliography",
     "t": "bdlp",
     "u": "http://dblp.uni-trier.de/search?q={{{s}}}"
   },
@@ -7161,7 +7161,7 @@ export const bangs = [
   },
   {
     "d": "www.bedetheque.com",
-    "s": "Bedethèque",
+    "s": "Bédéthèque",
     "t": "bedetheque",
     "u": "http://www.bedetheque.com/search/tout?RechTexte={{{s}}}&RechWhere=0"
   },
@@ -7401,7 +7401,7 @@ export const bangs = [
   },
   {
     "d": "www.bestbuy.com",
-    "s": "BestBuy",
+    "s": "Best Buy",
     "t": "bestbuy",
     "u": "http://www.bestbuy.com/site/olspage.jsp?id=pcat17071&type=page&st={{{s}}}&sc=Global&cp=1&nrp=15&sp=&qp=&list=n&iht=y&usc=All+Categories&ks=960"
   },
@@ -7521,7 +7521,7 @@ export const bangs = [
   },
   {
     "d": "boardgamegeek.com",
-    "s": "Board Game Geek",
+    "s": "BoardGameGeek",
     "t": "bgg",
     "u": "https://boardgamegeek.com/geeksearch.php?action=search&objecttype=boardgame&q={{{s}}}&B1=Go"
   },
@@ -8061,7 +8061,7 @@ export const bangs = [
   },
   {
     "d": "www.allaboutbirds.org",
-    "s": "Cornell Lab of Ornithology",
+    "s": "All About Birds",
     "t": "birds",
     "u": "https://www.allaboutbirds.org/search/?q={{{s}}}"
   },
@@ -8097,7 +8097,7 @@ export const bangs = [
   },
   {
     "d": "bitbucket.org",
-    "s": "BitBucket.org",
+    "s": "Bitbucket",
     "t": "bitbucket",
     "u": "http://bitbucket.org/repo/all/?name={{{s}}}"
   },
@@ -8115,7 +8115,7 @@ export const bangs = [
   },
   {
     "d": "www.bitchute.com",
-    "s": "www.bitchute.com",
+    "s": "BitChute",
     "t": "bitchute",
     "u": "https://www.bitchute.com/search/?q={{{s}}}&sort=date_created+desc"
   },
@@ -8241,13 +8241,13 @@ export const bangs = [
   },
   {
     "d": "www.basketball-reference.com",
-    "s": "Basketball Reference",
+    "s": "Basketball-Reference",
     "t": "bkr",
     "u": "http://www.basketball-reference.com/player_search.cgi?search={{{s}}}"
   },
   {
     "d": "www.basketball-reference.com",
-    "s": "Basketball Reference",
+    "s": "Basketball-Reference",
     "t": "bkref",
     "u": "http://www.basketball-reference.com/search/search.fcgi?hint={{{s}}}&search={{{s}}}&pid=&idx="
   },
@@ -8283,7 +8283,7 @@ export const bangs = [
   },
   {
     "d": "mxtoolbox.com",
-    "s": "MXToolbox",
+    "s": "MxToolbox Blacklist Check",
     "t": "blacklist",
     "u": "http://mxtoolbox.com/SuperTool.aspx?action=blacklist%3a{{{s}}}&run=toolpage"
   },
@@ -8307,7 +8307,7 @@ export const bangs = [
   },
   {
     "d": "www.theblaze.com",
-    "s": "The Blaze",
+    "s": "TheBlaze",
     "t": "blaze",
     "u": "http://www.theblaze.com/?s={{{s}}}"
   },
@@ -8391,7 +8391,7 @@ export const bangs = [
   },
   {
     "d": "blender.stackexchange.com",
-    "s": " _ Blender Stack Exchange",
+    "s": "Blender Stack Exchange",
     "t": "blex",
     "u": "http://blender.stackexchange.com/search?q={{{s}}}"
   },
@@ -8415,7 +8415,7 @@ export const bangs = [
   },
   {
     "d": "www.blinde-kuh.de",
-    "s": "Blindekuh.de",
+    "s": "Blinde Kuh",
     "t": "blindekuh",
     "u": "http://www.blinde-kuh.de/bksearch.cgi?input=bksearchbox+start&query={{{s}}}"
   },
@@ -8655,13 +8655,13 @@ export const bangs = [
   },
   {
     "d": "www.barnesandnoble.com",
-    "s": "barnes and noble ",
+    "s": "Barnes & Noble",
     "t": "b&n",
     "u": "http://www.barnesandnoble.com/s/{{{s}}}"
   },
   {
     "d": "www.barnesandnoble.com",
-    "s": "Barnes and Noble",
+    "s": "Barnes & Noble",
     "t": "bn",
     "u": "http://www.barnesandnoble.com/s/{{{s}}}"
   },
@@ -8805,7 +8805,7 @@ export const bangs = [
   },
   {
     "d": "bindingofisaacrebirth.gamepedia.com",
-    "s": "Binding of Isaac: Rebirth Wiki",
+    "s": "The Binding of Isaac Rebirth Wiki",
     "t": "boi",
     "u": "http://bindingofisaacrebirth.gamepedia.com/index.php?search={{{s}}}"
   },
@@ -8823,13 +8823,13 @@ export const bangs = [
   },
   {
     "d": "wiki.parabola.nu",
-    "s": "Parabola GNU/Linux Wiki",
+    "s": "Parabola GNU/Linux-libre Wiki",
     "t": "bola",
     "u": "https://wiki.parabola.nu/index.php?title=Special%3ASearch&search={{{s}}}&go=Go"
   },
   {
     "d": "www.parabola.nu",
-    "s": "Parabola GNU/Linux Packages",
+    "s": "Parabola GNU/Linux-libre Packages",
     "t": "bolapkg",
     "u": "https://www.parabola.nu/packages/?q={{{s}}}"
   },
@@ -8895,7 +8895,7 @@ export const bangs = [
   },
   {
     "d": "www.booking.com",
-    "s": "booking.com",
+    "s": "Booking.com",
     "t": "book",
     "u": "http://www.booking.com/searchresults.html?ss={{{s}}}&si=ai"
   },
@@ -8913,13 +8913,13 @@ export const bangs = [
   },
   {
     "d": "bookdepository.com",
-    "s": "bookdepository",
+    "s": "Book Depository",
     "t": "bookdep",
     "u": "http://bookdepository.com/search?searchTerm={{{s}}}&search=Find+book"
   },
   {
     "d": "www.bookdepository.com",
-    "s": "BookDepository",
+    "s": "Book Depository",
     "t": "bookdepository",
     "u": "https://www.bookdepository.com/search?searchTerm={{{s}}}&search=Find+book"
   },
@@ -8943,7 +8943,7 @@ export const bangs = [
   },
   {
     "d": "www.booking.com",
-    "s": "Booking",
+    "s": "Booking.com",
     "t": "booking",
     "u": "http://www.booking.com/searchresults.html?ss={{{s}}}&si=ai"
   },
@@ -8985,7 +8985,7 @@ export const bangs = [
   },
   {
     "d": "www.amazon.com",
-    "s": "Amazon.com",
+    "s": "Amazon Books",
     "t": "books",
     "u": "https://www.amazon.com/s?k={{{s}}}&i=stripbooks"
   },
@@ -9351,7 +9351,7 @@ export const bangs = [
   },
   {
     "d": "www.britannica.com",
-    "s": "Britannica.com",
+    "s": "Encyclopaedia Britannica",
     "t": "britannica",
     "u": "http://www.britannica.com/search?query={{{s}}}"
   },
@@ -9375,7 +9375,7 @@ export const bangs = [
   },
   {
     "d": "www.britannica.com",
-    "s": "Encyclopaedia Brittanica",
+    "s": "Encyclopaedia Britannica",
     "t": "brit",
     "u": "https://www.britannica.com/search?query={{{s}}}"
   },
@@ -9489,7 +9489,7 @@ export const bangs = [
   },
   {
     "d": "www.britannica.com",
-    "s": "Britannyca",
+    "s": "Encyclopaedia Britannica",
     "t": "brt",
     "u": "http://www.britannica.com/search?query={{{s}}}"
   },
@@ -9555,7 +9555,7 @@ export const bangs = [
   },
   {
     "d": "www.freebsd.org",
-    "s": "FreeBSD",
+    "s": "FreeBSD Man Pages",
     "t": "bsdman",
     "u": "http://www.freebsd.org/cgi/man.cgi?query={{{s}}}"
   },
@@ -9753,7 +9753,7 @@ export const bangs = [
   },
   {
     "d": "bugzilla.mozilla.org",
-    "s": "Bugzilla",
+    "s": "Mozilla Bugzilla",
     "t": "bugzilla",
     "u": "https://bugzilla.mozilla.org/buglist.cgi?quicksearch={{{s}}} "
   },
@@ -10083,7 +10083,7 @@ export const bangs = [
   },
   {
     "d": "www.camptocamp.org",
-    "s": "Camptocamp",
+    "s": "Camptocamp Summits",
     "t": "c2c",
     "u": "http://www.camptocamp.org/summits/list/snam/{{{s}}}"
   },
@@ -10095,13 +10095,13 @@ export const bangs = [
   },
   {
     "d": "www.camptocamp.org",
-    "s": "Camp to Camp",
+    "s": "Camptocamp Sites",
     "t": "c2csite",
     "u": "http://www.camptocamp.org/documents/search?type=sites&q={{{s}}}"
   },
   {
     "d": "www.camptocamp.org",
-    "s": "Camp to Camp",
+    "s": "Camptocamp Summits",
     "t": "c2csummit",
     "u": "http://www.camptocamp.org/documents/search?type=summits&q={{{s}}}"
   },
@@ -10119,7 +10119,7 @@ export const bangs = [
   },
   {
     "d": "media.ccc.de",
-    "s": "C3TV",
+    "s": "media.ccc.de",
     "t": "c3tv",
     "u": "https://media.ccc.de/search/?q={{{s}}}"
   },
@@ -10149,7 +10149,7 @@ export const bangs = [
   },
   {
     "d": "www.amazon.ca",
-    "s": "Amazon Canada",
+    "s": "Amazon.ca",
     "t": "ca",
     "u": "https://www.amazon.ca/s?k={{{s}}}"
   },
@@ -10167,7 +10167,7 @@ export const bangs = [
   },
   {
     "d": "webcache.googleusercontent.com",
-    "s": "Google Cached Pages",
+    "s": "Google Cache",
     "t": "cachedview",
     "u": "http://webcache.googleusercontent.com/search?q=cache:{{{s}}}"
   },
@@ -10251,13 +10251,13 @@ export const bangs = [
   },
   {
     "d": "book.cakephp.org",
-    "s": "Cakephp 2 Book",
+    "s": "CakePHP 2 Book",
     "t": "cake2book",
     "u": "http://book.cakephp.org/2.0/en/search.html?q={{{s}}} "
   },
   {
     "d": "book.cakephp.org",
-    "s": "CakePHP 2",
+    "s": "CakePHP 2 Book",
     "t": "cake2",
     "u": "http://book.cakephp.org/2.0/en/search.html?q={{{s}}}"
   },
@@ -10317,7 +10317,7 @@ export const bangs = [
   },
   {
     "d": "michaelyingling.com",
-    "s": "Calvin And Hobbes",
+    "s": "Calvin and Hobbes Search Engine",
     "t": "calvinandhobbes",
     "u": "http://michaelyingling.com/random/calvin_and_hobbes/search.php?phrase={{{s}}}"
   },
@@ -10473,19 +10473,19 @@ export const bangs = [
   },
   {
     "d": "www.canistream.it",
-    "s": "Can I Stream It",
+    "s": "Can I Stream It?",
     "t": "canistreamit",
     "u": "http://www.canistream.it/search/term/{{{s}}}"
   },
   {
     "d": "www.canistream.it",
-    "s": "canistream.it",
+    "s": "canistream.it Movies",
     "t": "canistreammovie",
     "u": "http://www.canistream.it/search/movie/{{{s}}}"
   },
   {
     "d": "www.canistream.it",
-    "s": "canistream.it",
+    "s": "canistream.it TV",
     "t": "canistreamtv",
     "u": "http://www.canistream.it/search/tv/{{{s}}}"
   },
@@ -10605,7 +10605,7 @@ export const bangs = [
   },
   {
     "d": "crates.io",
-    "s": "Cargo",
+    "s": "crates.io",
     "t": "cargo",
     "u": "https://crates.io/search?q={{{s}}}"
   },
@@ -10875,7 +10875,7 @@ export const bangs = [
   },
   {
     "d": "uk.camelcamelcamel.com",
-    "s": "Camelcamelcamel",
+    "s": "camelcamelcamel (UK)",
     "t": "cccuk",
     "u": "http://uk.camelcamelcamel.com/search?sq={{{s}}}"
   },
@@ -10929,7 +10929,7 @@ export const bangs = [
   },
   {
     "d": "coinmarketcap.com",
-    "s": "CryptoCurrency Market",
+    "s": "CoinMarketCap",
     "t": "ccm",
     "u": "https://coinmarketcap.com/currencies/search/?q={{{s}}}"
   },
@@ -10989,7 +10989,7 @@ export const bangs = [
   },
   {
     "d": "css-tricks.com",
-    "s": "CSS Tricks",
+    "s": "CSS-Tricks",
     "t": "ccst",
     "u": "http://css-tricks.com/search-results/?q={{{s}}}"
   },
@@ -11079,7 +11079,7 @@ export const bangs = [
   },
   {
     "d": "www.collinsdictionary.com",
-    "s": "Collins Dictionary",
+    "s": "Collins Dictionary en-de",
     "t": "cdeen",
     "u": "http://www.collinsdictionary.com/spellcheck/english-german?q={{{s}}} "
   },
@@ -11109,7 +11109,7 @@ export const bangs = [
   },
   {
     "d": "www.dictionary.com",
-    "s": "collinsdictionary",
+    "s": "Collins Dictionary",
     "t": "cdi",
     "u": "https://www.dictionary.com/browse/{{{s}}}"
   },
@@ -11163,7 +11163,7 @@ export const bangs = [
   },
   {
     "d": "www.cdnjs.com",
-    "s": "Cdn js",
+    "s": "cdnjs",
     "t": "cdn",
     "u": "http://www.cdnjs.com/#/search/{{{s}}} "
   },
@@ -11211,7 +11211,7 @@ export const bangs = [
   },
   {
     "d": "cdon.se",
-    "s": "CDON.com (Sweden/Sverige)",
+    "s": "CDON",
     "t": "cdonse",
     "u": "http://cdon.se/search?q={{{s}}}"
   },
@@ -11409,7 +11409,7 @@ export const bangs = [
   },
   {
     "d": "cfdocs.org",
-    "s": "Cold Fusion Docs",
+    "s": "ColdFusion Docs",
     "t": "cfd",
     "u": "https://cfdocs.org/{{{s}}}"
   },
@@ -11463,7 +11463,7 @@ export const bangs = [
   },
   {
     "d": "pittsburgh.craigslist.org",
-    "s": "craigslist",
+    "s": "Craigslist (Pittsburgh)",
     "t": "cgl",
     "u": "https://pittsburgh.craigslist.org/search/sss?query={{{s}}}"
   },
@@ -11571,7 +11571,7 @@ export const bangs = [
   },
   {
     "d": "charcod.es",
-    "s": "charcode.es",
+    "s": "charcod.es",
     "t": "char",
     "u": "http://charcod.es/#{{{s}}}"
   },
@@ -11649,7 +11649,7 @@ export const bangs = [
   },
   {
     "d": "www.cheatcc.com",
-    "s": "CheatCC",
+    "s": "CheatCC.com",
     "t": "cheatcodes",
     "u": "http://www.cheatcc.com/search_results.html?sitesearch=CheatCC.com&domains=CheatCC.com&q={{{s}}}&sa=Google+Search&client=pub-7081624040320322&forid=1&ie=UTF8&oe=UTF8&cof=GALT%3A%23008000%3BGL%3A1%3BDIV%3A%230000FF%3BVLC%3A663399%3BAH%3Acenter%3BBGC%3AFFFFFF%3BLBGC%3AFFFFFF%3BALC%3A0000FF%3BLC%3A0000FF%3BT%3A000000%3BGFNT%3A0000FF%3BGIMP%3A0000FF%3BLH%3A0%3BLW%3A0%3BL%3Ahttp%3A%2F%2Fwww.cheatcc.com%2Fccclink.gif%3BS%3Ahttp%3A%2F%2Fwww.cheatcc.com%2Findex2.html%3BFORID%3A11"
   },
@@ -11703,7 +11703,7 @@ export const bangs = [
   },
   {
     "d": "www.chefkoch.de",
-    "s": "Chefkoch",
+    "s": "Chefkoch.de",
     "t": "chef",
     "u": "http://www.chefkoch.de/rs/s0/{{{s}}}/Rezepte.html"
   },
@@ -12189,7 +12189,7 @@ export const bangs = [
   },
   {
     "d": "caniuse.com",
-    "s": "can i use ",
+    "s": "Can I use...",
     "t": "cius",
     "u": "https://caniuse.com/#search={{{s}}}"
   },
@@ -12219,13 +12219,13 @@ export const bangs = [
   },
   {
     "d": "www.ck12.org",
-    "s": "cK-12.org",
+    "s": "CK-12",
     "t": "ck12",
     "u": "https://www.ck12.org/search/?q={{{s}}}&referrer=top_nav&autoComplete=false"
   },
   {
     "d": "ck2.paradoxwikis.com",
-    "s": "CK2Wiki",
+    "s": "Crusader Kings II Wiki",
     "t": "ck2",
     "u": "https://ck2.paradoxwikis.com/index.php?search={{{s}}}"
   },
@@ -12513,13 +12513,13 @@ export const bangs = [
   },
   {
     "d": "clojuredocs.org",
-    "s": "Clojure Docs",
+    "s": "ClojureDocs",
     "t": "clojure",
     "u": "http://clojuredocs.org/search?x=0&y=0&q={{{s}}}"
   },
   {
     "d": "clojuredocs.org",
-    "s": "Clojure Docs",
+    "s": "ClojureDocs",
     "t": "clojuredocs",
     "u": "http://clojuredocs.org/search?x=0&y=0&q={{{s}}}"
   },
@@ -12645,7 +12645,7 @@ export const bangs = [
   },
   {
     "d": "www.cmmmanager.com",
-    "s": "CMM-Manager",
+    "s": "CMM-Manager Forum",
     "t": "cmmmgr",
     "u": "https://www.cmmmanager.com/forum/search.php?keywords={{{s}}}"
   },
@@ -12759,7 +12759,7 @@ export const bangs = [
   },
   {
     "d": "www.cnrtl.fr",
-    "s": "cnrtl définitions",
+    "s": "Centre national de ressources textuelles et lexicales",
     "t": "cnrtld",
     "u": "http://www.cnrtl.fr/definition/{{{s}}}"
   },
@@ -12909,7 +12909,7 @@ export const bangs = [
   },
   {
     "d": "code.kx.com",
-    "s": "code.kx",
+    "s": "KX Reference",
     "t": "codekx",
     "u": "https://code.kx.com/q/search?query={{{s}}}"
   },
@@ -12927,7 +12927,7 @@ export const bangs = [
   },
   {
     "d": "www.searchco.de",
-    "s": "Search Code",
+    "s": "Searchcode",
     "t": "code",
     "u": "http://www.searchco.de/?q={{{s}}}&cs=on"
   },
@@ -12945,7 +12945,7 @@ export const bangs = [
   },
   {
     "d": "www.collinsdictionary.com",
-    "s": "collinsdictionary",
+    "s": "Collins Dictionary",
     "t": "codi",
     "u": "https://www.collinsdictionary.com/dictionary/english/{{{s}}}"
   },
@@ -13011,7 +13011,7 @@ export const bangs = [
   },
   {
     "d": "coinmarketcap.com",
-    "s": "Coin Market Cap",
+    "s": "CoinMarketCap",
     "t": "coinmc",
     "u": "https://coinmarketcap.com/currencies/search/?q={{{s}}}"
   },
@@ -13245,7 +13245,7 @@ export const bangs = [
   },
   {
     "d": "anaconda.org",
-    "s": "https://anaconda.org",
+    "s": "Anaconda.org",
     "t": "conda",
     "u": "https://anaconda.org/search?q={{{s}}}"
   },
@@ -13275,13 +13275,13 @@ export const bangs = [
   },
   {
     "d": "www.congress.gov",
-    "s": "Congress",
+    "s": "Congress.gov (Legislation)",
     "t": "congress",
     "u": "https://www.congress.gov/search?q={%22source%22%3A%22legislation%22%2C%22search%22%3A%22{{{s}}}%22}"
   },
   {
     "d": "conjugator.reverso.net",
-    "s": "conjugator.reverso.net",
+    "s": "Reverso Conjugator English",
     "t": "conjen",
     "u": "http://conjugator.reverso.net/conjugation-english-verb-{{{s}}}.html"
   },
@@ -13425,7 +13425,7 @@ export const bangs = [
   },
   {
     "d": "cooking.nytimes.com",
-    "s": "NYT Cooking",
+    "s": "New York Times Cooking",
     "t": "cooking",
     "u": "https://cooking.nytimes.com/search?q={{{s}}}"
   },
@@ -13473,7 +13473,7 @@ export const bangs = [
   },
   {
     "d": "www.coolblue.nl",
-    "s": "Coolblue NL",
+    "s": "Coolblue",
     "t": "coolbluenl",
     "u": "https://www.coolblue.nl/zoeken?query={{{s}}}"
   },
@@ -13959,13 +13959,13 @@ export const bangs = [
   },
   {
     "d": "crates.io",
-    "s": "The Rust community's crate host",
+    "s": "crates.io",
     "t": "crates",
     "u": "https://crates.io/search?q={{{s}}}"
   },
   {
     "d": "crawl.chaosforge.org",
-    "s": "CrawlWiki",
+    "s": "Crawl Wiki",
     "t": "crawl",
     "u": "http://crawl.chaosforge.org/index.php?title=Special%3ASearch&search={{{s}}}&go=Go"
   },
@@ -14313,7 +14313,7 @@ export const bangs = [
   },
   {
     "d": "www.coolstuffinc.com",
-    "s": "Cool Stuff Inc",
+    "s": "CoolStuffInc",
     "t": "csi",
     "u": "http://www.coolstuffinc.com/main_search.php?pa=searchOnName&page=1&resultsPerPage=25&q={{{s}}}"
   },
@@ -14361,13 +14361,13 @@ export const bangs = [
   },
   {
     "d": "www.collinsdictionary.com",
-    "s": "Collins Dictionary",
+    "s": "Collins Dictionary es-en",
     "t": "cspen",
     "u": "https://www.collinsdictionary.com/dictionary/spanish-english/{{{s}}}"
   },
   {
     "d": "developer.mozilla.org",
-    "s": "CSS",
+    "s": "Mozilla Developer Network CSS",
     "t": "css",
     "u": "https://developer.mozilla.org/en-US/search?q={{{s}}}&topic=css"
   },
@@ -14469,7 +14469,7 @@ export const bangs = [
   },
   {
     "d": "www.collinsdictionary.com",
-    "s": "Collins English Thesaurus",
+    "s": "Collins Thesaurus",
     "t": "cth",
     "u": "http://www.collinsdictionary.com/dictionary/english-thesaurus/{{{s}}}"
   },
@@ -14529,7 +14529,7 @@ export const bangs = [
   },
   {
     "d": "caniuse.com",
-    "s": "CanIUse",
+    "s": "Can I use...",
     "t": "cu",
     "u": "http://caniuse.com/#search={{{s}}}"
   },
@@ -14631,13 +14631,13 @@ export const bangs = [
   },
   {
     "d": "www.curseforge.com",
-    "s": "curseforge",
+    "s": "CurseForge (WoW Addons)",
     "t": "curse",
     "u": "https://www.curseforge.com/wow/addons/search?search={{{s}}}"
   },
   {
     "d": "duckduckgo.com",
-    "s": "Curse Forge",
+    "s": "CurseForge",
     "t": "curseforge",
     "u": "https://duckduckgo.com/?q={{{s}}}+site%3Acurseforge.com"
   },
@@ -14655,7 +14655,7 @@ export const bangs = [
   },
   {
     "d": "stats.stackexchange.com",
-    "s": "Cross Validated",
+    "s": "Cross Validated (Stats StackExchange)",
     "t": "cv",
     "u": "https://stats.stackexchange.com/search?q={{{s}}}"
   },
@@ -14751,7 +14751,7 @@ export const bangs = [
   },
   {
     "d": "classic.wowhead.com",
-    "s": "https://classic.wowhead.com/",
+    "s": "Wowhead Classic",
     "t": "cwow",
     "u": "https://classic.wowhead.com/search?q={{{s}}}"
   },
@@ -14835,7 +14835,7 @@ export const bangs = [
   },
   {
     "d": "cygwin.com",
-    "s": "Cygwin",
+    "s": "Cygwin Package Grep",
     "t": "cygwin",
     "u": "http://cygwin.com/cgi-bin2/package-grep.cgi?grep={{{s}}}"
   },
@@ -14853,7 +14853,7 @@ export const bangs = [
   },
   {
     "d": "cadence.gq",
-    "s": "Candence CloudTube (YouTube Client)",
+    "s": "Cadence CloudTube (YouTube Client)",
     "t": "cyt",
     "u": "https://cadence.gq/cloudtube/search?q={{{s}}}&sort_by=relevance"
   },
@@ -15069,7 +15069,7 @@ export const bangs = [
   },
   {
     "d": "danbooru.donmai.us",
-    "s": "Danbooru",
+    "s": "Danbooru (Safe)",
     "t": "danbooru",
     "u": "https://danbooru.donmai.us/posts?tags={{{s}}}+rating:safe"
   },
@@ -15261,7 +15261,7 @@ export const bangs = [
   },
   {
     "d": "toolbox.google.com",
-    "s": "https://toolbox.google.com/datasetsearch",
+    "s": "Google Dataset Search",
     "t": "datasearch",
     "u": "https://toolbox.google.com/datasetsearch/search?query={{{s}}}"
   },
@@ -15357,7 +15357,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuckGo",
+    "s": "DuckDuckGo Past Day",
     "t": "day",
     "u": "https://duckduckgo.com/?q={{{s}}}&df=d"
   },
@@ -15507,7 +15507,7 @@ export const bangs = [
   },
   {
     "d": "danbooru.donmai.us",
-    "s": "Danbooru",
+    "s": "Danbooru (Safe)",
     "t": "dbr",
     "u": "https://danbooru.donmai.us/posts?tags={{{s}}}+rating:safe"
   },
@@ -15525,7 +15525,7 @@ export const bangs = [
   },
   {
     "d": "bugs.debian.org",
-    "s": "Debian Bug Tracking System",
+    "s": "Debian Bugs",
     "t": "dbts",
     "u": "https://bugs.debian.org/{{{s}}}"
   },
@@ -15723,7 +15723,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "duckduckgo",
+    "s": "DuckDuckGo Germany",
     "t": "ddgde",
     "u": "https://duckduckgo.com/?kl=de-de&q={{{s}}}"
   },
@@ -15783,7 +15783,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuckGo",
+    "s": "DuckDuckGo Netherlands",
     "t": "ddgnl",
     "u": "https://duckduckgo.com/?q={{{s}}}&kl=nl-nl"
   },
@@ -15807,7 +15807,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuckGo video search",
+    "s": "DuckDuckGo Videos",
     "t": "ddgv",
     "u": "https://duckduckgo.com/?q={{{s}}}&iar=videos&iax=videos&ia=videos"
   },
@@ -15975,7 +15975,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate de->fr",
     "t": "de2fr",
     "u": "https://translate.google.com/#de/fr/{{{s}}}"
   },
@@ -16119,7 +16119,7 @@ export const bangs = [
   },
   {
     "d": "dyn.manpages.debian.org",
-    "s": "Debian Manpages",
+    "s": "Debian Manual Pages",
     "t": "debman",
     "u": "https://dyn.manpages.debian.org/jump?q={{{s}}}"
   },
@@ -16233,7 +16233,7 @@ export const bangs = [
   },
   {
     "d": "www.dict.cc",
-    "s": "dict.cc free dictionary (de<>en)",
+    "s": "dict.cc",
     "t": "deen",
     "u": "https://www.dict.cc/?s={{{s}}}"
   },
@@ -16263,19 +16263,19 @@ export const bangs = [
   },
   {
     "d": "www.deepl.com",
-    "s": "DeepL",
+    "s": "DeepL en-fr",
     "t": "deeplef",
     "u": "https://www.deepl.com/translator#en/fr/{{{s}}}"
   },
   {
     "d": "www.deepl.com",
-    "s": "DeepL",
+    "s": "DeepL en-de",
     "t": "deepleg",
     "u": "https://www.deepl.com/translator#en/de/{{{s}}}"
   },
   {
     "d": "www.deepl.com",
-    "s": "Deepl",
+    "s": "DeepL es-en",
     "t": "deeplen",
     "u": "https://www.deepl.com/translator#es/en/{{{s}}}"
   },
@@ -16293,7 +16293,7 @@ export const bangs = [
   },
   {
     "d": "www.deepl.com",
-    "s": "DeepL Translator",
+    "s": "DeepL en-es",
     "t": "deeples",
     "u": "https://www.deepl.com/translator#en/es/{{{s}}}"
   },
@@ -16305,7 +16305,7 @@ export const bangs = [
   },
   {
     "d": "www.deepl.com",
-    "s": "DeepL",
+    "s": "DeepL de-en",
     "t": "deeplge",
     "u": "https://www.deepl.com/translator#de/en/{{{s}}}"
   },
@@ -16371,7 +16371,7 @@ export const bangs = [
   },
   {
     "d": "dict.tu-chemnitz.de",
-    "s": "German",
+    "s": "BEOLINGUS",
     "t": "de",
     "u": "http://dict.tu-chemnitz.de/dings.cgi?query={{{s}}}"
   },
@@ -16407,7 +16407,7 @@ export const bangs = [
   },
   {
     "d": "dejure.org",
-    "s": "Dejure",
+    "s": "dejure.org",
     "t": "dejure",
     "u": "https://dejure.org/cgi-bin/suche?Suchenach={{{s}}}"
   },
@@ -16443,7 +16443,7 @@ export const bangs = [
   },
   {
     "d": "www.delfi.lt",
-    "s": "Delfi.lt",
+    "s": "Delfi",
     "t": "delflt",
     "u": "http://www.delfi.lt/paieska/?q={{{s}}}"
   },
@@ -16509,7 +16509,7 @@ export const bangs = [
   },
   {
     "d": "dizionario.internazionale.it",
-    "s": "Dizionario Italiano De Mauro",
+    "s": "Dizionario Internazionale De Mauro",
     "t": "demauro",
     "u": "https://dizionario.internazionale.it/parola/{{{s}}}"
   },
@@ -16527,7 +16527,7 @@ export const bangs = [
   },
   {
     "d": "www.dict.cc",
-    "s": "Dict.cc english-german",
+    "s": "dict.cc",
     "t": "dende",
     "u": "https://www.dict.cc/?s={{{s}}}"
   },
@@ -16545,13 +16545,13 @@ export const bangs = [
   },
   {
     "d": "deno.dict.cc",
-    "s": "dict.cc",
+    "s": "dict.cc de-no",
     "t": "deno",
     "u": "https://deno.dict.cc/?s={{{s}}}"
   },
   {
     "d": "www.deepl.com",
-    "s": "Deepl English to Russian ",
+    "s": "DeepL en-ru",
     "t": "denru",
     "u": "https://www.deepl.com/translator#en/ru/{{{s}}}%0A"
   },
@@ -16611,7 +16611,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate de->ru",
     "t": "deru",
     "u": "https://translate.google.com/#view=home&op=translate&sl=de&tl=ru&text={{{s}}}"
   },
@@ -16665,7 +16665,7 @@ export const bangs = [
   },
   {
     "d": "desv.dict.cc",
-    "s": "dict.cc",
+    "s": "dict.cc de-sv",
     "t": "desv",
     "u": "http://desv.dict.cc/?s={{{s}}}"
   },
@@ -16851,13 +16851,13 @@ export const bangs = [
   },
   {
     "d": "dwarffortresswiki.org",
-    "s": "DwarfFortress Wiki",
+    "s": "Dwarf Fortress Wiki",
     "t": "dfw",
     "u": "http://dwarffortresswiki.org/index.php?title=Special%3ASearch&search={{{s}}}&go=Go"
   },
   {
     "d": "dwarffortresswiki.org",
-    "s": "DwarfFortress Wiki",
+    "s": "Dwarf Fortress Wiki",
     "t": "dfwiki",
     "u": "http://dwarffortresswiki.org/index.php?title=Special%3ASearch&search={{{s}}}&go=Go"
   },
@@ -16983,7 +16983,7 @@ export const bangs = [
   },
   {
     "d": "duck.co",
-    "s": "Instant Answers",
+    "s": "DuckDuckHack",
     "t": "dia",
     "u": "https://duck.co/ia?q={{{s}}}"
   },
@@ -17019,7 +17019,7 @@ export const bangs = [
   },
   {
     "d": "www.merriam-webster.com",
-    "s": "http://www.merriam-webster.com/",
+    "s": "Merriam-Webster Dictionary",
     "t": "dic",
     "u": "https://www.merriam-webster.com/dictionary/{{{s}}}"
   },
@@ -17043,7 +17043,7 @@ export const bangs = [
   },
   {
     "d": "dict.cn",
-    "s": "ocean dictionary",
+    "s": "Dict.cn Chinese<>English Dictionary",
     "t": "dicn",
     "u": "http://dict.cn/{{{s}}} "
   },
@@ -17115,7 +17115,7 @@ export const bangs = [
   },
   {
     "d": "dictionary.reference.com",
-    "s": "Dictionary (reference)",
+    "s": "Dictionary.com",
     "t": "dictionaryr",
     "u": "http://dictionary.reference.com/browse/{{{s}}}"
   },
@@ -17145,7 +17145,7 @@ export const bangs = [
   },
   {
     "d": "www.dict.org",
-    "s": "dict.org",
+    "s": "dict.org (regex)",
     "t": "dictre",
     "u": "http://www.dict.org/bin/Dict?Form=Dict1&Database=*&Strategy=re&Query=^{{{s}}}$"
   },
@@ -17193,7 +17193,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuck",
+    "s": "DuckDuckGo (difference between)",
     "t": "diff",
     "u": "https://duckduckgo.com/?q=difference+between+{{{s}}}&ia=qa"
   },
@@ -17247,7 +17247,7 @@ export const bangs = [
   },
   {
     "d": "www.digikey.com",
-    "s": "Digi-Key",
+    "s": "DigiKey",
     "t": "digikey",
     "u": "http://www.digikey.com/product-search/en?x=17&y=13&lang=en&site=us&KeyWords={{{s}}}"
   },
@@ -17325,7 +17325,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuckGo ",
+    "s": "DuckDuckGo Images",
     "t": "dim",
     "u": "https://duckduckgo.com/?q={{{s}}}&ia=images&iax=images"
   },
@@ -17343,13 +17343,13 @@ export const bangs = [
   },
   {
     "d": "dict.tu-chemnitz.de",
-    "s": "BEOLINGUS Online ditctionary, German, English, Spanish (using the Linux program DING)",
+    "s": "BEOLINGUS",
     "t": "ding",
     "u": "https://dict.tu-chemnitz.de/dings.cgi?query={{{s}}}"
   },
   {
     "d": "invidio.us",
-    "s": "https://invidio.us",
+    "s": "Invidious",
     "t": "dio",
     "u": "https://invidio.us/search?q={{{s}}}"
   },
@@ -17379,7 +17379,7 @@ export const bangs = [
   },
   {
     "d": "www.google.de",
-    "s": "Google.de Maps",
+    "s": "Google Maps Directions (DE)",
     "t": "dir",
     "u": "https://www.google.de/maps/dir/{{{s}}}"
   },
@@ -17571,7 +17571,7 @@ export const bangs = [
   },
   {
     "d": "docs.djangoproject.com",
-    "s": "Django Docs",
+    "s": "Django Documentation",
     "t": "django",
     "u": "http://docs.djangoproject.com/search/?q={{{s}}}"
   },
@@ -17691,7 +17691,7 @@ export const bangs = [
   },
   {
     "d": "hub.docker.com",
-    "s": "Docker Store",
+    "s": "Docker Hub",
     "t": "dkstore",
     "u": "https://hub.docker.com/search?q={{{s}}}"
   },
@@ -17703,13 +17703,13 @@ export const bangs = [
   },
   {
     "d": "www.digikey.com",
-    "s": "Digi-Key",
+    "s": "DigiKey",
     "t": "dky",
     "u": "https://www.digikey.com/products/en?keywords={{{s}}}"
   },
   {
     "d": "duckduckgo.com",
-    "s": "D Programming Language",
+    "s": "D Reference",
     "t": "dlang",
     "u": "https://duckduckgo.com/?q=site%3Adlang.org+{{{s}}}"
   },
@@ -17745,19 +17745,19 @@ export const bangs = [
   },
   {
     "d": "dle.rae.es",
-    "s": "Diccionario de la lengua española, 23.ª Edición, RAE",
+    "s": "RAE",
     "t": "dle",
     "u": "http://dle.rae.es/?w={{{s}}}"
   },
   {
     "d": "www.deepl.com",
-    "s": "DeepL eng-esp",
+    "s": "DeepL en-es",
     "t": "dlenes",
     "u": "https://www.deepl.com/translator#en/es/{{{s}}}"
   },
   {
     "d": "www.deepl.com",
-    "s": "DeepL",
+    "s": "DeepL (to Spanish)",
     "t": "dles",
     "u": "https://www.deepl.com/translator#au/es/{{{s}}}"
   },
@@ -17841,7 +17841,7 @@ export const bangs = [
   },
   {
     "d": "www.dailymotion.com",
-    "s": "Daily Motion",
+    "s": "Dailymotion",
     "t": "dm",
     "u": "https://www.dailymotion.com/search/{{{s}}}"
   },
@@ -17913,7 +17913,7 @@ export const bangs = [
   },
   {
     "d": "www.dndbeyond.com",
-    "s": "Dnd Beyond",
+    "s": "D&D Beyond",
     "t": "dndbeyond",
     "u": "https://www.dndbeyond.com/search?q={{{s}}}"
   },
@@ -17961,7 +17961,7 @@ export const bangs = [
   },
   {
     "d": "mxtoolbox.com",
-    "s": "MXToolbox",
+    "s": "MxToolbox DNS Lookup",
     "t": "dns",
     "u": "http://mxtoolbox.com/SuperTool.aspx?action=a%3a{{{s}}}&run=toolpage"
   },
@@ -18045,7 +18045,7 @@ export const bangs = [
   },
   {
     "d": "hub.docker.com",
-    "s": "Docker Store",
+    "s": "Docker Hub",
     "t": "docker",
     "u": "https://hub.docker.com/search?q={{{s}}}"
   },
@@ -18081,7 +18081,7 @@ export const bangs = [
   },
   {
     "d": "www.scribd.com",
-    "s": "Scribd.com",
+    "s": "Scribd",
     "t": "docs",
     "u": "http://www.scribd.com/search?query={{{s}}}"
   },
@@ -18267,7 +18267,7 @@ export const bangs = [
   },
   {
     "d": "dont-starve-game.wikia.com",
-    "s": "http://dont-starve-game.wikia.com/wiki/Don%27t_Starve_Wiki",
+    "s": "Don't Starve Wiki",
     "t": "dontstarve",
     "u": "http://dont-starve-game.wikia.com/wiki/Special:Search?search={{{s}}}&fulltext=Search"
   },
@@ -18297,7 +18297,7 @@ export const bangs = [
   },
   {
     "d": "dwarffortresswiki.org",
-    "s": "DwarfFortress Wiki",
+    "s": "Dwarf Fortress Wiki",
     "t": "dorf",
     "u": "http://dwarffortresswiki.org/index.php?title=Special%3ASearch&search={{{s}}}&go=Go"
   },
@@ -18309,7 +18309,7 @@ export const bangs = [
   },
   {
     "d": "wiki.teamliquid.net",
-    "s": "Teamliquid Wiki",
+    "s": "Liquipedia Dota 2 Wiki",
     "t": "dota2",
     "u": "http://wiki.teamliquid.net/dota2/index.php?search={{{s}}}"
   },
@@ -18339,7 +18339,7 @@ export const bangs = [
   },
   {
     "d": "learn.microsoft.com",
-    "s": ".NET API",
+    "s": ".NET API Browser",
     "t": "dotnetapi",
     "u": "https://learn.microsoft.com/en-us/dotnet/api/?term={{{s}}}"
   },
@@ -18429,7 +18429,7 @@ export const bangs = [
   },
   {
     "d": "downforeveryoneorjustme.com",
-    "s": "DownForEveryone?",
+    "s": "Down for Everyone or Just Me",
     "t": "downfor",
     "u": "http://downforeveryoneorjustme.com/{{{s}}}"
   },
@@ -18543,7 +18543,7 @@ export const bangs = [
   },
   {
     "d": "www.deepl.com",
-    "s": "DeepL",
+    "s": "DeepL Translator",
     "t": "dpl",
     "u": "https://www.deepl.com/translator#xx/en/{{{s}}}"
   },
@@ -18591,7 +18591,7 @@ export const bangs = [
   },
   {
     "d": "michaelis.uol.com.br",
-    "s": "Michaelis",
+    "s": "Michaelis Online",
     "t": "dptbr",
     "u": "http://michaelis.uol.com.br/moderno-portugues/busca/portugues-brasileiro/{{{s}}}"
   },
@@ -18603,7 +18603,7 @@ export const bangs = [
   },
   {
     "d": "tracker.debian.org",
-    "s": "Debian Packages",
+    "s": "Debian Package Tracker",
     "t": "dpts",
     "u": "https://tracker.debian.org/pkg/{{{s}}}"
   },
@@ -18747,7 +18747,7 @@ export const bangs = [
   },
   {
     "d": "dictionary.reference.com",
-    "s": "Dictionary at Reference.com",
+    "s": "Dictionary.com",
     "t": "dref",
     "u": "http://dictionary.reference.com/browse/{{{s}}}"
   },
@@ -18849,7 +18849,7 @@ export const bangs = [
   },
   {
     "d": "docs.rs",
-    "s": "Docs.rs - Documentation for Rust packages",
+    "s": "Docs.rs",
     "t": "drs",
     "u": "https://docs.rs/{{{s}}}"
   },
@@ -19089,7 +19089,7 @@ export const bangs = [
   },
   {
     "d": "www.joindiaspora.com",
-    "s": "Diaspora*",
+    "s": "Diaspora Tags",
     "t": "dtags",
     "u": "https://www.joindiaspora.com/tags/{{{s}}}"
   },
@@ -19113,7 +19113,7 @@ export const bangs = [
   },
   {
     "d": "www.joindiaspora.com",
-    "s": "Diaspora*",
+    "s": "Diaspora Tags",
     "t": "d*t",
     "u": "https://www.joindiaspora.com/tags/{{{s}}} "
   },
@@ -19203,13 +19203,13 @@ export const bangs = [
   },
   {
     "d": "duck.co",
-    "s": "duck.co",
+    "s": "DuckDuckGo Community",
     "t": "duck.co",
     "u": "https://duck.co/search/{{{s}}}"
   },
   {
     "d": "duck.co",
-    "s": "The DuckDuckGo Community",
+    "s": "DuckDuckGo Community",
     "t": "duckco",
     "u": "https://duck.co/search/{{{s}}}"
   },
@@ -19305,7 +19305,7 @@ export const bangs = [
   },
   {
     "d": "dejure.org",
-    "s": "Dejure.org",
+    "s": "dejure.org",
     "t": "durhg",
     "u": "http://dejure.org/cgi-bin/suche?Suchenach={{{s}}}"
   },
@@ -19623,7 +19623,7 @@ export const bangs = [
   },
   {
     "d": "www.ebay.at",
-    "s": "Ebay Austria",
+    "s": "ebay.at",
     "t": "e.at",
     "u": "https://www.ebay.at/sch/i.html?_nkw={{{s}}}"
   },
@@ -19761,7 +19761,7 @@ export const bangs = [
   },
   {
     "d": "www.ebay-kleinanzeigen.de",
-    "s": "Ebay Kleinanzeigen",
+    "s": "Kleinanzeigen",
     "t": "ebaykleinanzeigen",
     "u": "https://www.ebay-kleinanzeigen.de/s-{{{s}}}/k0"
   },
@@ -19875,7 +19875,7 @@ export const bangs = [
   },
   {
     "d": "ebgames.com.au",
-    "s": "EB Games",
+    "s": "EB Games Australia",
     "t": "ebg",
     "u": "https://ebgames.com.au/any/any?q={{{s}}}"
   },
@@ -19965,7 +19965,7 @@ export const bangs = [
   },
   {
     "d": "www.britannica.com",
-    "s": "Encyclopedia Britanica",
+    "s": "Encyclopaedia Britannica",
     "t": "ebrit",
     "u": "https://www.britannica.com/search?query={{{s}}}"
   },
@@ -19995,13 +19995,13 @@ export const bangs = [
   },
   {
     "d": "gpo.zugaina.org",
-    "s": "Gentoo Packages",
+    "s": "Gentoo Portage Overlays",
     "t": "ebuild",
     "u": "http://gpo.zugaina.org/Search?search={{{s}}}"
   },
   {
     "d": "gpo.zugaina.org",
-    "s": "Gentoo Packages",
+    "s": "Gentoo Portage Overlays",
     "t": "ebuilds",
     "u": "http://gpo.zugaina.org/Search?search={{{s}}}"
   },
@@ -20073,7 +20073,7 @@ export const bangs = [
   },
   {
     "d": "www.ecosia.org",
-    "s": "Ecosia Image Search",
+    "s": "Ecosia Images",
     "t": "ecim",
     "u": "https://www.ecosia.org/images?q={{{s}}}"
   },
@@ -20265,7 +20265,7 @@ export const bangs = [
   },
   {
     "d": "www.sec.gov",
-    "s": "Edgar",
+    "s": "EDGAR (CIK)",
     "t": "edgart",
     "u": "http://www.sec.gov/cgi-bin/browse-edgar?company=&match=&CIK={{{s}}}&filenum=&State=&Country=&SIC=&owner=exclude&Find=Find+Companies&action=getcompany"
   },
@@ -20523,7 +20523,7 @@ export const bangs = [
   },
   {
     "d": "eow.alc.co.jp",
-    "s": "英辞郎 on the WEB",
+    "s": "英辞郎 on the WEB (ALC)",
     "t": "eijirou",
     "u": "https://eow.alc.co.jp/search?q={{{s}}}"
   },
@@ -20535,7 +20535,7 @@ export const bangs = [
   },
   {
     "d": "github.com",
-    "s": "GitHub",
+    "s": "GitHub (Ethereum EIPs)",
     "t": "eips",
     "u": "https://github.com/ethereum/EIPs/issues?utf8=✓&q={{{s}}}"
   },
@@ -20583,19 +20583,19 @@ export const bangs = [
   },
   {
     "d": "www.ebay-kleinanzeigen.de",
-    "s": "ebay Kleinanzeigen Aachen",
+    "s": "Kleinanzeigen (Aachen)",
     "t": "ekac",
     "u": "https://www.ebay-kleinanzeigen.de/s-aachen/{{{s}}}/k0l1921"
   },
   {
     "d": "www.ebay-kleinanzeigen.de",
-    "s": "Ebay Kleinanzeigen",
+    "s": "Kleinanzeigen",
     "t": "eka",
     "u": "http://www.ebay-kleinanzeigen.de/s-{{{s}}}/k0"
   },
   {
     "d": "kleinanzeigen.ebay.de",
-    "s": "eBay Kleinanzeigen Berlin",
+    "s": "Kleinanzeigen (Berlin)",
     "t": "ekb",
     "u": "http://kleinanzeigen.ebay.de/anzeigen/s-berlin/{{{s}}}/k0l3331"
   },
@@ -20607,37 +20607,37 @@ export const bangs = [
   },
   {
     "d": "www.ebay-kleinanzeigen.de",
-    "s": "eBay Kleinanzeigen Hamburg",
+    "s": "Kleinanzeigen (Hamburg)",
     "t": "ekh",
     "u": "https://www.ebay-kleinanzeigen.de/s-hamburg/{{{s}}}/k0l9409"
   },
   {
     "d": "www.ebay-kleinanzeigen.de",
-    "s": "Kleinanzeigen Hannover",
+    "s": "Kleinanzeigen (Hannover)",
     "t": "ekhr",
     "u": "https://www.ebay-kleinanzeigen.de/s-hannover/{{{s}}}/k0l3155"
   },
   {
     "d": "www.ebay-kleinanzeigen.de",
-    "s": "ebay Kleinanzeigen Köln",
+    "s": "Kleinanzeigen (Köln)",
     "t": "ekk",
     "u": "https://www.ebay-kleinanzeigen.de/s-koeln/{{{s}}}/k0l945"
   },
   {
     "d": "www.ebay-kleinanzeigen.de",
-    "s": "eBay Kleinanzeigen Leipzig",
+    "s": "Kleinanzeigen (Leipzig)",
     "t": "ekl",
     "u": "https://www.ebay-kleinanzeigen.de/s-leipzig/{{{s}}}/k0l4233"
   },
   {
     "d": "www.ebay-kleinanzeigen.de",
-    "s": "eBay Kleinanzeigen München",
+    "s": "Kleinanzeigen (München)",
     "t": "ekm",
     "u": "https://www.ebay-kleinanzeigen.de/s-muenchen/{{{s}}}/k0l6411"
   },
   {
     "d": "eksisozluk.com",
-    "s": "eksi sozluk",
+    "s": "Ekşi Sözlük",
     "t": "eksi",
     "u": "https://eksisozluk.com/?q={{{s}}}"
   },
@@ -20697,7 +20697,7 @@ export const bangs = [
   },
   {
     "d": "elcomercio.pe",
-    "s": "El Comercio",
+    "s": "El Comercio Perú",
     "t": "elcomerciope",
     "u": "https://elcomercio.pe/buscar/?query={{{s}}}"
   },
@@ -20835,7 +20835,7 @@ export const bangs = [
   },
   {
     "d": "www.eliteprospects.com",
-    "s": "EliteProspects",
+    "s": "Elite Prospects",
     "t": "elite",
     "u": "https://www.eliteprospects.com/search/player?q={{{s}}}"
   },
@@ -20847,7 +20847,7 @@ export const bangs = [
   },
   {
     "d": "www.eliteprospects.com",
-    "s": "Elite Prospects",
+    "s": "Elite Prospects Teams",
     "t": "eliteprospects",
     "u": "https://www.eliteprospects.com/search/team?q={{{s}}}"
   },
@@ -20973,7 +20973,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "EmacsWiki.org",
+    "s": "EmacsWiki",
     "t": "emacswiki",
     "u": "https://duckduckgo.com/?q=site:emacswiki.org+{{{s}}}"
   },
@@ -21129,13 +21129,13 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate en->ar",
     "t": "en2ar",
     "u": "https://translate.google.com/#en/ar/{{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "Translate English to Danish",
+    "s": "Google Translate en->da",
     "t": "en2da",
     "u": "https://translate.google.com/#en/da/{{{s}}}"
   },
@@ -21147,7 +21147,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.gr",
-    "s": "Google Translate",
+    "s": "Google Translate en->el",
     "t": "en2el",
     "u": "https://translate.google.gr/#en/el/{{{s}}}"
   },
@@ -21159,19 +21159,19 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Traduction",
+    "s": "Google Translate en->fr",
     "t": "en2fr",
     "u": "https://translate.google.com/#en/fr/{{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate English to Hindi",
+    "s": "Google Translate en->hi",
     "t": "en2hi",
     "u": "https://translate.google.com/#view=home&op=translate&sl=en&tl=hi&text={{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate en-nl English Dutch",
+    "s": "Google Translate en->nl",
     "t": "en2nl",
     "u": "https://translate.google.com/#en/nl/{{{s}}}"
   },
@@ -21195,7 +21195,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate en->zh",
     "t": "en2zh",
     "u": "https://translate.google.com/#en/zh-CN/{{{s}}}"
   },
@@ -21213,7 +21213,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translator",
+    "s": "Google Translate en->pt",
     "t": "enbr",
     "u": "https://translate.google.com/#en/pt/{{{s}}}"
   },
@@ -21273,13 +21273,13 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate en-da",
+    "s": "Google Translate en->da",
     "t": "enda",
     "u": "https://translate.google.com/#en/da/{{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate en->de",
     "t": "ende",
     "u": "https://translate.google.com/#en/de/{{{s}}}"
   },
@@ -21309,7 +21309,7 @@ export const bangs = [
   },
   {
     "d": "english.stackexchange.com",
-    "s": "English StackExchange",
+    "s": "English Language & Usage Stack Exchange",
     "t": "en",
     "u": "http://english.stackexchange.com/search?q={{{s}}}"
   },
@@ -21321,7 +21321,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google translate en-es",
+    "s": "Google Translate en->es",
     "t": "enes",
     "u": "http://translate.google.com/#en/es/{{{s}}}"
   },
@@ -21339,13 +21339,13 @@ export const bangs = [
   },
   {
     "d": "www.focloir.ie",
-    "s": "Foclóir ",
+    "s": "Foclóir en->ga",
     "t": "enfoc",
     "u": "http://www.focloir.ie/en/dictionary/ei/{{{s}}}?advSearch=1&q={{{s}}}&inlanguage=en"
   },
   {
     "d": "translate.google.com",
-    "s": "Google translate en-fr",
+    "s": "Google Translate en->fr",
     "t": "enfr",
     "u": "http://translate.google.com/#en/fr/{{{s}}}"
   },
@@ -21405,7 +21405,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google translate",
+    "s": "Google Translate en->he",
     "t": "enhe",
     "u": "https://translate.google.com/#en/iw/{{{s}}}"
   },
@@ -21417,7 +21417,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate en->id",
     "t": "enid",
     "u": "https://translate.google.com/translate#en/id/{{{s}}}"
   },
@@ -21477,7 +21477,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google translate",
+    "s": "Google Translate en->nl",
     "t": "ennl",
     "u": "https://translate.google.com/#en/nl/{{{s}}}"
   },
@@ -21501,13 +21501,13 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "google translate en-pt",
+    "s": "Google Translate en->pt",
     "t": "enpt",
     "u": "http://translate.google.com/#en/pt/{{{s}}} "
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate en->ru",
     "t": "enru",
     "u": "http://translate.google.com/#en/ru/{{{s}}}"
   },
@@ -21537,7 +21537,7 @@ export const bangs = [
   },
   {
     "d": "english.stackexchange.com",
-    "s": "English Language and Usage StackExchange",
+    "s": "English Language & Usage Stack Exchange",
     "t": "enstex",
     "u": "https://english.stackexchange.com/search?q={{{s}}}"
   },
@@ -21585,7 +21585,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate en->tr",
     "t": "entr",
     "u": "https://translate.google.com/#en/tr/{{{s}}} "
   },
@@ -21621,7 +21621,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google translate",
+    "s": "Google Translate eo->en",
     "t": "eoen",
     "u": "https://translate.google.com/#eo/en/{{{s}}}"
   },
@@ -21771,7 +21771,7 @@ export const bangs = [
   },
   {
     "d": "europepmc.org",
-    "s": "European Pubmed Central",
+    "s": "Europe PMC",
     "t": "epmc",
     "u": "http://europepmc.org/search?query={{{s}}}"
   },
@@ -21801,7 +21801,7 @@ export const bangs = [
   },
   {
     "d": "spatialreference.org",
-    "s": "Spatial Reference",
+    "s": "Spatial Reference (EPSG)",
     "t": "epsg",
     "u": "http://spatialreference.org/ref/?search=epsg:{{{s}}}"
   },
@@ -21927,7 +21927,7 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "Word Reference Definicion",
+    "s": "WordReference (ES)",
     "t": "esdef",
     "u": "http://www.wordreference.com/definicion/{{{s}}}"
   },
@@ -21945,7 +21945,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "duckduckgo",
+    "s": "DuckDuckGo Latin America",
     "t": "es",
     "u": "https://duckduckgo.com/?q={{{s}}}&kl=xl-es&kad=es_ES&ia=about"
   },
@@ -21981,7 +21981,7 @@ export const bangs = [
   },
   {
     "d": "explainshell.com",
-    "s": "explainshell",
+    "s": "explainshell.com",
     "t": "eshell",
     "u": "https://explainshell.com/explain?cmd={{{s}}}"
   },
@@ -22113,7 +22113,7 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "Word Reference Sinonimos",
+    "s": "WordReference Sinónimos",
     "t": "essin",
     "u": "http://www.wordreference.com/sinonimos/{{{s}}}"
   },
@@ -22275,7 +22275,7 @@ export const bangs = [
   },
   {
     "d": "www.etymonline.com",
-    "s": "https://www.etymonline.com",
+    "s": "Online Etymology Dictionary",
     "t": "etym",
     "u": "https://www.etymonline.com/search?q={{{s}}}"
   },
@@ -22287,7 +22287,7 @@ export const bangs = [
   },
   {
     "d": "www.etymonline.com",
-    "s": "Etymonline",
+    "s": "Online Etymology Dictionary",
     "t": "etymonline",
     "u": "http://www.etymonline.com/search?q={{{s}}}"
   },
@@ -22317,7 +22317,7 @@ export const bangs = [
   },
   {
     "d": "eu4.paradoxwikis.com",
-    "s": "EU4 Wiki",
+    "s": "Europa Universalis IV Wiki",
     "t": "eu4",
     "u": "https://eu4.paradoxwikis.com/index.php?search={{{s}}}"
   },
@@ -22341,7 +22341,7 @@ export const bangs = [
   },
   {
     "d": "www.ebay.co.uk",
-    "s": "Ebay UK",
+    "s": "ebay.co.uk",
     "t": "e.uk",
     "u": "http://www.ebay.co.uk/sch/i.html?_nkw={{{s}}}"
   },
@@ -22419,7 +22419,7 @@ export const bangs = [
   },
   {
     "d": "euw.op.gg",
-    "s": "op.gg",
+    "s": "OP.GG EU West",
     "t": "euw.op",
     "u": "http://euw.op.gg/summoner/userName={{{s}}}"
   },
@@ -22635,7 +22635,7 @@ export const bangs = [
   },
   {
     "d": "eternalwarcry.com",
-    "s": "Eternal Warcry: Cards",
+    "s": "Eternal Warcry",
     "t": "ewc",
     "u": "https://eternalwarcry.com/cards?query={{{s}}}"
   },
@@ -22761,7 +22761,7 @@ export const bangs = [
   },
   {
     "d": "explainshell.com",
-    "s": "explainshell",
+    "s": "explainshell.com",
     "t": "explainshell",
     "u": "http://explainshell.com/explain?cmd={{{s}}}"
   },
@@ -22911,7 +22911,7 @@ export const bangs = [
   },
   {
     "d": "www.google.com",
-    "s": "Google",
+    "s": "Google Images (Faces, Safe Off)",
     "t": "facephoto",
     "u": "https://www.google.com/search?q=%22{{{s}}}%22&tbm=isch&tbs=ic:color,isz:lt,itp:face,isg:to&filter=0&safe=off&pws=0&tbs=rl:0"
   },
@@ -22959,13 +22959,13 @@ export const bangs = [
   },
   {
     "d": "addons.mozilla.org",
-    "s": "Firefox Addons",
+    "s": "Firefox Add-ons",
     "t": "fad",
     "u": "https://addons.mozilla.org/en-US/firefox/search/?q={{{s}}}"
   },
   {
     "d": "www.filmaffinity.com",
-    "s": "Film Affinity",
+    "s": "FilmAffinity",
     "t": "faff",
     "u": "http://www.filmaffinity.com/es/search.php?stext={{{s}}} &stype=all"
   },
@@ -23289,7 +23289,7 @@ export const bangs = [
   },
   {
     "d": "flightaware.com",
-    "s": "FlightAware",
+    "s": "FlightAware Flights",
     "t": "faw",
     "u": "http://flightaware.com/live/flight/{{{s}}}"
   },
@@ -23451,7 +23451,7 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "wordreference.com",
+    "s": "WordReference French Conjugator",
     "t": "fconj",
     "u": "http://www.wordreference.com/conj/FRverbs.aspx?v={{{s}}} "
   },
@@ -23517,7 +23517,7 @@ export const bangs = [
   },
   {
     "d": "finedictionary.com",
-    "s": "finedictionary",
+    "s": "Fine Dictionary",
     "t": "fdic",
     "u": "http://finedictionary.com/{{{s}}}.html"
   },
@@ -23937,7 +23937,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate fi->en",
     "t": "fien",
     "u": "http://translate.google.com/#fi/en/{{{s}}} "
   },
@@ -24093,13 +24093,13 @@ export const bangs = [
   },
   {
     "d": "www.fimfiction.net",
-    "s": "FimFiction.net",
+    "s": "FIMFiction",
     "t": "fimfic",
     "u": "https://www.fimfiction.net/stories?q={{{s}}}"
   },
   {
     "d": "www.fimfiction.net",
-    "s": "FimFiction.net",
+    "s": "FIMFiction",
     "t": "fimfiction",
     "u": "https://www.fimfiction.net/stories?q={{{s}}}"
   },
@@ -24255,13 +24255,13 @@ export const bangs = [
   },
   {
     "d": "addons.mozilla.org",
-    "s": "Firefox Addons",
+    "s": "Firefox Add-ons",
     "t": "firefoxaddon",
     "u": "https://addons.mozilla.org/en-US/firefox/search/?q={{{s}}}"
   },
   {
     "d": "addons.mozilla.org",
-    "s": "Add-ons Firefox",
+    "s": "Firefox Add-ons",
     "t": "firefoxaddons",
     "u": "http://addons.mozilla.org/en-US/firefox/search/?q={{{s}}}"
   },
@@ -24399,7 +24399,7 @@ export const bangs = [
   },
   {
     "d": "flathub.org",
-    "s": "Flatpak",
+    "s": "Flathub",
     "t": "flat",
     "u": "https://flathub.org/apps/search/{{{s}}}"
   },
@@ -24495,13 +24495,13 @@ export const bangs = [
   },
   {
     "d": "flightaware.com",
-    "s": "Flightaware",
+    "s": "FlightAware Flights",
     "t": "flightaware",
     "u": "https://flightaware.com/live/flight/{{{s}}} "
   },
   {
     "d": "www.flightradar24.com",
-    "s": "Flightradar24",
+    "s": "Flightradar24 Flight Data",
     "t": "flightradar",
     "u": "https://www.flightradar24.com/data/flights/{{{s}}}"
   },
@@ -24843,7 +24843,7 @@ export const bangs = [
   },
   {
     "d": "www.fontsquirrel.com",
-    "s": "Fontsquirrel ",
+    "s": "Font Squirrel",
     "t": "fontsq",
     "u": "http://www.fontsquirrel.com/fonts/list/find_fonts?q[term]={{{s}}}&q[search_check]=Y"
   },
@@ -24909,7 +24909,7 @@ export const bangs = [
   },
   {
     "d": "fordsix.com",
-    "s": "FordSix Performance Forum",
+    "s": "The FordSix Performance Forum",
     "t": "fordsix",
     "u": "https://fordsix.com/search.php?keywords={{{s}}}"
   },
@@ -24975,7 +24975,7 @@ export const bangs = [
   },
   {
     "d": "duck.co",
-    "s": "DuckDuckGo Forum",
+    "s": "DuckDuckGo Community",
     "t": "forum",
     "u": "https://duck.co/forum/search?q={{{s}}}"
   },
@@ -25083,7 +25083,7 @@ export const bangs = [
   },
   {
     "d": "www.foxnews.com",
-    "s": "FoxNews",
+    "s": "Fox News",
     "t": "foxnews",
     "u": "http://www.foxnews.com/search-results/search?q={{{s}}}"
   },
@@ -25137,7 +25137,7 @@ export const bangs = [
   },
   {
     "d": "apps.fedoraproject.org",
-    "s": "Fedora Packages Search",
+    "s": "Fedora Package DB",
     "t": "fps",
     "u": "https://apps.fedoraproject.org/packages/s/{{{s}}}"
   },
@@ -25167,19 +25167,19 @@ export const bangs = [
   },
   {
     "d": "www.flightradar24.com",
-    "s": "Flight radar 24 - flights",
+    "s": "Flightradar24 Flight Data",
     "t": "fr24",
     "u": "https://www.flightradar24.com/data/flights/{{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate fr->de",
     "t": "fr2de",
     "u": "https://translate.google.com/#view=home&op=translate&sl=fr&tl=de&text={{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "GoogleTraduction",
+    "s": "Google Traduction fr->en",
     "t": "fr2en",
     "u": "http://translate.google.com/#fr/en/{{{s}}}"
   },
@@ -25251,13 +25251,13 @@ export const bangs = [
   },
   {
     "d": "www.frag-caesar.de",
-    "s": "Frag Cäsar",
+    "s": "Frag Caesar",
     "t": "frc",
     "u": "http://www.frag-caesar.de/lateinwoerterbuch/{{{s}}}-uebersetzung.html"
   },
   {
     "d": "www.frag-caesar.de",
-    "s": "Frag Cäsar",
+    "s": "Frag Caesar",
     "t": "frcs",
     "u": "http://www.frag-caesar.de/lateinwoerterbuch/{{{s}}}-uebersetzung.html"
   },
@@ -25377,7 +25377,7 @@ export const bangs = [
   },
   {
     "d": "www.freethesaurus.com",
-    "s": "The Free Dictionary (Thesaurus)",
+    "s": "The Free Thesaurus",
     "t": "freethesaurus",
     "u": "http://www.freethesaurus.com/{{{s}}}"
   },
@@ -25395,7 +25395,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google translate fr-en",
+    "s": "Google Translate fr->en",
     "t": "fren",
     "u": "http://translate.google.com/#fr/en/{{{s}}}"
   },
@@ -25437,7 +25437,7 @@ export const bangs = [
   },
   {
     "d": "dictionnaire.reverso.net",
-    "s": "Reverso",
+    "s": "Reverso French-German",
     "t": "frge",
     "u": "http://dictionnaire.reverso.net/francais-allemand/{{{s}}}"
   },
@@ -25509,7 +25509,7 @@ export const bangs = [
   },
   {
     "d": "www.larousse.fr",
-    "s": "Larousse French Dictionary",
+    "s": "Larousse (Français)",
     "t": "fr",
     "u": "http://www.larousse.fr/dictionnaires/francais/{{{s}}}"
   },
@@ -25581,7 +25581,7 @@ export const bangs = [
   },
   {
     "d": "fr.wiktionary.org",
-    "s": "Wiktionary Français",
+    "s": "Wiktionary (Français)",
     "t": "fr.wiktionary",
     "u": "https://fr.wiktionary.org/wiki/{{{s}}}"
   },
@@ -26127,7 +26127,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate ga->en",
     "t": "gaen",
     "u": "http://translate.google.com/#ga/en/{{{s}}}"
   },
@@ -26139,7 +26139,7 @@ export const bangs = [
   },
   {
     "d": "www.focloir.ie",
-    "s": "Foclóir",
+    "s": "Foclóir ga->en",
     "t": "gafoc",
     "u": "http://www.focloir.ie/en/dictionary/ei/{{{s}}}?advSearch=1&q={{{s}}}&inlanguage=ga"
   },
@@ -26223,13 +26223,13 @@ export const bangs = [
   },
   {
     "d": "gamebanana.com",
-    "s": "GameBanana",
+    "s": "GameBanana Skins",
     "t": "gamebanana",
     "u": "http://gamebanana.com/skins/search?search={{{s}}} "
   },
   {
     "d": "www.cheatcc.com",
-    "s": "CheatCC",
+    "s": "CheatCC.com",
     "t": "gamecheats",
     "u": "http://www.cheatcc.com/search_results.html?sitesearch=CheatCC.com&domains=CheatCC.com&q={{{s}}}&sa=Google+Search&client=pub-7081624040320322&forid=1&ie=UTF8&oe=UTF8&cof=GALT%3A%23008000%3BGL%3A1%3BDIV%3A%230000FF%3BVLC%3A663399%3BAH%3Acenter%3BBGC%3AFFFFFF%3BLBGC%3AFFFFFF%3BALC%3A0000FF%3BLC%3A0000FF%3BT%3A000000%3BGFNT%3A0000FF%3BGIMP%3A0000FF%3BLH%3A0%3BLW%3A0%3BL%3Ahttp%3A%2F%2Fwww.cheatcc.com%2Fccclink.gif%3BS%3Ahttp%3A%2F%2Fwww.cheatcc.com%2Findex2.html%3BFORID%3A11"
   },
@@ -26397,7 +26397,7 @@ export const bangs = [
   },
   {
     "d": "play.google.com",
-    "s": "Google Store",
+    "s": "Google Play",
     "t": "gapp",
     "u": "https://play.google.com/store/search?q={{{s}}}"
   },
@@ -26475,7 +26475,7 @@ export const bangs = [
   },
   {
     "d": "gatherer.wizards.com",
-    "s": "Gatherer",
+    "s": "MTG Gatherer",
     "t": "gatherer",
     "u": "http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[{{{s}}}]"
   },
@@ -26511,7 +26511,7 @@ export const bangs = [
   },
   {
     "d": "gamebanana.com",
-    "s": "GameBanana",
+    "s": "GameBanana Skins",
     "t": "gban",
     "u": "http://gamebanana.com/skins/search?search={{{s}}} "
   },
@@ -26595,7 +26595,7 @@ export const bangs = [
   },
   {
     "d": "www.google.com",
-    "s": "Books.google.com",
+    "s": "Google Books",
     "t": "gbooks",
     "u": "https://www.google.com/search?nfpr=1&tbm=bks&q={{{s}}}"
   },
@@ -26739,7 +26739,7 @@ export const bangs = [
   },
   {
     "d": "www.google.hr",
-    "s": "Google",
+    "s": "Google Croatia",
     "t": "gcro",
     "u": "https://www.google.hr/#q={{{s}}}&*"
   },
@@ -26787,7 +26787,7 @@ export const bangs = [
   },
   {
     "d": "www.google.com",
-    "s": "Google (Past Day)",
+    "s": "Google (Past 24h)",
     "t": "gday",
     "u": "http://www.google.com/search?q={{{s}}}&tbs=qdr:d"
   },
@@ -26853,7 +26853,7 @@ export const bangs = [
   },
   {
     "d": "www.gandhi.com.mx",
-    "s": "www.gandhi.com.mx",
+    "s": "Librerías Gandhi",
     "t": "gdhimx",
     "u": "http://www.gandhi.com.mx/catalogsearch/result/?q={{{s}}} "
   },
@@ -26955,7 +26955,7 @@ export const bangs = [
   },
   {
     "d": "ffxiv.gamerescape.com",
-    "s": "Gamers Escape FFXIV",
+    "s": "Gamer Escape FFXIV Wiki",
     "t": "gearr",
     "u": "http://ffxiv.gamerescape.com/wiki/Special:Search?search={{{s}}}"
   },
@@ -27039,7 +27039,7 @@ export const bangs = [
   },
   {
     "d": "dictionnaire.reverso.net",
-    "s": "Reverso",
+    "s": "Reverso German-French",
     "t": "gefr",
     "u": "http://dictionnaire.reverso.net/allemand-francais/{{{s}}}"
   },
@@ -27057,7 +27057,7 @@ export const bangs = [
   },
   {
     "d": "geizhals.at",
-    "s": "Geizhals",
+    "s": "Geizhals Österreich",
     "t": "geizhalsat",
     "u": "https://geizhals.at/?in=&fs={{{s}}}"
   },
@@ -27171,7 +27171,7 @@ export const bangs = [
   },
   {
     "d": "genius.com",
-    "s": "genius.com",
+    "s": "Genius",
     "t": "genius",
     "u": "https://genius.com/search?q={{{s}}}"
   },
@@ -27195,7 +27195,7 @@ export const bangs = [
   },
   {
     "d": "packages.gentoo.org",
-    "s": "https://packages.gentoo.org/",
+    "s": "Gentoo Packages",
     "t": "gentoopkg",
     "u": "https://packages.gentoo.org/packages/search?q={{{s}}}"
   },
@@ -27315,7 +27315,7 @@ export const bangs = [
   },
   {
     "d": "www.ge-tracker.com",
-    "s": "GE-Trakcer",
+    "s": "GE-Tracker",
     "t": "ge-t",
     "u": "https://www.ge-tracker.com/names/{{{s}}}"
   },
@@ -27453,7 +27453,7 @@ export const bangs = [
   },
   {
     "d": "fonts.google.com",
-    "s": "Google font",
+    "s": "Google Fonts",
     "t": "gfont",
     "u": "https://fonts.google.com/?query={{{s}}}"
   },
@@ -27609,7 +27609,7 @@ export const bangs = [
   },
   {
     "d": "github.com",
-    "s": "Github (code search)",
+    "s": "GitHub Code",
     "t": "ghcode",
     "u": "https://github.com/search?utf8=✓&q={{{s}}}&type=Code"
   },
@@ -27669,7 +27669,7 @@ export const bangs = [
   },
   {
     "d": "github.com",
-    "s": "Github",
+    "s": "GitHub Repo",
     "t": "ghr",
     "u": "https://github.com/{{{s}}}"
   },
@@ -27699,7 +27699,7 @@ export const bangs = [
   },
   {
     "d": "github.com",
-    "s": "GitHub",
+    "s": "GitHub Users",
     "t": "ghuser",
     "u": "https://github.com/search?type=Users&q={{{s}}}"
   },
@@ -27717,7 +27717,7 @@ export const bangs = [
   },
   {
     "d": "www.giallozafferano.it",
-    "s": "https://www.giallozafferano.it/",
+    "s": "GialloZafferano",
     "t": "giallozafferano",
     "u": "https://www.giallozafferano.it/ricerca-ricette/{{{s}}}"
   },
@@ -27963,13 +27963,13 @@ export const bangs = [
   },
   {
     "d": "gis.stackexchange.com",
-    "s": "Stack Exchange",
+    "s": "GIS Stack Exchange",
     "t": "gisse",
     "u": "https://gis.stackexchange.com/search?q={{{s}}}"
   },
   {
     "d": "gis.stackexchange.com",
-    "s": "GIS StackExchange",
+    "s": "GIS Stack Exchange",
     "t": "gisstackexchange",
     "u": "http://gis.stackexchange.com/search?q={{{s}}} "
   },
@@ -28047,7 +28047,7 @@ export const bangs = [
   },
   {
     "d": "git-scm.com",
-    "s": "Git",
+    "s": "Git Documentation",
     "t": "git-scm",
     "u": "http://git-scm.com/search/results?search={{{s}}}"
   },
@@ -28065,7 +28065,7 @@ export const bangs = [
   },
   {
     "d": "www.google.com",
-    "s": "Google Image",
+    "s": "Google Search by Image",
     "t": "giurl",
     "u": "https://www.google.com/searchbyimage?image_url={{{s}}}"
   },
@@ -28155,7 +28155,7 @@ export const bangs = [
   },
   {
     "d": "www.google.com",
-    "s": "Google",
+    "s": "Google Link Search",
     "t": "glink",
     "u": "http://www.google.com/search?as_lq={{{s}}}&hl=en&btnG=Search"
   },
@@ -28323,7 +28323,7 @@ export const bangs = [
   },
   {
     "d": "mail.google.com",
-    "s": "GMail.com",
+    "s": "Gmail",
     "t": "gmail",
     "u": "https://mail.google.com/mail/#search/{{{s}}}"
   },
@@ -28401,7 +28401,7 @@ export const bangs = [
   },
   {
     "d": "www.google.com",
-    "s": "Google Maps Directions With Two Addresses",
+    "s": "Google Maps Directions",
     "t": "gmd",
     "u": "https://www.google.com/maps/dir/{{{s}}}"
   },
@@ -28521,7 +28521,7 @@ export const bangs = [
   },
   {
     "d": "www.google.com.mx",
-    "s": "Google",
+    "s": "Google Mexico",
     "t": "gmx",
     "u": "https://www.google.com.mx/#q={{{s}}}"
   },
@@ -29025,13 +29025,13 @@ export const bangs = [
   },
   {
     "d": "www.google.com",
-    "s": "Google Image",
+    "s": "Google Images",
     "t": "googleimg",
     "u": "https://www.google.com/search?q={{{s}}}&tbs=imgo:1&udm=2"
   },
   {
     "d": "www.google.co.in",
-    "s": "duckduckgo",
+    "s": "Google India",
     "t": "googlein",
     "u": "https://www.google.co.in/search?q={{{s}}}"
   },
@@ -29073,7 +29073,7 @@ export const bangs = [
   },
   {
     "d": "play.google.com",
-    "s": "Google Play Store",
+    "s": "Google Play",
     "t": "googleplay",
     "u": "https://play.google.com/store/search?q={{{s}}}"
   },
@@ -29175,7 +29175,7 @@ export const bangs = [
   },
   {
     "d": "golang.org",
-    "s": "golang.org",
+    "s": "Go Package Reference",
     "t": "gopkg",
     "u": "https://golang.org/pkg/{{{s}}}"
   },
@@ -29277,7 +29277,7 @@ export const bangs = [
   },
   {
     "d": "www.gouletpens.com",
-    "s": "The Goulet Pen Company",
+    "s": "Goulet Pen Company",
     "t": "goulet",
     "u": "https://www.gouletpens.com/pages/search-results?limit=24&q={{{s}}}"
   },
@@ -29445,7 +29445,7 @@ export const bangs = [
   },
   {
     "d": "play.google.com",
-    "s": "Google Play Store",
+    "s": "Google Play",
     "t": "gplay",
     "u": "https://play.google.com/store/search?q={{{s}}} "
   },
@@ -29541,7 +29541,7 @@ export const bangs = [
   },
   {
     "d": "www.gotquestions.org",
-    "s": "Got Questions",
+    "s": "GotQuestions",
     "t": "gq+",
     "u": "https://www.gotquestions.org/search.php?zoom_query={{{s}}}"
   },
@@ -29829,7 +29829,7 @@ export const bangs = [
   },
   {
     "d": "www.google.de",
-    "s": "Google Maps Route",
+    "s": "Google Maps Directions (DE)",
     "t": "groute",
     "u": "https://www.google.de/maps/dir/{{{s}}}"
   },
@@ -29955,7 +29955,7 @@ export const bangs = [
   },
   {
     "d": "docs.google.com",
-    "s": "Google Spreadsheets",
+    "s": "Google Sheets",
     "t": "gsheet",
     "u": "https://docs.google.com/spreadsheets/u/0/?q={{{s}}}"
   },
@@ -29967,7 +29967,7 @@ export const bangs = [
   },
   {
     "d": "docs.google.com",
-    "s": "Google Spreadsheets",
+    "s": "Google Sheets",
     "t": "gsh",
     "u": "https://docs.google.com/spreadsheets/u/0/?q={{{s}}}"
   },
@@ -30009,7 +30009,7 @@ export const bangs = [
   },
   {
     "d": "www.gsmarena.com",
-    "s": "GSM Arena",
+    "s": "GSMArena",
     "t": "gsma",
     "u": "http://www.gsmarena.com/results.php3?sName={{{s}}}"
   },
@@ -30057,7 +30057,7 @@ export const bangs = [
   },
   {
     "d": "docs.google.com",
-    "s": "Google Spreadsheets",
+    "s": "Google Sheets",
     "t": "gspreadsheets",
     "u": "https://docs.google.com/spreadsheets/u/0/?q={{{s}}}"
   },
@@ -30069,7 +30069,7 @@ export const bangs = [
   },
   {
     "d": "google.com",
-    "s": "Google with SSL",
+    "s": "Google",
     "t": "gssl",
     "u": "https://google.com/search?q={{{s}}}"
   },
@@ -30093,7 +30093,7 @@ export const bangs = [
   },
   {
     "d": "www.google.com",
-    "s": "Google Shopping US",
+    "s": "Google Shopping",
     "t": "gsus",
     "u": "https://www.google.com/search?udm=28&q={{{s}}}"
   },
@@ -30423,19 +30423,19 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Detect language to German",
+    "s": "Google Translate to German",
     "t": "gtde",
     "u": "https://translate.google.com/#auto/de/{{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "Detect language to Dutch",
+    "s": "Google Translate to Dutch",
     "t": "gt-dutch",
     "u": "https://translate.google.com/#auto/nl/{{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "Detect language to Dutch",
+    "s": "Google Translate to Dutch",
     "t": "gtdutch",
     "u": "https://translate.google.com/#auto/nl/{{{s}}}"
   },
@@ -30447,13 +30447,13 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Detect language to English",
+    "s": "Google Translate",
     "t": "gten",
     "u": "https://translate.google.com/#auto/en/{{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate en->fr",
     "t": "gtenfr",
     "u": "https://translate.google.com/#en/fr/{{{s}}}"
   },
@@ -30465,13 +30465,13 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Detect language to English",
+    "s": "Google Translate",
     "t": "gt-english",
     "u": "https://translate.google.com/#auto/en/{{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "Detect language to English",
+    "s": "Google Translate",
     "t": "gtenglish",
     "u": "https://translate.google.com/#auto/en/{{{s}}}"
   },
@@ -30573,19 +30573,19 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Detect language to French",
+    "s": "Google Translate to French",
     "t": "gtfr",
     "u": "https://translate.google.com/#auto/fr/{{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "Detect language to French",
+    "s": "Google Translate to French",
     "t": "gt-french",
     "u": "https://translate.google.com/#auto/fr/{{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "Detect language to French",
+    "s": "Google Translate to French",
     "t": "gtfrench",
     "u": "https://translate.google.com/#auto/fr/{{{s}}}"
   },
@@ -30897,19 +30897,19 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Detect language to Japanese",
+    "s": "Google Translate to Japanese",
     "t": "gtja",
     "u": "https://translate.google.com/#auto/ja/{{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "Detect language to Japanese",
+    "s": "Google Translate to Japanese",
     "t": "gt-japanese",
     "u": "https://translate.google.com/#auto/ja/{{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "Detect language to Japanese",
+    "s": "Google Translate to Japanese",
     "t": "gtjapanese",
     "u": "https://translate.google.com/#auto/ja/{{{s}}}"
   },
@@ -30999,19 +30999,19 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Detect language to Korean",
+    "s": "Google Translate to Korean",
     "t": "gtko",
     "u": "https://translate.google.com/#auto/ko/{{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "Detect language to Korean",
+    "s": "Google Translate to Korean",
     "t": "gt-korean",
     "u": "https://translate.google.com/#auto/ko/{{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "Detect language to Korean",
+    "s": "Google Translate to Korean",
     "t": "gtkorean",
     "u": "https://translate.google.com/#auto/ko/{{{s}}}"
   },
@@ -31029,7 +31029,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate la->nl",
     "t": "gtlanl",
     "u": "https://translate.google.com/#la/nl/{{{s}}}"
   },
@@ -31299,13 +31299,13 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Detect language to Dutch",
+    "s": "Google Translate to Dutch",
     "t": "gtnl",
     "u": "https://translate.google.com/#auto/nl/{{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "google translate",
+    "s": "Google Translate nl->de",
     "t": "gt-nl-du",
     "u": "https://translate.google.com/m/translate#nl/de/{{{s}}}"
   },
@@ -31401,7 +31401,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate to French",
     "t": "gtrad",
     "u": "http://translate.google.com/#auto/fr/{{{s}}}"
   },
@@ -31569,7 +31569,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate to Spanish",
+    "s": "Google Translate en->es",
     "t": "gtsp",
     "u": "https://translate.google.com/#en/es/{{{s}}}"
   },
@@ -31959,7 +31959,7 @@ export const bangs = [
   },
   {
     "d": "www.guenstiger.de",
-    "s": "Günstiger.de",
+    "s": "guenstiger.de",
     "t": "guenstiger",
     "u": "http://www.guenstiger.de/Katalog/Preis.pl?suche={{{s}}}"
   },
@@ -32019,7 +32019,7 @@ export const bangs = [
   },
   {
     "d": "www.gumtree.com.au",
-    "s": "Gumtree",
+    "s": "Gumtree Australia",
     "t": "gumau",
     "u": "http://www.gumtree.com.au/s-{{{s}}}/k0"
   },
@@ -32355,7 +32355,7 @@ export const bangs = [
   },
   {
     "d": "chrome.google.com",
-    "s": "Google WebStore XT",
+    "s": "Chrome Web Store Extensions",
     "t": "gws",
     "u": "https://chrome.google.com/webstore/search/{{{s}}}?_category=extensions"
   },
@@ -32367,7 +32367,7 @@ export const bangs = [
   },
   {
     "d": "www.ghanawebsolutions.com",
-    "s": "GWS Online GH",
+    "s": "Ghana Web Solutions",
     "t": "gwsonlinegh",
     "u": "https://www.ghanawebsolutions.com/search.php?q={{{s}}}"
   },
@@ -32397,7 +32397,7 @@ export const bangs = [
   },
   {
     "d": "google.com",
-    "s": "Google",
+    "s": "Google Past Year",
     "t": "gy",
     "u": "https://google.com/search?q={{{s}}} &tbs=qdr:y"
   },
@@ -32439,7 +32439,7 @@ export const bangs = [
   },
   {
     "d": "www.giallozafferano.it",
-    "s": "Giallo Zafferano",
+    "s": "GialloZafferano",
     "t": "gzric",
     "u": "http://www.giallozafferano.it/ricerca-ricette/{{{s}}} "
   },
@@ -32799,7 +32799,7 @@ export const bangs = [
   },
   {
     "d": "www.humblebundle.com",
-    "s": "Humblebundle",
+    "s": "Humble Store",
     "t": "hb",
     "u": "https://www.humblebundle.com/store/search?search={{{s}}}"
   },
@@ -32919,7 +32919,7 @@ export const bangs = [
   },
   {
     "d": "www.homedepot.com",
-    "s": "Home Depot",
+    "s": "The Home Depot",
     "t": "hdx",
     "u": "http://www.homedepot.com/s/{{{s}}}"
   },
@@ -33051,7 +33051,7 @@ export const bangs = [
   },
   {
     "d": "hub.helm.sh",
-    "s": "Helm Hub",
+    "s": "Helm Charts",
     "t": "helmh",
     "u": "https://hub.helm.sh/charts?q={{{s}}}"
   },
@@ -33093,7 +33093,7 @@ export const bangs = [
   },
   {
     "d": "www.hepsiburada.com",
-    "s": "Hepsi Burada",
+    "s": "Hepsiburada",
     "t": "hepsib",
     "u": "http://www.hepsiburada.com/ara?q={{{s}}}"
   },
@@ -33249,7 +33249,7 @@ export const bangs = [
   },
   {
     "d": "www.haskell.org",
-    "s": "haskell.org/hoogle",
+    "s": "Hoogle",
     "t": "hgl",
     "u": "https://www.haskell.org/hoogle/?hoogle={{{s}}}"
   },
@@ -33297,7 +33297,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google translate English to Hindi",
+    "s": "Google Translate hi->en",
     "t": "hi2en",
     "u": "https://translate.google.com/#view=home&op=translate&sl=hi&tl=en&text={{{s}}}"
   },
@@ -33513,7 +33513,7 @@ export const bangs = [
   },
   {
     "d": "howlongtobeat.com",
-    "s": "How Long to Beat",
+    "s": "HowLongToBeat",
     "t": "hlb",
     "u": "https://howlongtobeat.com/?q={{{s}}}"
   },
@@ -33549,7 +33549,7 @@ export const bangs = [
   },
   {
     "d": "howlongtobeat.com",
-    "s": "How Long To Beat",
+    "s": "HowLongToBeat",
     "t": "hltb",
     "u": "https://howlongtobeat.com/?q={{{s}}}"
   },
@@ -33837,13 +33837,13 @@ export const bangs = [
   },
   {
     "d": "www.whoishostingthis.com",
-    "s": "WhoIsHostingThis",
+    "s": "Who Is Hosting This?",
     "t": "hosting",
     "u": "http://www.whoishostingthis.com/?q={{{s}}}"
   },
   {
     "d": "networking.ringofsaturn.com",
-    "s": "IP Lookup",
+    "s": "dig Lookup",
     "t": "host",
     "u": "http://networking.ringofsaturn.com/Tools/dig.php?domain=ANY+{{{s}}}"
   },
@@ -33885,7 +33885,7 @@ export const bangs = [
   },
   {
     "d": "www.hotstar.com",
-    "s": "Hotsar",
+    "s": "Hotstar",
     "t": "hotsar",
     "u": "http://www.hotstar.com/search?q={{{s}}}"
   },
@@ -33975,7 +33975,7 @@ export const bangs = [
   },
   {
     "d": "www.howstuffworks.com",
-    "s": "How Stuff Works",
+    "s": "HowStuffWorks",
     "t": "howstuffworks",
     "u": "http://www.howstuffworks.com/search.php?terms={{{s}}}"
   },
@@ -34179,7 +34179,7 @@ export const bangs = [
   },
   {
     "d": "http.cat",
-    "s": "https://http.cat/",
+    "s": "HTTP Status Cats",
     "t": "htcat",
     "u": "https://http.cat/{{{s}}}"
   },
@@ -34641,7 +34641,7 @@ export const bangs = [
   },
   {
     "d": "web.archive.org",
-    "s": "Internet Archive",
+    "s": "Wayback Machine",
     "t": "ia",
     "u": "https://web.archive.org/web/*/{{{s}}}"
   },
@@ -34665,7 +34665,7 @@ export const bangs = [
   },
   {
     "d": "www.archive.org",
-    "s": "archive.org",
+    "s": "Internet Archive",
     "t": "iarchive",
     "u": "http://www.archive.org/search.php?query={{{s}}} "
   },
@@ -34779,7 +34779,7 @@ export const bangs = [
   },
   {
     "d": "www.google.ca",
-    "s": "google canada",
+    "s": "Google Images Canada",
     "t": "ica",
     "u": "https://www.google.ca/imghp?{{{s}}}"
   },
@@ -34947,7 +34947,7 @@ export const bangs = [
   },
   {
     "d": "www.idealo.de",
-    "s": "idealo",
+    "s": "idealo.de",
     "t": "idealode",
     "u": "http://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q={{{s}}}"
   },
@@ -34983,7 +34983,7 @@ export const bangs = [
   },
   {
     "d": "www.idealo.de",
-    "s": "idealo",
+    "s": "idealo.de",
     "t": "ide",
     "u": "http://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q={{{s}}}"
   },
@@ -35025,7 +35025,7 @@ export const bangs = [
   },
   {
     "d": "www.idealo.de",
-    "s": "idealo",
+    "s": "idealo.de",
     "t": "id",
     "u": "http://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q={{{s}}}"
   },
@@ -35037,7 +35037,7 @@ export const bangs = [
   },
   {
     "d": "idioms.thefreedictionary.com",
-    "s": "Idioms The Free Dictionary",
+    "s": "The Free Dictionary (Idioms)",
     "t": "idiom",
     "u": "http://idioms.thefreedictionary.com/{{{s}}}"
   },
@@ -35109,7 +35109,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "duckduckgo",
+    "s": "DuckDuckGo (.ie sites)",
     "t": "ie",
     "u": "https://duckduckgo.com/?q=site%3Aie+{{{s}}}"
   },
@@ -35277,7 +35277,7 @@ export const bangs = [
   },
   {
     "d": "inspirehep.net",
-    "s": "InspireHEP",
+    "s": "INSPIRE-HEP",
     "t": "ihep",
     "u": "http://inspirehep.net/search?p={{{s}}}"
   },
@@ -35295,7 +35295,7 @@ export const bangs = [
   },
   {
     "d": "www.isitdownrightnow.com",
-    "s": "https://www.isitdownrightnow.com/",
+    "s": "Is It Down Right Now?",
     "t": "iid",
     "u": "https://www.isitdownrightnow.com/{{{s}}}.html"
   },
@@ -35433,7 +35433,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuckGo Images",
+    "s": "DuckDuckGo Images (Large)",
     "t": "il",
     "u": "https://duckduckgo.com/?q={{{s}}}&ia=images&iax=images&iaf=size%3Aimagesize-large"
   },
@@ -35919,7 +35919,7 @@ export const bangs = [
   },
   {
     "d": "www.infopedia.pt",
-    "s": "Infopédia",
+    "s": "Dicionário Infopédia da Língua Portuguesa",
     "t": "infopedia",
     "u": "http://www.infopedia.pt/dicionarios/lingua-portuguesa/{{{s}}}"
   },
@@ -35973,7 +35973,7 @@ export const bangs = [
   },
   {
     "d": "invidio.us",
-    "s": "Invidio.us",
+    "s": "Invidious",
     "t": "in",
     "u": "https://invidio.us/search?q={{{s}}}"
   },
@@ -36117,7 +36117,7 @@ export const bangs = [
   },
   {
     "d": "inspirehep.net",
-    "s": "Inspire HEP ",
+    "s": "INSPIRE-HEP",
     "t": "inspire",
     "u": "http://inspirehep.net/search?p={{{s}}}"
   },
@@ -36135,7 +36135,7 @@ export const bangs = [
   },
   {
     "d": "wiki.installgentoo.com",
-    "s": "Gentoo Wiki",
+    "s": "InstallGentoo Wiki",
     "t": "installgentoo",
     "u": "https://wiki.installgentoo.com/index.php/{{{s}}}"
   },
@@ -36273,7 +36273,7 @@ export const bangs = [
   },
   {
     "d": "invidio.us",
-    "s": "Invidio.us",
+    "s": "Invidious",
     "t": "invid",
     "u": "https://invidio.us/search?q={{{s}}}"
   },
@@ -36321,7 +36321,7 @@ export const bangs = [
   },
   {
     "d": "imgops.com",
-    "s": "Iops",
+    "s": "ImgOps",
     "t": "iops",
     "u": "http://imgops.com/{{{s}}}"
   },
@@ -36459,7 +36459,7 @@ export const bangs = [
   },
   {
     "d": "www.ip-tracker.org",
-    "s": "IPTracker",
+    "s": "IP Tracker",
     "t": "iptrack",
     "u": "http://www.ip-tracker.org/locator/ip-lookup.php?ip={{{s}}}"
   },
@@ -36639,7 +36639,7 @@ export const bangs = [
   },
   {
     "d": "downforeveryoneorjustme.com",
-    "s": "Is It Down For Everyone Or Just Me?",
+    "s": "Down for Everyone or Just Me",
     "t": "isitdown",
     "u": "https://downforeveryoneorjustme.com/{{{s}}}"
   },
@@ -36693,13 +36693,13 @@ export const bangs = [
   },
   {
     "d": "www.downforeveryoneorjustme.com",
-    "s": "Down For Everyone Or Just Me?",
+    "s": "Down for Everyone or Just Me",
     "t": "isoffline",
     "u": "http://www.downforeveryoneorjustme.com/{{{s}}}"
   },
   {
     "d": "www.downforeveryoneorjustme.com",
-    "s": "Down For Everyone Or Just Me?",
+    "s": "Down for Everyone or Just Me",
     "t": "isonline",
     "u": "http://www.downforeveryoneorjustme.com/{{{s}}}"
   },
@@ -36753,7 +36753,7 @@ export const bangs = [
   },
   {
     "d": "downforeveryoneorjustme.com",
-    "s": "Is It Down For Everyone Or Just Me?",
+    "s": "Down for Everyone or Just Me",
     "t": "isup",
     "u": "https://downforeveryoneorjustme.com/{{{s}}}"
   },
@@ -36855,7 +36855,7 @@ export const bangs = [
   },
   {
     "d": "itunes.apple.com",
-    "s": "iTunes ",
+    "s": "iTunes Artist",
     "t": "itunesartist",
     "u": "https://itunes.apple.com/us/artist/{{{s}}}"
   },
@@ -36903,7 +36903,7 @@ export const bangs = [
   },
   {
     "d": "google.com",
-    "s": "Google",
+    "s": "Google Search by Image",
     "t": "iurl",
     "u": "http://google.com/searchbyimage?image_url={{{s}}}"
   },
@@ -36999,7 +36999,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google translate",
+    "s": "Google Translate ja->en",
     "t": "ja2en",
     "u": "https://translate.google.com/#ja/en/{{{s}}}"
   },
@@ -37035,7 +37035,7 @@ export const bangs = [
   },
   {
     "d": "www.j-archive.com",
-    "s": "j-archive",
+    "s": "J! Archive",
     "t": "ja",
     "u": "http://www.j-archive.com/search.php?search={{{s}}}"
   },
@@ -37155,13 +37155,13 @@ export const bangs = [
   },
   {
     "d": "docs.oracle.com",
-    "s": "Java Oracle documenation",
+    "s": "Java Documentation (Oracle)",
     "t": "java9",
     "u": "http://docs.oracle.com/apps/search/search.jsp?category=java&q={{{s}}}"
   },
   {
     "d": "search.oracle.com",
-    "s": "Oracle",
+    "s": "JavaFX 8 API (Oracle)",
     "t": "javafx",
     "u": "https://search.oracle.com/search/search?num=10&exttimeout=false&q={{{s}}}+url:/javase/8/javafx/api&group=Documentation"
   },
@@ -37185,7 +37185,7 @@ export const bangs = [
   },
   {
     "d": "developer.mozilla.org",
-    "s": "JavaScript Docs",
+    "s": "Mozilla Developer Network",
     "t": "javascript",
     "u": "https://developer.mozilla.org/search?q={{{s}}}"
   },
@@ -37197,7 +37197,7 @@ export const bangs = [
   },
   {
     "d": "ja.wikipedia.org",
-    "s": "Japanese Wikipedia",
+    "s": "Wikipedia in Japanese",
     "t": "jawiki",
     "u": "https://ja.wikipedia.org/wiki/{{{s}}} "
   },
@@ -37317,7 +37317,7 @@ export const bangs = [
   },
   {
     "d": "docs.oracle.com",
-    "s": "Java Docs",
+    "s": "Java Documentation (Oracle)",
     "t": "jdk",
     "u": "http://docs.oracle.com/apps/search/search.jsp?category=java&q={{{s}}}"
   },
@@ -37383,7 +37383,7 @@ export const bangs = [
   },
   {
     "d": "items.jellyneo.net",
-    "s": "JellyNeo",
+    "s": "Jellyneo Item Database",
     "t": "jellyneo",
     "u": "https://items.jellyneo.net/search/?name={{{s}}}"
   },
@@ -37509,7 +37509,7 @@ export const bangs = [
   },
   {
     "d": "jisho.org",
-    "s": "Jisho.org",
+    "s": "Jisho",
     "t": "ji",
     "u": "https://jisho.org/search/{{{s}}}"
   },
@@ -37617,7 +37617,7 @@ export const bangs = [
   },
   {
     "d": "jovemnerd.com.br",
-    "s": "Joven Nerd",
+    "s": "Jovem Nerd",
     "t": "jnn",
     "u": "https://jovemnerd.com.br/?s={{{s}}}"
   },
@@ -37689,7 +37689,7 @@ export const bangs = [
   },
   {
     "d": "joemonster.org",
-    "s": "JoeMonster",
+    "s": "Joe Monster",
     "t": "joe",
     "u": "http://joemonster.org/search.php?q={{{s}}}"
   },
@@ -37785,7 +37785,7 @@ export const bangs = [
   },
   {
     "d": "jovemnerd.com.br",
-    "s": "JovemNerd",
+    "s": "Jovem Nerd",
     "t": "jovemnerd",
     "u": "http://jovemnerd.com.br/?s={{{s}}}"
   },
@@ -37815,7 +37815,7 @@ export const bangs = [
   },
   {
     "d": "www.jetpens.com",
-    "s": "Jet Pens",
+    "s": "JetPens",
     "t": "jp",
     "u": "http://www.jetpens.com/search?q={{{s}}}"
   },
@@ -38187,7 +38187,7 @@ export const bangs = [
   },
   {
     "d": "www.jeuxvideo.com",
-    "s": "JeuxVideo",
+    "s": "jeuxvideo.com",
     "t": "jv",
     "u": "http://www.jeuxvideo.com/recherche.php?q={{{s}}}"
   },
@@ -38235,7 +38235,7 @@ export const bangs = [
   },
   {
     "d": "www.jwpepper.com",
-    "s": "J.W. Pepper",
+    "s": "J.W. Pepper Sheet Music",
     "t": "jwp",
     "u": "http://www.jwpepper.com/sheet-music/search.jsp?keywords={{{s}}}"
   },
@@ -38445,7 +38445,7 @@ export const bangs = [
   },
   {
     "d": "www.kaskus.co.id",
-    "s": "Kaskus - The Largest Indonesian Community",
+    "s": "Kaskus",
     "t": "kaskus",
     "u": "https://www.kaskus.co.id/search?q={{{s}}}"
   },
@@ -38571,7 +38571,7 @@ export const bangs = [
   },
   {
     "d": "code.kx.com",
-    "s": "kx",
+    "s": "KX Reference",
     "t": "kdb",
     "u": "https://code.kx.com/q/search?query={{{s}}}"
   },
@@ -38667,7 +38667,7 @@ export const bangs = [
   },
   {
     "d": "www.gyakorikerdesek.hu",
-    "s": "Gyakorikérdések",
+    "s": "Gyakorikérdések.hu",
     "t": "kerdes",
     "u": "https://www.gyakorikerdesek.hu/kereses.php?keres={{{s}}}"
   },
@@ -39021,7 +39021,7 @@ export const bangs = [
   },
   {
     "d": "kitsu.io",
-    "s": "Kitsu",
+    "s": "Kitsu Anime",
     "t": "kitsu",
     "u": "https://kitsu.io/anime?text={{{s}}}"
   },
@@ -39033,7 +39033,7 @@ export const bangs = [
   },
   {
     "d": "kivy.org",
-    "s": "Kivy API Reference",
+    "s": "Kivy API docs",
     "t": "kivy",
     "u": "http://kivy.org/docs/search.html?check_keywords=yes&area=default&q={{{s}}}"
   },
@@ -39123,7 +39123,7 @@ export const bangs = [
   },
   {
     "d": "www.ebay-kleinanzeigen.de",
-    "s": "eBay Kleinanzeigen",
+    "s": "Kleinanzeigen",
     "t": "klein",
     "u": "https://www.ebay-kleinanzeigen.de/{{{s}}}/k0"
   },
@@ -39291,7 +39291,7 @@ export const bangs = [
   },
   {
     "d": "koji.fedoraproject.org",
-    "s": "Fedora Koji",
+    "s": "Fedora: Koji package search",
     "t": "kojipkg",
     "u": "http://koji.fedoraproject.org/koji/search?match=glob&type=package&terms={{{s}}}"
   },
@@ -39321,13 +39321,13 @@ export const bangs = [
   },
   {
     "d": "kol.coldfront.net",
-    "s": "The KoL Wiki",
+    "s": "A KoL Wiki",
     "t": "kolwiki",
     "u": "http://kol.coldfront.net/thekolwiki/index.php?title=Special%3ASearch&profile=default&search={{{s}}}&fulltext=Search"
   },
   {
     "d": "kol.coldfront.net",
-    "s": "Kingdom of Loathing Wiki",
+    "s": "The KoLwiki",
     "t": "kolw",
     "u": "http://kol.coldfront.net/thekolwiki/index.php/Special:Search?search={{{s}}}&go=Go"
   },
@@ -39369,7 +39369,7 @@ export const bangs = [
   },
   {
     "d": "de.bab.la",
-    "s": "Reverso Konjugator",
+    "s": "bab.la Konjugation",
     "t": "konj",
     "u": "http://de.bab.la/konjugieren/deutsch/{{{s}}}"
   },
@@ -39645,7 +39645,7 @@ export const bangs = [
   },
   {
     "d": "kitsu.io",
-    "s": "kitsu.io",
+    "s": "Kitsu Anime",
     "t": "ksu",
     "u": "https://kitsu.io/anime?text={{{s}}}"
   },
@@ -39759,7 +39759,7 @@ export const bangs = [
   },
   {
     "d": "www.kununu.com",
-    "s": "kununu",
+    "s": "kununu.com",
     "t": "kununu",
     "u": "https://www.kununu.com/de/search#/?q={{{s}}}&country=COUNTRY_DE"
   },
@@ -39813,7 +39813,7 @@ export const bangs = [
   },
   {
     "d": "www.kvraudio.com",
-    "s": "KVR",
+    "s": "KVR Audio",
     "t": "kvraudio",
     "u": "http://www.kvraudio.com/q.php?search=1&q={{{s}}}"
   },
@@ -39837,7 +39837,7 @@ export const bangs = [
   },
   {
     "d": "code.kx.com",
-    "s": "kx Reference",
+    "s": "KX Reference",
     "t": "kxref",
     "u": "https://code.kx.com/q/search?query={{{s}}}"
   },
@@ -39873,7 +39873,7 @@ export const bangs = [
   },
   {
     "d": "www.love2d.org",
-    "s": "Love2D Wiki",
+    "s": "LÖVE Wiki",
     "t": "l2d",
     "u": "http://www.love2d.org/w/index.php?search={{{s}}}"
   },
@@ -40005,7 +40005,7 @@ export const bangs = [
   },
   {
     "d": "en.langenscheidt.com",
-    "s": "Langenscheidt",
+    "s": "Langenscheidt German-English",
     "t": "langen",
     "u": "https://en.langenscheidt.com/german-english/{{{s}}}"
   },
@@ -40113,7 +40113,7 @@ export const bangs = [
   },
   {
     "d": "www.larousse.fr",
-    "s": "Larousse French Dictionary",
+    "s": "Larousse (Français)",
     "t": "larousse",
     "u": "http://www.larousse.fr/dictionnaires/francais/{{{s}}}"
   },
@@ -40203,7 +40203,7 @@ export const bangs = [
   },
   {
     "d": "www.perseus.tufts.edu",
-    "s": "Latin Word Study Tool",
+    "s": "Perseus Latin Word Study Tool",
     "t": "latin",
     "u": "http://www.perseus.tufts.edu/hopper/morph?l={{{s}}}&la=la"
   },
@@ -40221,7 +40221,7 @@ export const bangs = [
   },
   {
     "d": "www.archives.nd.edu",
-    "s": "Whitaker's Latin",
+    "s": "Whitaker's Words",
     "t": "lat",
     "u": "http://www.archives.nd.edu/cgi-bin/wordz.pl?keyword={{{s}}}"
   },
@@ -40281,7 +40281,7 @@ export const bangs = [
   },
   {
     "d": "www.lazada.com.ph",
-    "s": "Lazada",
+    "s": "Lazada Philippines",
     "t": "laz",
     "u": "http://www.lazada.com.ph/catalog/?q={{{s}}}"
   },
@@ -40401,7 +40401,7 @@ export const bangs = [
   },
   {
     "d": "wiki.teamliquid.net",
-    "s": "Liquipedia CS:GO",
+    "s": "Liquipedia Counter-Strike Wiki",
     "t": "lcsgo",
     "u": "http://wiki.teamliquid.net/counterstrike/index.php?title=Special%3ASearch&search={{{s}}}&go=Go"
   },
@@ -40425,7 +40425,7 @@ export const bangs = [
   },
   {
     "d": "en.langenscheidt.com",
-    "s": "langenscheidt de-en",
+    "s": "Langenscheidt German-English",
     "t": "lde",
     "u": "https://en.langenscheidt.com/german-english/{{{s}}}"
   },
@@ -40491,7 +40491,7 @@ export const bangs = [
   },
   {
     "d": "www.learnersdictionary.com",
-    "s": "Learner's Dictionary",
+    "s": "Merriam-Webster's Learner's Dictionary",
     "t": "learnersdictionary",
     "u": "http://www.learnersdictionary.com/definition/{{{s}}}"
   },
@@ -40521,7 +40521,7 @@ export const bangs = [
   },
   {
     "d": "learnxinyminutes.com",
-    "s": "Learn X in Y",
+    "s": "Learn X in Y Minutes",
     "t": "learnxiny",
     "u": "https://learnxinyminutes.com/docs/{{{s}}}/"
   },
@@ -40575,7 +40575,7 @@ export const bangs = [
   },
   {
     "d": "www.linguee.com",
-    "s": "Linguee EN FR",
+    "s": "Linguee en-fr",
     "t": "lef",
     "u": "https://www.linguee.com/english-french/search?source=french&query={{{s}}}"
   },
@@ -40665,7 +40665,7 @@ export const bangs = [
   },
   {
     "d": "www.linguee.fr",
-    "s": "Linguee",
+    "s": "Linguee fr-en",
     "t": "lenfr",
     "u": "https://www.linguee.fr/francais-anglais/search?source=anglais&query={{{s}}}"
   },
@@ -40797,7 +40797,7 @@ export const bangs = [
   },
   {
     "d": "www.linguee.es",
-    "s": "Linguee",
+    "s": "Linguee es-en",
     "t": "les",
     "u": "http://www.linguee.es/espanol-ingles/search?source=auto&query={{{s}}}"
   },
@@ -40839,13 +40839,13 @@ export const bangs = [
   },
   {
     "d": "letras.mus.br",
-    "s": "Letras.mus.br",
+    "s": "Letras",
     "t": "letrasbr",
     "u": "http://letras.mus.br/?q={{{s}}}"
   },
   {
     "d": "letras.mus.br",
-    "s": "Letras.mus.br",
+    "s": "Letras",
     "t": "letras",
     "u": "http://letras.mus.br/?q={{{s}}} "
   },
@@ -41133,13 +41133,13 @@ export const bangs = [
   },
   {
     "d": "www.linguee.de",
-    "s": "Linguee (Deutsch/Englisch)",
+    "s": "Linguee de-en",
     "t": "lide",
     "u": "http://www.linguee.de/deutsch-englisch/search?source=auto&query={{{s}}}"
   },
   {
     "d": "www.linguee.de",
-    "s": "Linguee Deutsch <-> Français (German  <-> French)",
+    "s": "Linguee de-fr",
     "t": "lidf",
     "u": "https://www.linguee.de/deutsch-franzoesisch/search?source=auto&query={{{s}}}"
   },
@@ -41163,7 +41163,7 @@ export const bangs = [
   },
   {
     "d": "www.linguee.com",
-    "s": "Linguee",
+    "s": "Linguee en-de",
     "t": "liende",
     "u": "https://www.linguee.com/english-german/search?source=auto&query={{{s}}}"
   },
@@ -41181,7 +41181,7 @@ export const bangs = [
   },
   {
     "d": "www.linguee.fr",
-    "s": "Linguee Français <-> Deutsch (German <-> French) with French interface",
+    "s": "Linguee fr-de",
     "t": "lifd",
     "u": "https://www.linguee.fr/francais-allemand/search?source=auto&query={{{s}}}"
   },
@@ -41235,7 +41235,7 @@ export const bangs = [
   },
   {
     "d": "www.lightfm.com.au",
-    "s": "LightFM",
+    "s": "89.9 LightFM",
     "t": "lightfm",
     "u": "https://www.lightfm.com.au/?s={{{s}}}"
   },
@@ -41319,7 +41319,7 @@ export const bangs = [
   },
   {
     "d": "www.linguee.com.br",
-    "s": "Linguee",
+    "s": "Linguee pt-en",
     "t": "linbr",
     "u": "http://www.linguee.com.br/portugues-ingles/search?source=auto&query={{{s}}}"
   },
@@ -41337,25 +41337,25 @@ export const bangs = [
   },
   {
     "d": "www.linguee.de",
-    "s": "Linguee",
+    "s": "Linguee de-pt",
     "t": "lindp",
     "u": "http://www.linguee.de/deutsch-portugiesisch/search?source=auto&query={{{s}}}"
   },
   {
     "d": "www.linguee.com",
-    "s": "linguee",
+    "s": "Linguee en-fr",
     "t": "linef",
     "u": "https://www.linguee.com/english-french/search?source=auto&query={{{s}}}"
   },
   {
     "d": "www.linguee.com",
-    "s": "linguee",
+    "s": "Linguee en-de",
     "t": "lineg",
     "u": "http://www.linguee.com/english-german/search?source=german&query={{{s}}}"
   },
   {
     "d": "www.linguee.it",
-    "s": "Linguee",
+    "s": "Linguee it-en",
     "t": "linei",
     "u": "https://www.linguee.it/italiano-inglese/search?query={{{s}}}"
   },
@@ -41367,37 +41367,37 @@ export const bangs = [
   },
   {
     "d": "www.linguee.com",
-    "s": "linguee",
+    "s": "Linguee en-pt",
     "t": "linep",
     "u": "http://www.linguee.com/english-portuguese/?query={{{s}}}"
   },
   {
     "d": "www.linguee.es",
-    "s": "Linguee.es (ESP a ING)",
+    "s": "Linguee es-en",
     "t": "linesin",
     "u": "http://www.linguee.es/espanol-ingles/search?source=auto&query={{{s}}}"
   },
   {
     "d": "www.linguee.com",
-    "s": "linguee",
+    "s": "Linguee en-es",
     "t": "lines",
     "u": "http://www.linguee.com/english-spanish/?query={{{s}}}"
   },
   {
     "d": "www.linguee.fr",
-    "s": "Linguee",
+    "s": "Linguee fr-de",
     "t": "linfd",
     "u": "http://www.linguee.fr/francais-allemand/search?source=auto&query={{{s}}} "
   },
   {
     "d": "www.linguee.fr",
-    "s": "linguee",
+    "s": "Linguee fr-en",
     "t": "linfe",
     "u": "https://www.linguee.fr/francais-anglais/search?query= {{{s}}}"
   },
   {
     "d": "www.linguee.com",
-    "s": "linguee",
+    "s": "Linguee de-en",
     "t": "linge",
     "u": "http://www.linguee.com/deutsch-englisch/search?source=auto&query={{{s}}}"
   },
@@ -41409,13 +41409,13 @@ export const bangs = [
   },
   {
     "d": "www.linguee.fr",
-    "s": "Linguee (Fr-En)",
+    "s": "Linguee (en français)",
     "t": "lingfe",
     "u": "http://www.linguee.fr/francais-anglais/search?source=auto&query={{{s}}}"
   },
   {
     "d": "www.linguee.de",
-    "s": "Linguee",
+    "s": "Linguee de-fr",
     "t": "lingf",
     "u": "http://www.linguee.de/deutsch-franzoesisch/search?source=auto&query={{{s}}}"
   },
@@ -41427,7 +41427,7 @@ export const bangs = [
   },
   {
     "d": "www.linguee.fr",
-    "s": "Linguee",
+    "s": "Linguee fr-pt",
     "t": "lingfp",
     "u": "http://www.linguee.fr/francais-portugais/search?source=auto&query={{{s}}}"
   },
@@ -41451,13 +41451,13 @@ export const bangs = [
   },
   {
     "d": "www.linguee.fr",
-    "s": "Linguee",
+    "s": "Linguee fr-pt",
     "t": "lingpf",
     "u": "http://www.linguee.fr/francais-portugais/search?source=portugais&query={{{s}}}"
   },
   {
     "d": "www.linguee.de",
-    "s": "linguee",
+    "s": "Linguee de-pt",
     "t": "lingp",
     "u": "http://www.linguee.de/deutsch-portugiesisch/search?source=auto&query={{{s}}}"
   },
@@ -41475,19 +41475,19 @@ export const bangs = [
   },
   {
     "d": "www.linguee.de",
-    "s": "Linguee",
+    "s": "Linguee fr-en",
     "t": "lingueefe",
     "u": "https://www.linguee.de/francais-englisch/search?source=auto&query={{{s}}} "
   },
   {
     "d": "www.linguee.de",
-    "s": "Linguee",
+    "s": "Linguee de-en",
     "t": "linguee",
     "u": "http://www.linguee.de/deutsch-englisch/search?source=auto&query={{{s}}}"
   },
   {
     "d": "www.linguee.es",
-    "s": "www.linguee.es",
+    "s": "Linguee es-en",
     "t": "lingues",
     "u": "https://www.linguee.es/espanol-ingles/search?source=auto&query={{{s}}}"
   },
@@ -41523,7 +41523,7 @@ export const bangs = [
   },
   {
     "d": "www.linguee.com",
-    "s": "Linguee",
+    "s": "Linguee en-fr",
     "t": "lin",
     "u": "http://www.linguee.com/english-french/search?source=auto&query={{{s}}} "
   },
@@ -41547,7 +41547,7 @@ export const bangs = [
   },
   {
     "d": "www.linguee.com",
-    "s": "linguee",
+    "s": "Linguee en-pt",
     "t": "linpe",
     "u": "http://www.linguee.com/english-portuguese/search?source=portuguese&query={{{s}}}"
   },
@@ -41613,7 +41613,7 @@ export const bangs = [
   },
   {
     "d": "libraries.io",
-    "s": "https://libraries.io",
+    "s": "libraries.io",
     "t": "lio",
     "u": "https://libraries.io/search?q={{{s}}}"
   },
@@ -42249,7 +42249,7 @@ export const bangs = [
   },
   {
     "d": "www.love2d.org",
-    "s": "LÖVE2D",
+    "s": "LÖVE Wiki",
     "t": "love2d",
     "u": "http://www.love2d.org/w/index.php?search={{{s}}}"
   },
@@ -42465,7 +42465,7 @@ export const bangs = [
   },
   {
     "d": "www.letras.mus.br",
-    "s": "Letras BR",
+    "s": "Letras",
     "t": "ltb",
     "u": "https://www.letras.mus.br/?q={{{s}}} "
   },
@@ -42489,7 +42489,7 @@ export const bangs = [
   },
   {
     "d": "www.linguee.es",
-    "s": "Linguee",
+    "s": "Linguee es-en",
     "t": "ltrans",
     "u": "https://www.linguee.es/espanol-ingles/search?&query={{{s}}}"
   },
@@ -42663,7 +42663,7 @@ export const bangs = [
   },
   {
     "d": "lurkmore.to",
-    "s": "Lurkmoar",
+    "s": "Lurkmore",
     "t": "lurk",
     "u": "http://lurkmore.to/index.php?search={{{s}}}"
   },
@@ -42747,7 +42747,7 @@ export const bangs = [
   },
   {
     "d": "ludwig.guru",
-    "s": "https://ludwig.guru/",
+    "s": "Ludwig",
     "t": "lwg",
     "u": "https://ludwig.guru/s/{{{s}}}"
   },
@@ -42771,7 +42771,7 @@ export const bangs = [
   },
   {
     "d": "learnxinyminutes.com",
-    "s": "learnxinyminutes.com",
+    "s": "Learn X in Y Minutes",
     "t": "lxiny",
     "u": "https://learnxinyminutes.com/docs/{{{s}}}"
   },
@@ -42831,7 +42831,7 @@ export const bangs = [
   },
   {
     "d": "lyrics.wikia.com",
-    "s": "Lyric Wiki",
+    "s": "LyricWiki",
     "t": "lyrics",
     "u": "http://lyrics.wikia.com/Special:Search?search={{{s}}}&fulltext=Search"
   },
@@ -42885,7 +42885,7 @@ export const bangs = [
   },
   {
     "d": "www.lazada.com.ph",
-    "s": "Lazada",
+    "s": "Lazada Philippines",
     "t": "lzdph",
     "u": "https://www.lazada.com.ph/catalog/?q={{{s}}}"
   },
@@ -42951,13 +42951,13 @@ export const bangs = [
   },
   {
     "d": "www.almaany.com",
-    "s": "Almaany",
+    "s": "Almaany Arabic-English",
     "t": "maany",
     "u": "http://www.almaany.com/ar/dict/ar-en/{{{s}}}/"
   },
   {
     "d": "www.metal-archives.com",
-    "s": "Metal Archives",
+    "s": "Encyclopaedia Metallum: The Metal Archives",
     "t": "maband",
     "u": "http://www.metal-archives.com/search?searchString={{{s}}}&type=band_name"
   },
@@ -42981,7 +42981,7 @@ export const bangs = [
   },
   {
     "d": "www.macmillandictionary.com",
-    "s": "Macmillan Dictionary",
+    "s": "Macmillan Dictionary (American)",
     "t": "macdic",
     "u": "http://www.macmillandictionary.com/dictionary/american/{{{s}}}"
   },
@@ -42999,7 +42999,7 @@ export const bangs = [
   },
   {
     "d": "www.everymac.com",
-    "s": "EveryMac",
+    "s": "EveryMac.com",
     "t": "macid",
     "u": "http://www.everymac.com/ultimate-mac-lookup/?search_keywords={{{s}}}"
   },
@@ -43017,7 +43017,7 @@ export const bangs = [
   },
   {
     "d": "www.macmillandictionary.com",
-    "s": "MacMillan Dictionary",
+    "s": "Macmillan Dictionary (American)",
     "t": "macmillan",
     "u": "http://www.macmillandictionary.com/dictionary/american/{{{s}}}"
   },
@@ -43065,7 +43065,7 @@ export const bangs = [
   },
   {
     "d": "www.macvendorlookup.com",
-    "s": "macvendorlookup",
+    "s": "MAC address lookup",
     "t": "macvendor",
     "u": "http://www.macvendorlookup.com/search/{{{s}}}"
   },
@@ -43155,7 +43155,7 @@ export const bangs = [
   },
   {
     "d": "www.cardmarket.com",
-    "s": "Magic Card Market",
+    "s": "Cardmarket (Magic)",
     "t": "magiccardmarket",
     "u": "https://www.cardmarket.com/en/Magic/MainPage/showSearchResult?searchFor={{{s}}}"
   },
@@ -43167,7 +43167,7 @@ export const bangs = [
   },
   {
     "d": "gatherer.wizards.com",
-    "s": "Magic: The Gathering",
+    "s": "MTG Gatherer",
     "t": "magic",
     "u": "http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[{{{s}}}]"
   },
@@ -43197,7 +43197,7 @@ export const bangs = [
   },
   {
     "d": "magento.stackexchange.com",
-    "s": "http://magento.stackexchange.com/",
+    "s": "Magento Stack Exchange",
     "t": "magsx",
     "u": "http://magento.stackexchange.com/search?q={{{s}}}"
   },
@@ -43245,7 +43245,7 @@ export const bangs = [
   },
   {
     "d": "makezine.com",
-    "s": "Make",
+    "s": "Make:",
     "t": "make",
     "u": "https://makezine.com/?s={{{s}}}"
   },
@@ -43305,7 +43305,7 @@ export const bangs = [
   },
   {
     "d": "myanimelist.net",
-    "s": "My Anime List",
+    "s": "MyAnimeList",
     "t": "mal",
     "u": "https://myanimelist.net/anime.php?q={{{s}}}"
   },
@@ -43455,7 +43455,7 @@ export const bangs = [
   },
   {
     "d": "manpage.me",
-    "s": "manpage",
+    "s": "Man Page",
     "t": "manpage",
     "u": "https://manpage.me/?q={{{s}}}"
   },
@@ -43557,7 +43557,7 @@ export const bangs = [
   },
   {
     "d": "www.metal-archives.com",
-    "s": "Metal Archives",
+    "s": "Encyclopaedia Metallum: The Metal Archives",
     "t": "march",
     "u": "http://www.metal-archives.com/search?searchString={{{s}}}&type=band_name"
   },
@@ -43587,7 +43587,7 @@ export const bangs = [
   },
   {
     "d": "www.marinetraffic.com",
-    "s": "Marine Traffic",
+    "s": "MarineTraffic",
     "t": "marinetraffic",
     "u": "https://www.marinetraffic.com/en/ais/index/search/all?keyword={{{s}}}"
   },
@@ -43629,7 +43629,7 @@ export const bangs = [
   },
   {
     "d": "marketplace.tf",
-    "s": "Scrap.TF",
+    "s": "Marketplace.tf",
     "t": "marketplacetf",
     "u": "https://marketplace.tf/search?q={{{s}}}&?r=76561198039950396"
   },
@@ -43665,7 +43665,7 @@ export const bangs = [
   },
   {
     "d": "marktplaats.nl",
-    "s": "marktplaats.nl",
+    "s": "Marktplaats",
     "t": "mar",
     "u": "http://marktplaats.nl/z.html?query={{{s}}}"
   },
@@ -43773,7 +43773,7 @@ export const bangs = [
   },
   {
     "d": "mathworld.wolfram.com",
-    "s": "mathworld",
+    "s": "Wolfram MathWorld",
     "t": "math",
     "u": "http://mathworld.wolfram.com/search/?query={{{s}}}&x=0&y=0"
   },
@@ -43785,7 +43785,7 @@ export const bangs = [
   },
   {
     "d": "math.stackexchange.com",
-    "s": "Mathematics - Stack Exchange",
+    "s": "Mathematics Stack Exchange",
     "t": "mathse",
     "u": "http://math.stackexchange.com/search?q={{{s}}}"
   },
@@ -43947,7 +43947,7 @@ export const bangs = [
   },
   {
     "d": "mediabiasfactcheck.com",
-    "s": "Media Bias Fact Check",
+    "s": "Media Bias/Fact Check",
     "t": "mbfc",
     "u": "https://mediabiasfactcheck.com/?s={{{s}}}"
   },
@@ -44163,7 +44163,7 @@ export const bangs = [
   },
   {
     "d": "magiccards.info",
-    "s": "Magiccards",
+    "s": "magiccards.info",
     "t": "mc.info",
     "u": "http://magiccards.info/query?q={{{s}}}&v=card&s=cname"
   },
@@ -44187,25 +44187,25 @@ export const bangs = [
   },
   {
     "d": "www.cardmarket.com",
-    "s": "Magic Card Market",
+    "s": "Cardmarket (Magic)",
     "t": "mcm",
     "u": "https://www.cardmarket.com/en/Magic/Products/Search?searchString={{{s}}}"
   },
   {
     "d": "www.curseforge.com",
-    "s": "Curseforge",
+    "s": "CurseForge (Minecraft Modpacks)",
     "t": "mcmodpacks",
     "u": "https://www.curseforge.com/minecraft/modpacks/search?search={{{s}}}"
   },
   {
     "d": "www.curseforge.com",
-    "s": "Curseforge",
+    "s": "CurseForge (Minecraft Mods)",
     "t": "mcmods",
     "u": "https://www.curseforge.com/minecraft/mc-mods/search?search={{{s}}}"
   },
   {
     "d": "namemc.com",
-    "s": "Minecraft Name History",
+    "s": "NameMC",
     "t": "mcname",
     "u": "https://namemc.com/s?{{{s}}}"
   },
@@ -44253,7 +44253,7 @@ export const bangs = [
   },
   {
     "d": "www.metacrawler.com",
-    "s": "Meta Crawler",
+    "s": "MetaCrawler",
     "t": "mcr",
     "u": "http://www.metacrawler.com/search/web?fcoid=417&fcop=topnav&fpid=2&om_nextpage=True&q={{{s}}}"
   },
@@ -44307,7 +44307,7 @@ export const bangs = [
   },
   {
     "d": "minecraft.gamepedia.com",
-    "s": "Official Minecraft Wiki",
+    "s": "The Official Minecraft Wiki",
     "t": "mcwiki",
     "u": "https://minecraft.gamepedia.com/index.php?search={{{s}}}"
   },
@@ -44385,7 +44385,7 @@ export const bangs = [
   },
   {
     "d": "developer.mozilla.org",
-    "s": "Mozilla Developer Center",
+    "s": "Mozilla Developer Network",
     "t": "mdc",
     "u": "https://developer.mozilla.org/search?q={{{s}}}"
   },
@@ -44631,7 +44631,7 @@ export const bangs = [
   },
   {
     "d": "medium.com",
-    "s": "medium.com",
+    "s": "Medium",
     "t": "med",
     "u": "https://medium.com/search?q={{{s}}}"
   },
@@ -44649,7 +44649,7 @@ export const bangs = [
   },
   {
     "d": "search.medscape.com",
-    "s": "Medscape",
+    "s": "Medscape Reference",
     "t": "medscape",
     "u": "http://search.medscape.com/reference-search?newSearchHeader=1&queryText={{{s}}}"
   },
@@ -44859,7 +44859,7 @@ export const bangs = [
   },
   {
     "d": "listado.mercadolibre.com.ar",
-    "s": "MercadoLibre",
+    "s": "Mercado Libre Argentina",
     "t": "mercadolibrear",
     "u": "http://listado.mercadolibre.com.ar/{{{s}}}#D[A:{{{s}}}]"
   },
@@ -44871,19 +44871,19 @@ export const bangs = [
   },
   {
     "d": "mercadolibre.com",
-    "s": "MercadoLibre",
+    "s": "Mercado Libre",
     "t": "mercadolibre",
     "u": "http://mercadolibre.com/?q= {{{s}}}"
   },
   {
     "d": "listado.mercadolibre.com.mx",
-    "s": "Mercadolibre México",
+    "s": "Mercado Libre México",
     "t": "mercadolibremx",
     "u": "https://listado.mercadolibre.com.mx/{{{s}}}"
   },
   {
     "d": "lista.mercadolivre.com.br",
-    "s": "Mercado Livre",
+    "s": "Mercado Livre Brasil",
     "t": "mercadolivre",
     "u": "http://lista.mercadolivre.com.br/{{{s}}}"
   },
@@ -44931,7 +44931,7 @@ export const bangs = [
   },
   {
     "d": "www.merriam-webster.com",
-    "s": "Merriam-Webster",
+    "s": "Merriam-Webster Dictionary",
     "t": "merriamwebster",
     "u": "https://www.merriam-webster.com/dictionary/{{{s}}}"
   },
@@ -45045,13 +45045,13 @@ export const bangs = [
   },
   {
     "d": "www.metal-archives.com",
-    "s": "Metal Archives",
+    "s": "Encyclopaedia Metallum: The Metal Archives",
     "t": "metalarch",
     "u": "http://www.metal-archives.com/search?searchString={{{s}}}&type=band_name"
   },
   {
     "d": "www.metal-archives.com",
-    "s": "Encyclopedia Metallum (The Metal Archives)",
+    "s": "Encyclopaedia Metallum: The Metal Archives",
     "t": "metal",
     "u": "http://www.metal-archives.com/search?searchString={{{s}}}&type=band_name"
   },
@@ -45063,7 +45063,7 @@ export const bangs = [
   },
   {
     "d": "www.metal-archives.com",
-    "s": "Encyclopaedia Metallum",
+    "s": "Encyclopaedia Metallum: The Metal Archives",
     "t": "metallum",
     "u": "https://www.metal-archives.com/search?searchString={{{s}}}&type=band_name"
   },
@@ -45189,7 +45189,7 @@ export const bangs = [
   },
   {
     "d": "www.mindfactory.de",
-    "s": "Mindfactory",
+    "s": "Mindfactory.de",
     "t": "mfac",
     "u": "https://www.mindfactory.de/search_result.php?select_search=0&search_query={{{s}}}"
   },
@@ -45459,7 +45459,7 @@ export const bangs = [
   },
   {
     "d": "www.mindfactory.de",
-    "s": "Mindfactory",
+    "s": "Mindfactory.de",
     "t": "mindf",
     "u": "https://www.mindfactory.de/search_result.php?select_search=0&search_query={{{s}}}"
   },
@@ -45507,13 +45507,13 @@ export const bangs = [
   },
   {
     "d": "minecraft.wiki",
-    "s": "Minecraft Wiki",
+    "s": "Official Minecraft Wiki",
     "t": "minecratwiki",
     "u": "http://minecraft.wiki?search={{{s}}}"
   },
   {
     "d": "www.minecraftforum.net",
-    "s": "Minecraft Forums",
+    "s": "Minecraft Forum",
     "t": "mineforum",
     "u": "https://www.minecraftforum.net/search?search={{{s}}}"
   },
@@ -45675,7 +45675,7 @@ export const bangs = [
   },
   {
     "d": "www.cardmarket.com",
-    "s": "Magic Card Market",
+    "s": "Cardmarket (Magic)",
     "t": "mkm",
     "u": "https://www.cardmarket.com/en/Magic/Products/Search?searchString={{{s}}}"
   },
@@ -45795,7 +45795,7 @@ export const bangs = [
   },
   {
     "d": "listado.mercadolibre.com.co",
-    "s": "MercadoLibre Colombia",
+    "s": "Mercado Libre Colombia",
     "t": "mlibreco",
     "u": "https://listado.mercadolibre.com.co/{{{s}}}"
   },
@@ -45813,7 +45813,7 @@ export const bangs = [
   },
   {
     "d": "listado.mercadolibre.com.mx",
-    "s": "Mercado Libre Mexico",
+    "s": "Mercado Libre México",
     "t": "mlmx",
     "u": "https://listado.mercadolibre.com.mx/{{{s}}}"
   },
@@ -45873,7 +45873,7 @@ export const bangs = [
   },
   {
     "d": "listado.mercadolibre.com.uy",
-    "s": "Mercado Libre",
+    "s": "Mercado Libre Uruguay",
     "t": "mluy",
     "u": "http://listado.mercadolibre.com.uy/{{{s}}}"
   },
@@ -45915,7 +45915,7 @@ export const bangs = [
   },
   {
     "d": "www.mymovies.it",
-    "s": "My Movies Italia",
+    "s": "MYmovies",
     "t": "mmi",
     "u": "http://www.mymovies.it/database/ricercalibera/default.asp?q={{{s}}}&cx=partner-pub-1699801751737986%3Ax7j961-1g3m&cof=FORID%3A9&ie=ISO-8859-1&sa=Cerca "
   },
@@ -45933,7 +45933,7 @@ export const bangs = [
   },
   {
     "d": "myanimelist.net",
-    "s": "http://myanimelist.net/",
+    "s": "MyAnimeList Manga",
     "t": "mml",
     "u": "http://myanimelist.net/manga.php?q={{{s}}}"
   },
@@ -45957,7 +45957,7 @@ export const bangs = [
   },
   {
     "d": "www.moviemeter.nl",
-    "s": "moviemeter.nl",
+    "s": "MovieMeter",
     "t": "mmnl",
     "u": "https://www.moviemeter.nl/site/search?q={{{s}}}"
   },
@@ -46113,7 +46113,7 @@ export const bangs = [
   },
   {
     "d": "www.mobygames.com",
-    "s": "Moby Games",
+    "s": "MobyGames",
     "t": "mobygames",
     "u": "http://www.mobygames.com/search/quick?q={{{s}}}&x=0&y=0"
   },
@@ -46173,7 +46173,7 @@ export const bangs = [
   },
   {
     "d": "modarchive.org",
-    "s": "Modarchive",
+    "s": "The Mod Archive",
     "t": "mod",
     "u": "http://modarchive.org/index.php?request=search&query={{{s}}}&submit=Find&search_type=filename_or_songtitle"
   },
@@ -46185,7 +46185,7 @@ export const bangs = [
   },
   {
     "d": "en.wikipedia.org",
-    "s": "Wikipedia",
+    "s": "Wikipedia Modules",
     "t": "module",
     "u": "https://en.wikipedia.org/wiki/Module:{{{s}}}"
   },
@@ -46389,7 +46389,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuckGo",
+    "s": "DuckDuckGo Past Month",
     "t": "month",
     "u": "https://duckduckgo.com/?q={{{s}}}&df=m"
   },
@@ -46401,7 +46401,7 @@ export const bangs = [
   },
   {
     "d": "www.class-central.com",
-    "s": "Class-Central",
+    "s": "Class Central",
     "t": "moocs",
     "u": "https://www.class-central.com/search?q={{{s}}}"
   },
@@ -46551,7 +46551,7 @@ export const bangs = [
   },
   {
     "d": "www.moviemeter.nl",
-    "s": "Movie Meter",
+    "s": "MovieMeter",
     "t": "moviemeter",
     "u": "https://www.moviemeter.nl/site/search?q={{{s}}}"
   },
@@ -46593,7 +46593,7 @@ export const bangs = [
   },
   {
     "d": "addons.mozilla.org",
-    "s": "Mozilla Addons",
+    "s": "Firefox Add-ons",
     "t": "mozaddon",
     "u": "https://addons.mozilla.org/en-US/firefox/search/?q={{{s}}}"
   },
@@ -46605,7 +46605,7 @@ export const bangs = [
   },
   {
     "d": "dxr.mozilla.org",
-    "s": "Mozilla DXR",
+    "s": "Mozilla DXR Code Search",
     "t": "mozdxr",
     "u": "https://dxr.mozilla.org/mozilla-central/search?q={{{s}}}"
   },
@@ -46779,13 +46779,13 @@ export const bangs = [
   },
   {
     "d": "www.macrumors.com",
-    "s": "Mac Rumors",
+    "s": "MacRumors",
     "t": "mr",
     "u": "http://www.macrumors.com/search?s={{{s}}}"
   },
   {
     "d": "www.mrmoneymustache.com",
-    "s": "Mr. Money Moustache",
+    "s": "Mr. Money Mustache",
     "t": "mrmoney",
     "u": "http://www.mrmoneymustache.com/?s={{{s}}}"
   },
@@ -46911,7 +46911,7 @@ export const bangs = [
   },
   {
     "d": "magento.stackexchange.com",
-    "s": "Magento StackExchange",
+    "s": "Magento Stack Exchange",
     "t": "mse",
     "u": "https://magento.stackexchange.com/search?q={{{s}}}"
   },
@@ -47043,7 +47043,7 @@ export const bangs = [
   },
   {
     "d": "math.stackexchange.com",
-    "s": "Math Stack",
+    "s": "Mathematics Stack Exchange",
     "t": "mstack",
     "u": "https://math.stackexchange.com/search?q={{{s}}}"
   },
@@ -47127,7 +47127,7 @@ export const bangs = [
   },
   {
     "d": "www.cardmarket.com",
-    "s": "MagicCardMarket",
+    "s": "Cardmarket (Magic)",
     "t": "mtgcm",
     "u": "https://www.cardmarket.com/en/Magic/Products/Search?searchString={{{s}}}"
   },
@@ -47151,7 +47151,7 @@ export const bangs = [
   },
   {
     "d": "scryfall.com",
-    "s": "magiccards.info",
+    "s": "Scryfall",
     "t": "mtg",
     "u": "https://scryfall.com/search?q={{{s}}}"
   },
@@ -47175,7 +47175,7 @@ export const bangs = [
   },
   {
     "d": "mtg.wtf",
-    "s": "MTG WTF",
+    "s": "mtg.wtf",
     "t": "mtgw",
     "u": "https://mtg.wtf/card?q={{{s}}}"
   },
@@ -47253,7 +47253,7 @@ export const bangs = [
   },
   {
     "d": "makeupalley.com",
-    "s": "Makeup Alley",
+    "s": "MakeupAlley",
     "t": "mua",
     "u": "http://makeupalley.com/search.asp?q={{{s}}}"
   },
@@ -47295,7 +47295,7 @@ export const bangs = [
   },
   {
     "d": "www.google.co.uk",
-    "s": "Google Maps UK (en_US)",
+    "s": "Google Maps UK (English)",
     "t": "muk",
     "u": "https://www.google.co.uk/maps/?hl=en&q={{{s}}}"
   },
@@ -47415,7 +47415,7 @@ export const bangs = [
   },
   {
     "d": "www.musicradar.com",
-    "s": "Music Radar",
+    "s": "MusicRadar",
     "t": "musicr",
     "u": "http://www.musicradar.com/search?searchTerm={{{s}}} "
   },
@@ -47577,7 +47577,7 @@ export const bangs = [
   },
   {
     "d": "www.merriam-webster.com",
-    "s": "Merriam-Webster",
+    "s": "Merriam-Webster Dictionary",
     "t": "mweb",
     "u": "https://www.merriam-webster.com/dictionary/{{{s}}}"
   },
@@ -47643,7 +47643,7 @@ export const bangs = [
   },
   {
     "d": "mxtoolbox.com",
-    "s": "MxToolbox",
+    "s": "MxToolbox MX Lookup",
     "t": "mx",
     "u": "http://mxtoolbox.com/SuperTool.aspx?action=mx%3a{{{s}}}&run=networktools"
   },
@@ -47679,7 +47679,7 @@ export const bangs = [
   },
   {
     "d": "market.yandex.ru",
-    "s": "market.yandex.ru",
+    "s": "Yandex.Market",
     "t": "mya",
     "u": "https://market.yandex.ru/search?text={{{s}}}"
   },
@@ -47733,7 +47733,7 @@ export const bangs = [
   },
   {
     "d": "mypdns.org",
-    "s": "My Privat DNS",
+    "s": "My Private DNS",
     "t": "mydns",
     "u": "https://mypdns.org/trac/search?q={{{s}}}"
   },
@@ -47781,7 +47781,7 @@ export const bangs = [
   },
   {
     "d": "www.myinstants.com",
-    "s": "My Instants",
+    "s": "Myinstants",
     "t": "myinstants",
     "u": "https://www.myinstants.com/search/?name={{{s}}}"
   },
@@ -48039,13 +48039,13 @@ export const bangs = [
   },
   {
     "d": "na.op.gg",
-    "s": "opgg",
+    "s": "OP.GG North America",
     "t": "naopgg",
     "u": "http://na.op.gg/summoner/userName={{{s}}}"
   },
   {
     "d": "na.op.gg",
-    "s": "op.gg",
+    "s": "OP.GG North America",
     "t": "na.op",
     "u": "http://na.op.gg/summoner/userName={{{s}}}"
   },
@@ -48321,7 +48321,7 @@ export const bangs = [
   },
   {
     "d": "nciku.com",
-    "s": "Nciku",
+    "s": "Nciku.com",
     "t": "nck",
     "u": "http://nciku.com/search/all/{{{s}}}"
   },
@@ -48423,7 +48423,7 @@ export const bangs = [
   },
   {
     "d": "www.ndr.de",
-    "s": "Norddeutscher Rundfunk",
+    "s": "NDR.de - Der Norddeutsche Rundfunk",
     "t": "ndr",
     "u": "https://www.ndr.de/suche10.html?query={{{s}}}"
   },
@@ -48681,7 +48681,7 @@ export const bangs = [
   },
   {
     "d": "www.netflix.com",
-    "s": "Netfilx",
+    "s": "Netflix",
     "t": "net",
     "u": "https://www.netflix.com/search?q={{{s}}}"
   },
@@ -48801,7 +48801,7 @@ export const bangs = [
   },
   {
     "d": "www.news24.com",
-    "s": "News 24",
+    "s": "News24",
     "t": "news24",
     "u": "https://www.news24.com/search?q={{{s}}}"
   },
@@ -48975,7 +48975,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuckGo Actualité",
+    "s": "DuckDuckGo News France",
     "t": "nfr",
     "u": "https://duckduckgo.com/?q={{{s}}}&iar=news&ia=news&kl=fr-fr"
   },
@@ -48993,7 +48993,7 @@ export const bangs = [
   },
   {
     "d": "angular.io",
-    "s": "Angular 4 API",
+    "s": "Angular",
     "t": "ng4",
     "u": "https://angular.io/api?query={{{s}}}"
   },
@@ -49005,7 +49005,7 @@ export const bangs = [
   },
   {
     "d": "angular.io",
-    "s": "AngularJS",
+    "s": "Angular",
     "t": "ng",
     "u": "https://angular.io/api?query={{{s}}}"
   },
@@ -49125,7 +49125,7 @@ export const bangs = [
   },
   {
     "d": "www.nicovideo.jp",
-    "s": "Nico Nico Douga",
+    "s": "Niconico",
     "t": "nico",
     "u": "https://www.nicovideo.jp/search/{{{s}}}"
   },
@@ -49425,19 +49425,19 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate nl->de",
     "t": "nlde",
     "u": "https://translate.google.com/#view=home&op=translate&sl=nl&tl=de&text={{{s}}}"
   },
   {
     "d": "translate.google.com",
-    "s": "Google translate",
+    "s": "Google Translate nl->en",
     "t": "nlen",
     "u": "https://translate.google.com/#nl/en/{{{s}}}"
   },
   {
     "d": "ncatlab.org",
-    "s": "http://ncatlab.org/nlab/show/HomePage",
+    "s": "nLab",
     "t": "nl",
     "u": "http://ncatlab.org/nlab/search?query={{{s}}}"
   },
@@ -49467,7 +49467,7 @@ export const bangs = [
   },
   {
     "d": "nl.wikipedia.org",
-    "s": "Dutch Wikipedia",
+    "s": "Wikipedia (NL)",
     "t": "nlwi",
     "u": "https://nl.wikipedia.org/w/index.php?search={{{s}}}"
   },
@@ -49569,7 +49569,7 @@ export const bangs = [
   },
   {
     "d": "forecast.weather.gov",
-    "s": "NOAA",
+    "s": "National Weather Service",
     "t": "noaa",
     "u": "http://forecast.weather.gov/zipcity.php?inputstring={{{s}}}"
   },
@@ -49815,7 +49815,7 @@ export const bangs = [
   },
   {
     "d": "dic.nicovideo.jp",
-    "s": "Niconico Pedia",
+    "s": "Nico Nico Pedia",
     "t": "npedia",
     "u": "http://dic.nicovideo.jp/a/{{{s}}}"
   },
@@ -49851,7 +49851,7 @@ export const bangs = [
   },
   {
     "d": "npmsearch.com",
-    "s": "NPM Search",
+    "s": "node.js Package Search Utility",
     "t": "npms",
     "u": "http://npmsearch.com/?q={{{s}}}"
   },
@@ -49935,13 +49935,13 @@ export const bangs = [
   },
   {
     "d": "www.nasdaq.com",
-    "s": "NASDAQ Real Time Quotes",
+    "s": "NASDAQ",
     "t": "nrtq",
     "u": "http://www.nasdaq.com/symbol/{{{s}}}/real-time"
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuckGo",
+    "s": "DuckDuckGo Safe Off",
     "t": "ns",
     "u": "http://duckduckgo.com/?q=!safeoff+{{{s}}}"
   },
@@ -50211,7 +50211,7 @@ export const bangs = [
   },
   {
     "d": "ninjawords.com",
-    "s": "Ninja Words",
+    "s": "Ninjawords",
     "t": "nw",
     "u": "http://ninjawords.com/{{{s}}}"
   },
@@ -50481,7 +50481,7 @@ export const bangs = [
   },
   {
     "d": "www.openclipart.org",
-    "s": "Open Clip Art Library",
+    "s": "Openclipart",
     "t": "oca",
     "u": "http://www.openclipart.org/search/?query={{{s}}}"
   },
@@ -50493,7 +50493,7 @@ export const bangs = [
   },
   {
     "d": "openclassrooms.com",
-    "s": "OpenClassroom Cours",
+    "s": "OpenClassrooms",
     "t": "occ",
     "u": "https://openclassrooms.com/courses?q={{{s}}}"
   },
@@ -50709,7 +50709,7 @@ export const bangs = [
   },
   {
     "d": "www.downforeveryoneorjustme.com",
-    "s": "Down For Everyone Or Just Me?",
+    "s": "Down for Everyone or Just Me",
     "t": "offline",
     "u": "http://www.downforeveryoneorjustme.com/{{{s}}}"
   },
@@ -50889,7 +50889,7 @@ export const bangs = [
   },
   {
     "d": "www.oxfordlearnersdictionaries.com",
-    "s": "Oxford Learner's American Dictionariy",
+    "s": "Oxford Advanced American Dictionary",
     "t": "olad",
     "u": "http://www.oxfordlearnersdictionaries.com/definition/american_english/{{{s}}}"
   },
@@ -50919,7 +50919,7 @@ export const bangs = [
   },
   {
     "d": "old.reddit.com",
-    "s": "old.reddit.com",
+    "s": "Old Reddit",
     "t": "oldred",
     "u": "https://old.reddit.com/search?q={{{s}}}"
   },
@@ -50931,7 +50931,7 @@ export const bangs = [
   },
   {
     "d": "www.oldversion.com",
-    "s": "OldVersion.com",
+    "s": "OldVersion",
     "t": "oldv",
     "u": "http://www.oldversion.com/search?query={{{s}}}"
   },
@@ -51045,7 +51045,7 @@ export const bangs = [
   },
   {
     "d": "olx.pl",
-    "s": "OLX Polska",
+    "s": "OLX.pl",
     "t": "olxpoland",
     "u": "http://olx.pl/oferty/q-{{{s}}}/"
   },
@@ -51069,7 +51069,7 @@ export const bangs = [
   },
   {
     "d": "www.openstreetmap.org",
-    "s": "Open Street Maps",
+    "s": "OpenStreetMap",
     "t": "omap",
     "u": "https://www.openstreetmap.org/search?query={{{s}}}"
   },
@@ -51165,7 +51165,7 @@ export const bangs = [
   },
   {
     "d": "omgvoice.com",
-    "s": "OMG voice",
+    "s": "OMGvoice",
     "t": "omgv",
     "u": "https://omgvoice.com/search?term={{{s}}}"
   },
@@ -51447,7 +51447,7 @@ export const bangs = [
   },
   {
     "d": "openclipart.org",
-    "s": "OpenClipart",
+    "s": "Openclipart",
     "t": "openclipart",
     "u": "http://openclipart.org/search/?query={{{s}}}"
   },
@@ -51471,7 +51471,7 @@ export const bangs = [
   },
   {
     "d": "www.opendesktop.org",
-    "s": "Open Desktop",
+    "s": "openDesktop.org",
     "t": "opendesktop",
     "u": "https://www.opendesktop.org/search?projectSearchText={{{s}}}"
   },
@@ -51501,7 +51501,7 @@ export const bangs = [
   },
   {
     "d": "opengameart.org",
-    "s": "OpenGameArt",
+    "s": "OpenGameArt.org",
     "t": "openga",
     "u": "http://opengameart.org/art-search?keys={{{s}}}"
   },
@@ -51687,19 +51687,19 @@ export const bangs = [
   },
   {
     "d": "euw.op.gg",
-    "s": "OP.GG",
+    "s": "OP.GG EU West",
     "t": "opeuw",
     "u": "http://euw.op.gg/summoner/userName={{{s}}}"
   },
   {
     "d": "euw.op.gg",
-    "s": "OP.GG",
+    "s": "OP.GG EU West",
     "t": "opggeuw",
     "u": "http://euw.op.gg/summoner/userName={{{s}}}"
   },
   {
     "d": "na.op.gg",
-    "s": "OP.GG",
+    "s": "OP.GG North America",
     "t": "opggna",
     "u": "http://na.op.gg/summoner/userName={{{s}}}"
   },
@@ -51729,7 +51729,7 @@ export const bangs = [
   },
   {
     "d": "na.op.gg",
-    "s": "OP.GG North America - League of Legends Summoners statistics and MMR",
+    "s": "OP.GG North America",
     "t": "opna",
     "u": "http://na.op.gg/summoner/userName={{{s}}}"
   },
@@ -51987,7 +51987,7 @@ export const bangs = [
   },
   {
     "d": "old.reddit.com",
-    "s": "Subreddit (Old Style)",
+    "s": "Old Reddit (subreddit)",
     "t": "ors",
     "u": "https://old.reddit.com/r/{{{s}}}/"
   },
@@ -52059,7 +52059,7 @@ export const bangs = [
   },
   {
     "d": "libraries.io",
-    "s": "Libraries - The Open Source Discovery Service",
+    "s": "libraries.io",
     "t": "osl",
     "u": "http://libraries.io/search?q={{{s}}}"
   },
@@ -52137,7 +52137,7 @@ export const bangs = [
   },
   {
     "d": "wiki.openstreetmap.org",
-    "s": "OpenStreetMap Wiki (short)",
+    "s": "OpenStreetMap Wiki",
     "t": "osmwiki",
     "u": "https://wiki.openstreetmap.org/wiki/Special:Search?search={{{s}}}&go=Go"
   },
@@ -52197,7 +52197,7 @@ export const bangs = [
   },
   {
     "d": "oldschool.runescape.wiki",
-    "s": "OSRS Official Wiki",
+    "s": "Old School RuneScape Wiki",
     "t": "osrsw",
     "u": "https://oldschool.runescape.wiki/?search={{{s}}}"
   },
@@ -52233,7 +52233,7 @@ export const bangs = [
   },
   {
     "d": "www.openstreetmap.org",
-    "s": "http://www.openstreetmap.org/",
+    "s": "OpenStreetMap",
     "t": "ost",
     "u": "http://www.openstreetmap.org/search?query={{{s}}}"
   },
@@ -52293,13 +52293,13 @@ export const bangs = [
   },
   {
     "d": "www.openthesaurus.de",
-    "s": "OpenThesaurus-de",
+    "s": "OpenThesaurus",
     "t": "othde",
     "u": "https://www.openthesaurus.de/synonyme/{{{s}}}"
   },
   {
     "d": "www.openthesaurus.de",
-    "s": "Open Thesaurus",
+    "s": "OpenThesaurus",
     "t": "othesa",
     "u": "https://www.openthesaurus.de/synonyme/{{{s}}}"
   },
@@ -52443,7 +52443,7 @@ export const bangs = [
   },
   {
     "d": "stackoverflow.com",
-    "s": "StackOverflow",
+    "s": "Stack Overflow",
     "t": "ov",
     "u": "http://stackoverflow.com/search?q={{{s}}}"
   },
@@ -52617,7 +52617,7 @@ export const bangs = [
   },
   {
     "d": "en.oxforddictionaries.com",
-    "s": "Oxford Dictonaries - Thesaurus",
+    "s": "Oxford Dictionary Thesaurus",
     "t": "oxt",
     "u": "https://en.oxforddictionaries.com/thesaurus/{{{s}}}"
   },
@@ -52641,7 +52641,7 @@ export const bangs = [
   },
   {
     "d": "www.ozbargain.com.au",
-    "s": "Oz Bargain",
+    "s": "OzBargain",
     "t": "ozb",
     "u": "https://www.ozbargain.com.au/search/node/{{{s}}}"
   },
@@ -52707,7 +52707,7 @@ export const bangs = [
   },
   {
     "d": "archlinux.org",
-    "s": "Arch Linux Package Database",
+    "s": "Arch Linux Packages",
     "t": "pac",
     "u": "https://archlinux.org/packages/?sort=&q={{{s}}}&maintainer=&flagged="
   },
@@ -52761,7 +52761,7 @@ export const bangs = [
   },
   {
     "d": "archlinux.org",
-    "s": "Arch Package Repo",
+    "s": "Arch Linux Packages",
     "t": "pacman",
     "u": "https://archlinux.org/packages/?sort=&q={{{s}}}"
   },
@@ -52953,13 +52953,13 @@ export const bangs = [
   },
   {
     "d": "www.parabola.nu",
-    "s": "Parabola GNU/Linux-libre",
+    "s": "Parabola GNU/Linux-libre Packages",
     "t": "parabola",
     "u": "https://www.parabola.nu/packages/?q={{{s}}}"
   },
   {
     "d": "wiki.parabola.nu",
-    "s": "Parabola Wiki",
+    "s": "Parabola GNU/Linux-libre Wiki",
     "t": "parabolaw",
     "u": "https://wiki.parabola.nu/index.php?title=Special%3ASearch&search={{{s}}}&go=Go"
   },
@@ -53127,7 +53127,7 @@ export const bangs = [
   },
   {
     "d": "patient.info",
-    "s": "Patient.co.uk",
+    "s": "Patient Info",
     "t": "patientuk",
     "u": "https://patient.info/search.asp?searchterm={{{s}}}"
   },
@@ -53385,7 +53385,7 @@ export const bangs = [
   },
   {
     "d": "packagecontrol.io",
-    "s": "Package Control Sublime Text Package Manager",
+    "s": "Package Control",
     "t": "pcio",
     "u": "https://packagecontrol.io/search/{{{s}}}"
   },
@@ -53409,7 +53409,7 @@ export const bangs = [
   },
   {
     "d": "www.parcello.org",
-    "s": "Parcello",
+    "s": "Parcello Sendungsverfolgung - Parcel Tracking",
     "t": "pclo",
     "u": "https://www.parcello.org/tracking?tid={{{s}}}"
   },
@@ -53439,7 +53439,7 @@ export const bangs = [
   },
   {
     "d": "www.pccomponentes.com",
-    "s": "PC Componentes",
+    "s": "PcComponentes",
     "t": "pcomp",
     "u": "https://www.pccomponentes.com/buscar/?query={{{s}}}"
   },
@@ -53529,7 +53529,7 @@ export const bangs = [
   },
   {
     "d": "www.printfriendly.com",
-    "s": "PrintFriendly & PDF",
+    "s": "PrintFriendly",
     "t": "pdfy",
     "u": "https://www.printfriendly.com/print/?source=site&url={{{s}}}"
   },
@@ -53769,7 +53769,7 @@ export const bangs = [
   },
   {
     "d": "modules.perl6.org",
-    "s": "Perl 6 Modules",
+    "s": "Perl 6 Modules Directory",
     "t": "perlmod6",
     "u": "http://modules.perl6.org/search/?q={{{s}}}"
   },
@@ -54087,7 +54087,7 @@ export const bangs = [
   },
   {
     "d": "www.whitepages.com",
-    "s": "whitepages",
+    "s": "Whitepages Reverse Phone",
     "t": "phone",
     "u": "http://www.whitepages.com/phone/{{{s}}} "
   },
@@ -54195,7 +54195,7 @@ export const bangs = [
   },
   {
     "d": "physics.stackexchange.com",
-    "s": "Physics StackExchange",
+    "s": "Physics Stack Exchange",
     "t": "physe",
     "u": "https://physics.stackexchange.com/search?q={{{s}}}"
   },
@@ -54207,7 +54207,7 @@ export const bangs = [
   },
   {
     "d": "physics.stackexchange.com",
-    "s": "Physics StackExchange",
+    "s": "Physics Stack Exchange",
     "t": "physse",
     "u": "https://physics.stackexchange.com/search?q={{{s}}}"
   },
@@ -54453,7 +54453,7 @@ export const bangs = [
   },
   {
     "d": "vortaro.net",
-    "s": "Plena Ilustrita Vortaro",
+    "s": "Vortaro.net",
     "t": "piv",
     "u": "http://vortaro.net/#{{{s}}}"
   },
@@ -54543,7 +54543,7 @@ export const bangs = [
   },
   {
     "d": "www.packagetrackr.com",
-    "s": "Package Trackr",
+    "s": "Packagetrackr",
     "t": "pkgtr",
     "u": "https://www.packagetrackr.com/track/{{{s}}}"
   },
@@ -54615,7 +54615,7 @@ export const bangs = [
   },
   {
     "d": "www.planetminecraft.com",
-    "s": "PlanetMinecraft",
+    "s": "PlanetMinecraft.com",
     "t": "planetmc",
     "u": "https://www.planetminecraft.com/resources/?keywords={{{s}}}"
   },
@@ -54633,7 +54633,7 @@ export const bangs = [
   },
   {
     "d": "www.perseus.tufts.edu",
-    "s": "Perseus word study tool",
+    "s": "Perseus Latin Word Study Tool",
     "t": "pla",
     "u": "http://www.perseus.tufts.edu/hopper/morph?l={{{s}}}&la=la"
   },
@@ -54687,7 +54687,7 @@ export const bangs = [
   },
   {
     "d": "play.google.com",
-    "s": "https://play.google.com/music/listen#/now",
+    "s": "Google Play Music",
     "t": "playmusic",
     "u": "https://play.google.com/music/listen#/sr/{{{s}}}"
   },
@@ -54711,7 +54711,7 @@ export const bangs = [
   },
   {
     "d": "play.google.com",
-    "s": "Google Play Store",
+    "s": "Google Play",
     "t": "playstore",
     "u": "https://play.google.com/store/search?q={{{s}}}"
   },
@@ -54813,7 +54813,7 @@ export const bangs = [
   },
   {
     "d": "www.pluggedin.com",
-    "s": "pluggedin",
+    "s": "Plugged In",
     "t": "plug",
     "u": "http://www.pluggedin.com/search?q={{{s}}}"
   },
@@ -54843,7 +54843,7 @@ export const bangs = [
   },
   {
     "d": "plus.codes",
-    "s": "Plus.codes",
+    "s": "Plus Codes",
     "t": "plus",
     "u": "https://plus.codes/map/{{{s}}}"
   },
@@ -54975,7 +54975,7 @@ export const bangs = [
   },
   {
     "d": "forum.peppermintos.com",
-    "s": "PeppermintOS Community Support Forum",
+    "s": "Peppermint OS forums",
     "t": "pmos",
     "u": "https://forum.peppermintos.com/index.php?action=search2&search={{{s}}}"
   },
@@ -55041,7 +55041,7 @@ export const bangs = [
   },
   {
     "d": "psychonautwiki.org",
-    "s": "psychonaut wiki",
+    "s": "PsychonautWiki",
     "t": "pnw",
     "u": "https://psychonautwiki.org/w/index.php?search={{{s}}}"
   },
@@ -55119,7 +55119,7 @@ export const bangs = [
   },
   {
     "d": "pathofexile.gamepedia.com",
-    "s": "Path of Exile Gamepedia",
+    "s": "Path of Exile Wiki",
     "t": "poegp",
     "u": "https://pathofexile.gamepedia.com/index.php?search={{{s}}}"
   },
@@ -55185,7 +55185,7 @@ export const bangs = [
   },
   {
     "d": "pokemondb.net",
-    "s": "Pokemon Database",
+    "s": "Pokémon Database",
     "t": "pokedb",
     "u": "http://pokemondb.net/search?q={{{s}}}"
   },
@@ -55329,7 +55329,7 @@ export const bangs = [
   },
   {
     "d": "en.pons.com",
-    "s": "Pons",
+    "s": "PONS de-en",
     "t": "ponsdeen",
     "u": "http://en.pons.com/translate?q={{{s}}}&l=deen&in=&lf=de"
   },
@@ -55365,7 +55365,7 @@ export const bangs = [
   },
   {
     "d": "de.pons.com",
-    "s": "Pons",
+    "s": "PONS de-en",
     "t": "ponsde",
     "u": "https://de.pons.com/%C3%BCbersetzung?q={{{s}}}&l=deen&in=&lf=de"
   },
@@ -55383,19 +55383,19 @@ export const bangs = [
   },
   {
     "d": "en.pons.com",
-    "s": "pons.eu",
+    "s": "PONS de-en",
     "t": "ponsed",
     "u": "http://en.pons.com/translate?q={{{s}}}&l=deen&in=&lf=en"
   },
   {
     "d": "de.pons.com",
-    "s": "Pons",
+    "s": "PONS de-en",
     "t": "ponsende",
     "u": "https://de.pons.com/%C3%BCbersetzung?q={{{s}}}&l=deen&in=&lf=en"
   },
   {
     "d": "en.pons.eu",
-    "s": "Pons.eu",
+    "s": "PONS en-fr",
     "t": "ponsenfr",
     "u": "http://en.pons.eu/translate?q={{{s}}}&l=enfr&in=&lf=fr"
   },
@@ -55407,7 +55407,7 @@ export const bangs = [
   },
   {
     "d": "mobile.pons.com",
-    "s": "Pons",
+    "s": "PONS de-en",
     "t": "ponsge",
     "u": "https://mobile.pons.com/dict/search/mobile-results/?q={{{s}}}&l=deen"
   },
@@ -55437,13 +55437,13 @@ export const bangs = [
   },
   {
     "d": "en.pons.com",
-    "s": "pons.eu",
+    "s": "PONS",
     "t": "pons",
     "u": "https://en.pons.com/translate?q={{{s}}}"
   },
   {
     "d": "en.pons.com",
-    "s": "Pons.eu",
+    "s": "PONS en-pt",
     "t": "ponspt",
     "u": "http://en.pons.com/translate?q={{{s}}}&l=enpt&in=&lf=en"
   },
@@ -55767,7 +55767,7 @@ export const bangs = [
   },
   {
     "d": "dictionary.pinpinchinese.com",
-    "s": "Pin Pin",
+    "s": "Pin Pin Chinese Dictionary",
     "t": "ppin",
     "u": "http://dictionary.pinpinchinese.com/search/t/{{{s}}}"
   },
@@ -55959,13 +55959,13 @@ export const bangs = [
   },
   {
     "d": "www.pricerunner.se",
-    "s": "PriceRunner",
+    "s": "PriceRunner Sweden",
     "t": "pricerunner",
     "u": "http://www.pricerunner.se/pl/360-364563094/Herrklaeder/Jam-OD-Yellow-Yellow-over-dyed-jean-jacket-priser?other_hits=%3B25607%3B%3B&q=acne+jam+od+yellow+yellow&ref=redirect&search={{{s}}}&sort=4"
   },
   {
     "d": "www.pricerunner.dk",
-    "s": "Pricerunner",
+    "s": "PriceRunner Denmark",
     "t": "pricerun",
     "u": "http://www.pricerunner.dk/search?q={{{s}}}"
   },
@@ -56079,7 +56079,7 @@ export const bangs = [
   },
   {
     "d": "journals.aps.org",
-    "s": "American Physical Society",
+    "s": "APS Journals",
     "t": "prl",
     "u": "http://journals.aps.org/search?q={{{s}}}"
   },
@@ -56097,7 +56097,7 @@ export const bangs = [
   },
   {
     "d": "www.probuilds.net",
-    "s": "Probuilds",
+    "s": "Probuilds Champion",
     "t": "probuilds",
     "u": "https://www.probuilds.net/champions/details/{{{s}}}"
   },
@@ -56115,7 +56115,7 @@ export const bangs = [
   },
   {
     "d": "www.producthunt.com",
-    "s": "Producthunt",
+    "s": "Product Hunt",
     "t": "prodhun",
     "u": "http://www.producthunt.com/#!/s/posts/{{{s}}}"
   },
@@ -56223,7 +56223,7 @@ export const bangs = [
   },
   {
     "d": "proofwiki.org",
-    "s": "Proof Wiki",
+    "s": "ProofWiki",
     "t": "proof",
     "u": "https://proofwiki.org/w/index.php?search={{{s}}}"
   },
@@ -56277,7 +56277,7 @@ export const bangs = [
   },
   {
     "d": "www.protondb.com",
-    "s": "https://www.protondb.com/",
+    "s": "ProtonDB",
     "t": "proton",
     "u": "https://www.protondb.com/search?q={{{s}}}"
   },
@@ -56343,7 +56343,7 @@ export const bangs = [
   },
   {
     "d": "physics.stackexchange.com",
-    "s": "Physics - Stack Exchange",
+    "s": "Physics Stack Exchange",
     "t": "pse",
     "u": "https://physics.stackexchange.com/search?q={{{s}}}"
   },
@@ -56799,7 +56799,7 @@ export const bangs = [
   },
   {
     "d": "haveibeenpwned.com",
-    "s": "Have i been pwned?",
+    "s": "Have I Been Pwned",
     "t": "pwned",
     "u": "https://haveibeenpwned.com/account/{{{s}}}"
   },
@@ -56859,13 +56859,13 @@ export const bangs = [
   },
   {
     "d": "docs.python.org",
-    "s": "Python 2.7.10 Documentation",
+    "s": "Python 2.7 Documentation",
     "t": "py27",
     "u": "https://docs.python.org/2.7/search.html?q={{{s}}}"
   },
   {
     "d": "docs.python.org",
-    "s": "Docs Python 2",
+    "s": "Python 2.7 Documentation",
     "t": "py2",
     "u": "https://docs.python.org/2.7/search.html?q={{{s}}}"
   },
@@ -56895,13 +56895,13 @@ export const bangs = [
   },
   {
     "d": "docs.python.org",
-    "s": "Python 3 Docs",
+    "s": "Python 3 Documentation",
     "t": "py3k",
     "u": "http://docs.python.org/3/search.html?q={{{s}}}"
   },
   {
     "d": "docs.python.org",
-    "s": "Python3 Documentation",
+    "s": "Python 3 Documentation",
     "t": "py3",
     "u": "https://docs.python.org/3/search.html?q={{{s}}}"
   },
@@ -56937,7 +56937,7 @@ export const bangs = [
   },
   {
     "d": "pypi.org",
-    "s": "pypi.org",
+    "s": "PyPI",
     "t": "pypa",
     "u": "https://pypi.org/search/?q={{{s}}}"
   },
@@ -56949,7 +56949,7 @@ export const bangs = [
   },
   {
     "d": "docs.python.org",
-    "s": "Python",
+    "s": "Python 3 Documentation",
     "t": "py",
     "u": "https://docs.python.org/3/search.html?q={{{s}}}"
   },
@@ -57027,7 +57027,7 @@ export const bangs = [
   },
   {
     "d": "docs.python.org",
-    "s": "Python 3",
+    "s": "Python 3 Documentation",
     "t": "python3",
     "u": "https://docs.python.org/3/search.html?q={{{s}}}"
   },
@@ -57159,7 +57159,7 @@ export const bangs = [
   },
   {
     "d": "www.qwant.com",
-    "s": "Qwant music search",
+    "s": "Qwant Music",
     "t": "qm",
     "u": "https://www.qwant.com/music/search?q={{{s}}}"
   },
@@ -57261,7 +57261,7 @@ export const bangs = [
   },
   {
     "d": "doc.qt.io",
-    "s": "Qt Documentation",
+    "s": "Qt 5 Documentation",
     "t": "qt",
     "u": "https://doc.qt.io/qt-5/search-results.html?q={{{s}}}"
   },
@@ -57471,7 +57471,7 @@ export const bangs = [
   },
   {
     "d": "search.rakuten.co.jp",
-    "s": "Rakuten Ichiba",
+    "s": "Rakuten",
     "t": "r10",
     "u": "https://search.rakuten.co.jp/search/mall/{{{s}}}/"
   },
@@ -57705,7 +57705,7 @@ export const bangs = [
   },
   {
     "d": "rapgenius.com",
-    "s": "Rap Genius",
+    "s": "Genius",
     "t": "rapgenius",
     "u": "http://rapgenius.com/search?q={{{s}}}"
   },
@@ -57717,7 +57717,7 @@ export const bangs = [
   },
   {
     "d": "genius.com",
-    "s": "rapgenius",
+    "s": "Genius",
     "t": "rap",
     "u": "https://genius.com/search?q={{{s}}}"
   },
@@ -57753,7 +57753,7 @@ export const bangs = [
   },
   {
     "d": "www.ratemyprofessors.com",
-    "s": "Rate My Professor",
+    "s": "Rate My Professors",
     "t": "ratemyprofessor",
     "u": "http://www.ratemyprofessors.com/search.jsp?query={{{s}}}"
   },
@@ -57849,7 +57849,7 @@ export const bangs = [
   },
   {
     "d": "rubydocs.org",
-    "s": "Current ruby docs",
+    "s": "RubyDocs",
     "t": "rb",
     "u": "https://rubydocs.org/d/ruby-latest/?q={{{s}}}"
   },
@@ -57921,7 +57921,7 @@ export const bangs = [
   },
   {
     "d": "bugzilla.redhat.com",
-    "s": "Redhat Bugzilla",
+    "s": "Red Hat Bugzilla",
     "t": "rbugs",
     "u": "https://bugzilla.redhat.com/buglist.cgi?quicksearch={{{s}}}"
   },
@@ -58029,7 +58029,7 @@ export const bangs = [
   },
   {
     "d": "www.cplusplus.com",
-    "s": "http://www.cplusplus.com/",
+    "s": "cplusplus.com",
     "t": "rcpp",
     "u": "http://www.cplusplus.com/search.do?q={{{s}}}"
   },
@@ -58083,7 +58083,7 @@ export const bangs = [
   },
   {
     "d": "mxtoolbox.com",
-    "s": "MXToolbox",
+    "s": "MxToolbox Reverse DNS",
     "t": "rdns",
     "u": "http://mxtoolbox.com/SuperTool.aspx?action=ptr%3a{{{s}}}&run=toolpage"
   },
@@ -58107,7 +58107,7 @@ export const bangs = [
   },
   {
     "d": "www.rdocumentation.org",
-    "s": "R Documentation",
+    "s": "RDocumentation",
     "t": "rdo",
     "u": "https://www.rdocumentation.org/search?q={{{s}}}"
   },
@@ -58119,7 +58119,7 @@ export const bangs = [
   },
   {
     "d": "www.reddit.com",
-    "s": "Subreddit on Reddit",
+    "s": "Reddit Subreddit",
     "t": "rds",
     "u": "https://www.reddit.com/r/{{{s}}}"
   },
@@ -58203,7 +58203,7 @@ export const bangs = [
   },
   {
     "d": "bindingofisaacrebirth.gamepedia.com",
-    "s": "Binding of Isaac Rebirth Gamepedia",
+    "s": "The Binding of Isaac Rebirth Wiki",
     "t": "rebirth",
     "u": "http://bindingofisaacrebirth.gamepedia.com/index.php?search={{{s}}}"
   },
@@ -58233,7 +58233,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuckGo Last Week",
+    "s": "DuckDuckGo Past Week",
     "t": "recent",
     "u": "http://duckduckgo.com/?q={{{s}}}&df=w"
   },
@@ -58251,7 +58251,7 @@ export const bangs = [
   },
   {
     "d": "context.reverso.net",
-    "s": "Reverso Context",
+    "s": "Reverso Context French-English",
     "t": "recfren",
     "u": "https://context.reverso.net/traduction/francais-anglais/{{{s}}}"
   },
@@ -58365,7 +58365,7 @@ export const bangs = [
   },
   {
     "d": "old.reddit.com",
-    "s": "Reddit (old version)",
+    "s": "Old Reddit",
     "t": "redditold",
     "u": "https://old.reddit.com/search?q={{{s}}}"
   },
@@ -58383,7 +58383,7 @@ export const bangs = [
   },
   {
     "d": "dictionary.reverso.net",
-    "s": "Reverso German - English",
+    "s": "Reverso German-English",
     "t": "redeen",
     "u": "https://dictionary.reverso.net/german-english/{{{s}}}"
   },
@@ -58467,13 +58467,13 @@ export const bangs = [
   },
   {
     "d": "dictionary.reverso.net",
-    "s": "Reverso English - French",
+    "s": "Reverso English-French",
     "t": "reenfr",
     "u": "http://dictionary.reverso.net/english-french/{{{s}}}"
   },
   {
     "d": "dictionary.reverso.net",
-    "s": "Reverso English - Definition",
+    "s": "Reverso English Definition",
     "t": "reen",
     "u": "http://dictionary.reverso.net/english-definition/{{{s}}}"
   },
@@ -58515,7 +58515,7 @@ export const bangs = [
   },
   {
     "d": "dictionary.reverso.net",
-    "s": "Reverso French - English",
+    "s": "Reverso French-English",
     "t": "refreb",
     "u": "http://dictionary.reverso.net/french-english/{{{s}}}"
   },
@@ -58539,7 +58539,7 @@ export const bangs = [
   },
   {
     "d": "dictionnaire.reverso.net",
-    "s": "Reverso French - German",
+    "s": "Reverso French-German",
     "t": "refrge",
     "u": "http://dictionnaire.reverso.net/francais-allemand/{{{s}}}"
   },
@@ -58563,7 +58563,7 @@ export const bangs = [
   },
   {
     "d": "dictionnaire.reverso.net",
-    "s": "Reverso German - French",
+    "s": "Reverso German-French",
     "t": "regefr",
     "u": "http://dictionnaire.reverso.net/allemand-francais/{{{s}}}"
   },
@@ -58665,7 +58665,7 @@ export const bangs = [
   },
   {
     "d": "dictionary.reverso.net",
-    "s": "Reverso Dictionary",
+    "s": "Reverso English Definition",
     "t": "ren",
     "u": "http://dictionary.reverso.net/english-definition/{{{s}}}"
   },
@@ -58707,7 +58707,7 @@ export const bangs = [
   },
   {
     "d": "reprap.org",
-    "s": "RepRap Wiki",
+    "s": "RepRap",
     "t": "reprap",
     "u": "http://reprap.org/mediawiki/index.php?search={{{s}}}"
   },
@@ -58881,7 +58881,7 @@ export const bangs = [
   },
   {
     "d": "context.reverso.net",
-    "s": "Reverso Context",
+    "s": "Reverso Context English-Italian",
     "t": "revenit",
     "u": "http://context.reverso.net/translation/english-italian/{{{s}}}"
   },
@@ -58899,31 +58899,31 @@ export const bangs = [
   },
   {
     "d": "dictionary.reverso.net",
-    "s": "Dictionary Reverso",
+    "s": "Reverso English-French",
     "t": "reversoenfr",
     "u": "http://dictionary.reverso.net/english-french/{{{s}}}"
   },
   {
     "d": "dictionary.reverso.net",
-    "s": "!reversofren",
+    "s": "Reverso English-French",
     "t": "reversofren",
     "u": "http://dictionary.reverso.net/english-french/{{{s}}}"
   },
   {
     "d": "dictionary.reverso.net",
-    "s": "Reverso DIctionary",
+    "s": "Reverso Italian-English",
     "t": "reversoiten",
     "u": "http://dictionary.reverso.net/italian-english/{{{s}}}"
   },
   {
     "d": "dictionary.reverso.net",
-    "s": "Reverso",
+    "s": "Reverso German-English",
     "t": "reverso",
     "u": "http://dictionary.reverso.net/german-english/{{{s}}} "
   },
   {
     "d": "context.reverso.net",
-    "s": "Reverso context",
+    "s": "Reverso Context Spanish-English",
     "t": "revesen",
     "u": "http://context.reverso.net/translation/spanish-english/{{{s}}} "
   },
@@ -58953,7 +58953,7 @@ export const bangs = [
   },
   {
     "d": "context.reverso.net",
-    "s": "Reverso Context",
+    "s": "Reverso Context Italian-English",
     "t": "reviten",
     "u": "http://context.reverso.net/translation/italian-english/{{{s}}}"
   },
@@ -59037,7 +59037,7 @@ export const bangs = [
   },
   {
     "d": "dictionnaire.reverso.net",
-    "s": "Reverso French Definition",
+    "s": "Reverso French - Definition",
     "t": "rfr",
     "u": "http://dictionnaire.reverso.net/francais-definition/{{{s}}}"
   },
@@ -59079,7 +59079,7 @@ export const bangs = [
   },
   {
     "d": "rapgenius.com",
-    "s": "Rap Genius",
+    "s": "Genius",
     "t": "rg",
     "u": "http://rapgenius.com/search?q={{{s}}}"
   },
@@ -59271,7 +59271,7 @@ export const bangs = [
   },
   {
     "d": "stat.ripe.net",
-    "s": "RIPEstat - Internet Measurments and Analysis",
+    "s": "RIPEstat",
     "t": "ripe",
     "u": "https://stat.ripe.net/{{{s}}}"
   },
@@ -59295,7 +59295,7 @@ export const bangs = [
   },
   {
     "d": "context.reverso.net",
-    "s": "Reverso context",
+    "s": "Reverso Context Italian-English",
     "t": "riten",
     "u": "http://context.reverso.net/translation/italian-english/{{{s}}}"
   },
@@ -59307,7 +59307,7 @@ export const bangs = [
   },
   {
     "d": "context.reverso.net",
-    "s": "Reverso Context",
+    "s": "Reverso Context Italian-Russian",
     "t": "ritru",
     "u": "https://context.reverso.net/translation/italian-russian/{{{s}}}"
   },
@@ -59337,7 +59337,7 @@ export const bangs = [
   },
   {
     "d": "docs.racket-lang.org",
-    "s": "racket-lang.org",
+    "s": "Racket",
     "t": "rkt",
     "u": "https://docs.racket-lang.org/search/index.html?q={{{s}}}"
   },
@@ -59397,7 +59397,7 @@ export const bangs = [
   },
   {
     "d": "www.ratemyprofessors.com",
-    "s": "Rate My Professor",
+    "s": "Rate My Professors",
     "t": "rmp",
     "u": "http://www.ratemyprofessors.com/search.jsp?query={{{s}}}"
   },
@@ -59415,13 +59415,13 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuckGo",
+    "s": "DuckDuckGo Netherlands",
     "t": "r-nl",
     "u": "https://duckduckgo.com/?q={{{s}}}&kl=nl-nl"
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuckGo NL region",
+    "s": "DuckDuckGo Netherlands",
     "t": "rnl",
     "u": "https://duckduckgo.com/?q={{{s}}}&kl=nl-nl"
   },
@@ -59451,13 +59451,13 @@ export const bangs = [
   },
   {
     "d": "robertchristgau.com",
-    "s": "Robert Christgau CG",
+    "s": "Robert Christgau",
     "t": "robertchristgau",
     "u": "https://robertchristgau.com/get_artist.php?name={{{s}}}"
   },
   {
     "d": "www.roblox.com",
-    "s": "Roblox Games",
+    "s": "Roblox",
     "t": "robloxg",
     "u": "https://www.roblox.com/games/?Keyword={{{s}}}"
   },
@@ -59553,7 +59553,7 @@ export const bangs = [
   },
   {
     "d": "developer.roblox.com",
-    "s": "ROBLOX Developer",
+    "s": "Roblox Developer Hub",
     "t": "rodev",
     "u": "https://developer.roblox.com/search#stq={{{s}}}"
   },
@@ -59577,7 +59577,7 @@ export const bangs = [
   },
   {
     "d": "www.rogerebert.com",
-    "s": "Roger Ebert",
+    "s": "RogerEbert.com",
     "t": "rogerebert",
     "u": "http://www.rogerebert.com/search?utf8=%E2%9C%93&q={{{s}}}"
   },
@@ -59619,7 +59619,7 @@ export const bangs = [
   },
   {
     "d": "old.reddit.com",
-    "s": "old reddit design",
+    "s": "Old Reddit",
     "t": "rold",
     "u": "https://old.reddit.com/search?q={{{s}}}"
   },
@@ -59643,13 +59643,13 @@ export const bangs = [
   },
   {
     "d": "www.romajidesu.com",
-    "s": "Romajidesu Kanji Search",
+    "s": "Romajidesu Kanji",
     "t": "romajidesukanji",
     "u": "http://www.romajidesu.com/kanji/{{{s}}} "
   },
   {
     "d": "www.romajidesu.com",
-    "s": "Romajidesu Vocabulary Search",
+    "s": "Romajidesu Vocabulary",
     "t": "romajidesuvcb",
     "u": "http://www.romajidesu.com/?m=dictionary&a=lookup&w={{{s}}}"
   },
@@ -59673,7 +59673,7 @@ export const bangs = [
   },
   {
     "d": "rosettacode.org",
-    "s": "RosettaCode.org",
+    "s": "Rosetta Code",
     "t": "rosettacode",
     "u": "https://rosettacode.org/w/index.php?search={{{s}}}&title=Special%3ASearch&wprov=acrw1"
   },
@@ -59727,7 +59727,7 @@ export const bangs = [
   },
   {
     "d": "www.rottentomatoes.com",
-    "s": "Rotten Tomato",
+    "s": "Rotten Tomatoes",
     "t": "rottentomato",
     "u": "http://www.rottentomatoes.com/search/?search={{{s}}}"
   },
@@ -59739,7 +59739,7 @@ export const bangs = [
   },
   {
     "d": "www.google.de",
-    "s": "Google Maps Route",
+    "s": "Google Maps Directions (DE)",
     "t": "route",
     "u": "https://www.google.de/maps/dir/{{{s}}}"
   },
@@ -59757,7 +59757,7 @@ export const bangs = [
   },
   {
     "d": "developer.roblox.com",
-    "s": "ROBLOX Wiki",
+    "s": "Roblox Developer Hub",
     "t": "rowiki",
     "u": "https://developer.roblox.com/search#stq={{{s}}}"
   },
@@ -59799,13 +59799,13 @@ export const bangs = [
   },
   {
     "d": "rpg.stackexchange.com",
-    "s": "StackExchange RPG",
+    "s": "Role-playing Games Stack Exchange",
     "t": "rpg",
     "u": "http://rpg.stackexchange.com/search?q={{{s}}}"
   },
   {
     "d": "rpg.stackexchange.com",
-    "s": "RPG Stack Exchange",
+    "s": "Role-playing Games Stack Exchange",
     "t": "rpgsx",
     "u": "http://rpg.stackexchange.com/search?q={{{s}}}"
   },
@@ -59817,7 +59817,7 @@ export const bangs = [
   },
   {
     "d": "www.whitepages.com",
-    "s": "Whitepages",
+    "s": "Whitepages Reverse Phone",
     "t": "rphone",
     "u": "http://www.whitepages.com/phone/{{{s}}}"
   },
@@ -59871,13 +59871,13 @@ export const bangs = [
   },
   {
     "d": "www.reddit.com",
-    "s": "Subreddit r/privacy",
+    "s": "r/privacy Subreddit",
     "t": "rprivacy",
     "u": "https://www.reddit.com/r/privacy/search?q={{{s}}}&restrict_sr=on"
   },
   {
     "d": "www.rockpapershotgun.com",
-    "s": "Rock, Paper, Shotgun",
+    "s": "Rock Paper Shotgun",
     "t": "rps",
     "u": "http://www.rockpapershotgun.com/?s={{{s}}} "
   },
@@ -59961,7 +59961,7 @@ export const bangs = [
   },
   {
     "d": "docs.rs",
-    "s": "docs.rs (rust crate documentation)",
+    "s": "Docs.rs",
     "t": "rs-docs",
     "u": "https://docs.rs/{{{s}}}"
   },
@@ -60021,7 +60021,7 @@ export const bangs = [
   },
   {
     "d": "www.reddit.com",
-    "s": "Reddit ",
+    "s": "Reddit Subreddit (New)",
     "t": "rsn",
     "u": "https://www.reddit.com/r/{{{s}}}/new/"
   },
@@ -60033,7 +60033,7 @@ export const bangs = [
   },
   {
     "d": "stackoverflow.com",
-    "s": "R questions on Stack Overflow",
+    "s": "Stack Overflow - R",
     "t": "rso",
     "u": "http://stackoverflow.com/search?q=[r]+{{{s}}}"
   },
@@ -60069,7 +60069,7 @@ export const bangs = [
   },
   {
     "d": "www.rdocumentation.org",
-    "s": "R Documentation",
+    "s": "RDocumentation",
     "t": "rstats",
     "u": "https://www.rdocumentation.org/search?q={{{s}}}"
   },
@@ -60081,7 +60081,7 @@ export const bangs = [
   },
   {
     "d": "runescape.wiki",
-    "s": "The RuneScape Wiki",
+    "s": "RuneScape Wiki",
     "t": "rs",
     "u": "https://runescape.wiki/?search={{{s}}}"
   },
@@ -60171,7 +60171,7 @@ export const bangs = [
   },
   {
     "d": "{{{s}}}.rtfd.io",
-    "s": "Read the Docs",
+    "s": "Read the Docs (project)",
     "t": "rtfd",
     "u": "http://{{{s}}}.rtfd.io"
   },
@@ -60309,7 +60309,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate ru->en",
     "t": "ruen",
     "u": "http://translate.google.com/#ru/en/{{{s}}}"
   },
@@ -60375,7 +60375,7 @@ export const bangs = [
   },
   {
     "d": "www.reddit.com",
-    "s": "Reddit Users",
+    "s": "Reddit User",
     "t": "rusr",
     "u": "https://www.reddit.com/user/{{{s}}}/"
   },
@@ -60387,13 +60387,13 @@ export const bangs = [
   },
   {
     "d": "doc.rust-lang.org",
-    "s": "RustDocs",
+    "s": "Rust Standard Library",
     "t": "rustdoc",
     "u": "https://doc.rust-lang.org/std/?search={{{s}}}"
   },
   {
     "d": "doc.rust-lang.org",
-    "s": "The Rust Standard Library Documentation",
+    "s": "Rust Standard Library",
     "t": "rustd",
     "u": "https://doc.rust-lang.org/std/?search={{{s}}}"
   },
@@ -60417,13 +60417,13 @@ export const bangs = [
   },
   {
     "d": "doc.rust-lang.org",
-    "s": "Rust stdlib docs",
+    "s": "Rust Standard Library",
     "t": "rust",
     "u": "https://doc.rust-lang.org/std/?search={{{s}}}"
   },
   {
     "d": "doc.rust-lang.org",
-    "s": "Rust standard library API reference",
+    "s": "Rust Standard Library",
     "t": "ruststd",
     "u": "http://doc.rust-lang.org/std/?search={{{s}}}"
   },
@@ -60453,13 +60453,13 @@ export const bangs = [
   },
   {
     "d": "ru.wikipedia.org",
-    "s": "Russian Wikipedia (Википедия)",
+    "s": "Wikipedia (RU)",
     "t": "ruwiki",
     "u": "https://ru.wikipedia.org/w/index.php?search={{{s}}} "
   },
   {
     "d": "ru.wikipedia.org",
-    "s": "ru.WikiPedia.org",
+    "s": "Wikipedia (RU)",
     "t": "ruwk",
     "u": "https://ru.wikipedia.org/w/index.php?search={{{s}}}"
   },
@@ -60537,7 +60537,7 @@ export const bangs = [
   },
   {
     "d": "rateyourmusic.com",
-    "s": "RateYourMusic Genre",
+    "s": "Rate Your Music (genre)",
     "t": "ryg",
     "u": "https://rateyourmusic.com/genre/{{{s}}}"
   },
@@ -60615,7 +60615,7 @@ export const bangs = [
   },
   {
     "d": "society6.com",
-    "s": "Society6",
+    "s": "Society6 (all content)",
     "t": "s6",
     "u": "http://society6.com/search/?q={{{s}}}"
   },
@@ -60687,7 +60687,7 @@ export const bangs = [
   },
   {
     "d": "smile.amazon.de",
-    "s": "Amazon Smiles (Germany)",
+    "s": "Amazon Smile (Germany)",
     "t": "sade",
     "u": "https://smile.amazon.de/s/?field-keywords={{{s}}}"
   },
@@ -60849,7 +60849,7 @@ export const bangs = [
   },
   {
     "d": "www.whosampled.com",
-    "s": "whosampled",
+    "s": "WhoSampled Artists",
     "t": "sampled",
     "u": "http://www.whosampled.com/search/artists/?q={{{s}}}"
   },
@@ -60879,7 +60879,7 @@ export const bangs = [
   },
   {
     "d": "www.sanakirja.org",
-    "s": "Sanakirja",
+    "s": "Sanakirja.org",
     "t": "sana",
     "u": "http://www.sanakirja.org/search.php?q={{{s}}}"
   },
@@ -60915,7 +60915,7 @@ export const bangs = [
   },
   {
     "d": "svenska.se",
-    "s": "Svenska akademieons ordlista",
+    "s": "Svenska Akademiens ordböcker",
     "t": "saol",
     "u": "https://svenska.se/tre/?sok={{{s}}}"
   },
@@ -61077,13 +61077,13 @@ export const bangs = [
   },
   {
     "d": "web.archive.org",
-    "s": "Internet Archive: Wayback Machine (save)",
+    "s": "Wayback Machine (save)",
     "t": "saveback",
     "u": "https://web.archive.org/save/{{{s}}}"
   },
   {
     "d": "web.archive.org",
-    "s": "Internet Archive: Wayback Machine (save)",
+    "s": "Wayback Machine (save)",
     "t": "save",
     "u": "https://web.archive.org/save/{{{s}}}"
   },
@@ -61209,7 +61209,7 @@ export const bangs = [
   },
   {
     "d": "socialblade.com",
-    "s": "Socialblade Youtube",
+    "s": "Social Blade YouTube",
     "t": "sbyt",
     "u": "http://socialblade.com/youtube/user/{{{s}}}"
   },
@@ -61221,19 +61221,19 @@ export const bangs = [
   },
   {
     "d": "index.scala-lang.org",
-    "s": "Scala Center",
+    "s": "Scaladex",
     "t": "scaladex",
     "u": "https://index.scala-lang.org/search?q={{{s}}} "
   },
   {
     "d": "www.scala-lang.org",
-    "s": "Scala doc",
+    "s": "Scala API",
     "t": "scaladoc",
     "u": "http://www.scala-lang.org/api/current/?search={{{s}}}"
   },
   {
     "d": "index.scala-lang.org",
-    "s": "Scala Library Index",
+    "s": "Scaladex",
     "t": "scalai",
     "u": "https://index.scala-lang.org/search?q={{{s}}}"
   },
@@ -61245,7 +61245,7 @@ export const bangs = [
   },
   {
     "d": "www.scala-lang.org",
-    "s": "scala-lang.org",
+    "s": "Scala API",
     "t": "scala",
     "u": "http://www.scala-lang.org/api/current/?search={{{s}}}"
   },
@@ -61287,7 +61287,7 @@ export const bangs = [
   },
   {
     "d": "www.sverigeisiffror.scb.se",
-    "s": "Statistiska centralbyrån",
+    "s": "Statistics Sweden",
     "t": "scb",
     "u": "http://www.sverigeisiffror.scb.se/hitta-statistik/sok/?query={{{s}}}"
   },
@@ -61317,7 +61317,7 @@ export const bangs = [
   },
   {
     "d": "www.sciencedaily.com",
-    "s": "Science Daily",
+    "s": "ScienceDaily",
     "t": "scd",
     "u": "https://www.sciencedaily.com/search/?keyword={{{s}}}"
   },
@@ -61395,7 +61395,7 @@ export const bangs = [
   },
   {
     "d": "www.sciencedirect.com",
-    "s": "http://www.sciencedirect.com",
+    "s": "ScienceDirect",
     "t": "scid",
     "u": "http://www.sciencedirect.com/search?qs={{{s}}}"
   },
@@ -61473,7 +61473,7 @@ export const bangs = [
   },
   {
     "d": "scimagojr.com",
-    "s": "SCImago Journal Rank",
+    "s": "SCImago Journal & Country Rank",
     "t": "scimago",
     "u": "http://scimagojr.com/journalsearch.php?q={{{s}}}"
   },
@@ -61533,13 +61533,13 @@ export const bangs = [
   },
   {
     "d": "searchcode.com",
-    "s": "Searchcode",
+    "s": "searchcode",
     "t": "scode",
     "u": "https://searchcode.com/?q={{{s}}}"
   },
   {
     "d": "www.spanishdict.com",
-    "s": "SpanishDict verb conjugation",
+    "s": "SpanishDict - Conjugate",
     "t": "sconj",
     "u": "http://www.spanishdict.com/conjugate/{{{s}}}"
   },
@@ -61677,7 +61677,7 @@ export const bangs = [
   },
   {
     "d": "www.senscritique.com",
-    "s": "Sens Critique",
+    "s": "SensCritique",
     "t": "scri",
     "u": "http://www.senscritique.com/recherche?query={{{s}}}"
   },
@@ -61749,7 +61749,7 @@ export const bangs = [
   },
   {
     "d": "www.sciencedirect.com",
-    "s": "Science Direct",
+    "s": "ScienceDirect",
     "t": "sdirect",
     "u": "https://www.sciencedirect.com/search?qs={{{s}}}"
   },
@@ -61779,7 +61779,7 @@ export const bangs = [
   },
   {
     "d": "stardewvalleywiki.com",
-    "s": "Official Stardew Valley Wiki",
+    "s": "Stardew Valley Wiki",
     "t": "sdv",
     "u": "http://stardewvalleywiki.com/mediawiki/index.php?search={{{s}}}"
   },
@@ -61815,7 +61815,7 @@ export const bangs = [
   },
   {
     "d": "searchco.de",
-    "s": "searchco.de",
+    "s": "Searchcode",
     "t": "searchcode",
     "u": "http://searchco.de/?q={{{s}}}"
   },
@@ -61833,7 +61833,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "Reddit DDG Search",
+    "s": "Reddit search (via DuckDuckGo)",
     "t": "searchr",
     "u": "http://duckduckgo.com/?q=site:reddit.com+{{{s}}}"
   },
@@ -61893,7 +61893,7 @@ export const bangs = [
   },
   {
     "d": "searchcode.com",
-    "s": "searchcode.com",
+    "s": "searchcode",
     "t": "sea",
     "u": "https://searchcode.com/?q={{{s}}}"
   },
@@ -62097,7 +62097,7 @@ export const bangs = [
   },
   {
     "d": "math.stackexchange.com",
-    "s": "Mathematics StackExchange",
+    "s": "Mathematics Stack Exchange",
     "t": "semath",
     "u": "https://math.stackexchange.com/search?q={{{s}}}"
   },
@@ -62121,7 +62121,7 @@ export const bangs = [
   },
   {
     "d": "www.searchencrypt.com",
-    "s": "searchencrypt",
+    "s": "Search Encrypt",
     "t": "senc",
     "u": "https://www.searchencrypt.com/search?eq={{{s}}}"
   },
@@ -62139,7 +62139,7 @@ export const bangs = [
   },
   {
     "d": "www.senscritique.com",
-    "s": "Sens critique",
+    "s": "SensCritique",
     "t": "senscritique",
     "u": "http://www.senscritique.com/recherche?query={{{s}}}"
   },
@@ -62175,13 +62175,13 @@ export const bangs = [
   },
   {
     "d": "sentence.yourdictionary.com",
-    "s": "Your Dictionary",
+    "s": "YourDictionary Sentences",
     "t": "sentence",
     "u": "http://sentence.yourdictionary.com/{{{s}}}"
   },
   {
     "d": "sentireascoltare.com",
-    "s": "Sentire Ascoltare",
+    "s": "Sentireascoltare",
     "t": "sentireascoltare",
     "u": "http://sentireascoltare.com/?s={{{s}}}"
   },
@@ -62211,7 +62211,7 @@ export const bangs = [
   },
   {
     "d": "oeis.org",
-    "s": "The Online Encyclopedia Of Integer Sequences",
+    "s": "The On-Line Encyclopedia of Integer Sequences",
     "t": "seq",
     "u": "http://oeis.org/search?q={{{s}}}"
   },
@@ -62301,7 +62301,7 @@ export const bangs = [
   },
   {
     "d": "stackexchange.com",
-    "s": "StackExchange",
+    "s": "Stack Exchange",
     "t": "se",
     "u": "http://stackexchange.com/search?q={{{s}}}"
   },
@@ -62943,7 +62943,7 @@ export const bangs = [
   },
   {
     "d": "www.sinonimos.com.br",
-    "s": "Dicionário de Sinônimos",
+    "s": "Sinônimos",
     "t": "sin",
     "u": "https://www.sinonimos.com.br/{{{s}}}"
   },
@@ -62985,13 +62985,13 @@ export const bangs = [
   },
   {
     "d": "www.sinonimos.com.br",
-    "s": "Sinômimos.com.br",
+    "s": "Sinônimos",
     "t": "sinonimos",
     "u": "https://www.sinonimos.com.br/{{{s}}}"
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference Sinonimos",
+    "s": "WordReference Sinónimos",
     "t": "sinonimo",
     "u": "http://www.wordreference.com/sinonimos/{{{s}}}"
   },
@@ -63117,7 +63117,7 @@ export const bangs = [
   },
   {
     "d": "www.scimagojr.com",
-    "s": "Scimago Journal & Country Rank",
+    "s": "SCImago Journal & Country Rank",
     "t": "sjr",
     "u": "http://www.scimagojr.com/journalsearch.php?q={{{s}}}"
   },
@@ -63357,13 +63357,13 @@ export const bangs = [
   },
   {
     "d": "slackbuilds.org",
-    "s": "Slackbuilds",
+    "s": "SlackBuilds.org",
     "t": "slackbuild",
     "u": "http://slackbuilds.org/result/?search={{{s}}}"
   },
   {
     "d": "slackbuilds.org",
-    "s": "Slackbuilds",
+    "s": "SlackBuilds.org",
     "t": "slackbuilds",
     "u": "http://slackbuilds.org/result/?search={{{s}}}"
   },
@@ -63573,7 +63573,7 @@ export const bangs = [
   },
   {
     "d": "www.sololearn.com",
-    "s": "Sololearn",
+    "s": "Sololearn Discuss",
     "t": "slq",
     "u": "https://www.sololearn.com/Discuss?ordering=Trending&query={{{s}}}"
   },
@@ -63807,13 +63807,13 @@ export const bangs = [
   },
   {
     "d": "www.smogon.com",
-    "s": "Smogon University",
+    "s": "Smogon Dex Sun and Moon",
     "t": "smogon",
     "u": "https://www.smogon.com/dex/sm/pokemon/{{{s}}}"
   },
   {
     "d": "www.smogon.com",
-    "s": "Smogon",
+    "s": "Smogon Dex Sun and Moon",
     "t": "smogonsm",
     "u": "http://www.smogon.com/dex/sm/pokemon/{{{s}}}/"
   },
@@ -63927,7 +63927,7 @@ export const bangs = [
   },
   {
     "d": "snapcraft.io",
-    "s": "snaps for Linux",
+    "s": "Snapcraft",
     "t": "snaps",
     "u": "https://snapcraft.io/search?q={{{s}}}"
   },
@@ -64053,7 +64053,7 @@ export const bangs = [
   },
   {
     "d": "www.snopes.com",
-    "s": "snopes.com",
+    "s": "Snopes",
     "t": "snp",
     "u": "http://www.snopes.com/?s={{{s}}}"
   },
@@ -64161,7 +64161,7 @@ export const bangs = [
   },
   {
     "d": "stackoverflow.com",
-    "s": "stackoverflow.com",
+    "s": "Stack Overflow (LabWindows)",
     "t": "socvi",
     "u": "https://stackoverflow.com/search?q=[labwindows]+{{{s}}}"
   },
@@ -64185,13 +64185,13 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuckGo SafeOff",
+    "s": "DuckDuckGo Safe Off",
     "t": "soff",
     "u": "https://duckduckgo.com/?kp=-2&q={{{s}}}"
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuckGo Safe Search Off",
+    "s": "DuckDuckGo Safe Search: Off",
     "t": "s-off",
     "u": "https://duckduckgo.com/?q={{{s}}}&kp=-2"
   },
@@ -64203,7 +64203,7 @@ export const bangs = [
   },
   {
     "d": "stackoverflow.com",
-    "s": "StackOverflow",
+    "s": "Stack Overflow",
     "t": "sof",
     "u": "https://stackoverflow.com/search?q={{{s}}}"
   },
@@ -64473,7 +64473,7 @@ export const bangs = [
   },
   {
     "d": "stackoverflow.com",
-    "s": "Stack Overflow",
+    "s": "Stack Overflow (Scrapy)",
     "t": "soscrapy",
     "u": "http://stackoverflow.com/search?q={{{s}}}[scrapy]"
   },
@@ -64593,7 +64593,7 @@ export const bangs = [
   },
   {
     "d": "www.eksisozluk.com",
-    "s": "Eksi Sozluk",
+    "s": "Ekşi Sözlük",
     "t": "sozluk",
     "u": "http://www.eksisozluk.com/show.asp?t={{{s}}}"
   },
@@ -64605,7 +64605,7 @@ export const bangs = [
   },
   {
     "d": "mxtoolbox.com",
-    "s": "MXToolbox",
+    "s": "MxToolbox Blacklist Check",
     "t": "spamcheck",
     "u": "http://mxtoolbox.com/SuperTool.aspx?action=blacklist%3a{{{s}}}&run=toolpage"
   },
@@ -64767,7 +64767,7 @@ export const bangs = [
   },
   {
     "d": "mxtoolbox.com",
-    "s": "MXToolbox",
+    "s": "MxToolbox SPF Lookup",
     "t": "spf",
     "u": "http://mxtoolbox.com/SuperTool.aspx?action=spf%3a{{{s}}}&run=toolpage"
   },
@@ -65193,7 +65193,7 @@ export const bangs = [
   },
   {
     "d": "reddit.com",
-    "s": "Subreddit",
+    "s": "Reddit Subreddit",
     "t": "sreddit",
     "u": "http://reddit.com/r/{{{s}}}"
   },
@@ -65217,7 +65217,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate sr->hu",
     "t": "srhu",
     "u": "https://translate.google.com/#sr/hu/{{{s}}} "
   },
@@ -65235,19 +65235,19 @@ export const bangs = [
   },
   {
     "d": "old.reddit.com",
-    "s": "Old Reddit by Subreddit",
+    "s": "Old Reddit (subreddit)",
     "t": "srold",
     "u": "https://old.reddit.com/r/{{{s}}}/"
   },
   {
     "d": "old.reddit.com",
-    "s": "Old Reddit by Subreddit",
+    "s": "Old Reddit (subreddit)",
     "t": "sro",
     "u": "https://old.reddit.com/r/{{{s}}}/"
   },
   {
     "d": "reddit.com",
-    "s": "reddit",
+    "s": "Reddit Subreddit",
     "t": "sr",
     "u": "http://reddit.com/r/{{{s}}}"
   },
@@ -65259,7 +65259,7 @@ export const bangs = [
   },
   {
     "d": "www.reddit.com",
-    "s": "Reddit",
+    "s": "Reddit Subreddit Search",
     "t": "srs",
     "u": "https://www.reddit.com/search?q=subreddit:{{{s}}}"
   },
@@ -65307,13 +65307,13 @@ export const bangs = [
   },
   {
     "d": "www.semanticscholar.org",
-    "s": "SemanticScholar",
+    "s": "Semantic Scholar",
     "t": "ssch",
     "u": "https://www.semanticscholar.org/search?q={{{s}}}&sort=relevance&ae=false"
   },
   {
     "d": "security.stackexchange.com",
-    "s": "https://security.stackexchange.com/",
+    "s": "Information Security Stack Exchange",
     "t": "sse",
     "u": "https://security.stackexchange.com/search?q={{{s}}}"
   },
@@ -65349,7 +65349,7 @@ export const bangs = [
   },
   {
     "d": "www.ssllabs.com",
-    "s": "ssllabs",
+    "s": "SSL Labs",
     "t": "ssllabs",
     "u": "https://www.ssllabs.com/ssltest/analyze.html?d={{{s}}}"
   },
@@ -65427,7 +65427,7 @@ export const bangs = [
   },
   {
     "d": "startpage.com",
-    "s": "startpage.com",
+    "s": "Startpage",
     "t": "s",
     "u": "http://startpage.com/do/metasearch.pl?query={{{s}}}"
   },
@@ -65475,7 +65475,7 @@ export const bangs = [
   },
   {
     "d": "stackoverflow.com",
-    "s": "StackOverflow",
+    "s": "Stack Overflow",
     "t": "stackoverflow",
     "u": "http://stackoverflow.com/search?q={{{s}}}"
   },
@@ -65523,7 +65523,7 @@ export const bangs = [
   },
   {
     "d": "www.abbreviations.com",
-    "s": "Abbreviations",
+    "s": "Abbreviations.com",
     "t": "standsfor",
     "u": "http://www.abbreviations.com/{{{s}}}"
   },
@@ -65559,7 +65559,7 @@ export const bangs = [
   },
   {
     "d": "stardewvalleywiki.com",
-    "s": "Stardew Wiki",
+    "s": "Stardew Valley Wiki",
     "t": "stardew",
     "u": "http://stardewvalleywiki.com/mediawiki/index.php?search={{{s}}}"
   },
@@ -65595,7 +65595,7 @@ export const bangs = [
   },
   {
     "d": "startpage.com",
-    "s": "Startpage (images)",
+    "s": "Startpage Images",
     "t": "startpageimages",
     "u": "https://startpage.com/do/search?cat=pics&cmd=process_search&query={{{s}}}"
   },
@@ -65607,7 +65607,7 @@ export const bangs = [
   },
   {
     "d": "startpage.com",
-    "s": "StartPage (videos)",
+    "s": "Startpage Videos",
     "t": "startpagevideos",
     "u": "https://startpage.com/do/search?cat=video&cmd=process_search&query={{{s}}}"
   },
@@ -65649,7 +65649,7 @@ export const bangs = [
   },
   {
     "d": "staticice.com.au",
-    "s": "Static Ice",
+    "s": "staticICE",
     "t": "staticice",
     "u": "http://staticice.com.au/cgi-bin/search.cgi?q={{{s}}}"
   },
@@ -65829,7 +65829,7 @@ export const bangs = [
   },
   {
     "d": "www.asksteem.com",
-    "s": "Steem",
+    "s": "AskSteem",
     "t": "steem",
     "u": "https://www.asksteem.com/search?q={{{s}}}"
   },
@@ -66063,7 +66063,7 @@ export const bangs = [
   },
   {
     "d": "store.steampowered.com",
-    "s": "Steam Activate Key",
+    "s": "Steam Key Redemption",
     "t": "streg",
     "u": "https://store.steampowered.com/account/registerkey?key={{{s}}}"
   },
@@ -66183,7 +66183,7 @@ export const bangs = [
   },
   {
     "d": "userstyles.org",
-    "s": "Stylish",
+    "s": "Userstyles.org",
     "t": "stylish",
     "u": "https://userstyles.org/styles/browse?search_terms={{{s}}}"
   },
@@ -66255,19 +66255,19 @@ export const bangs = [
   },
   {
     "d": "www.reddit.com",
-    "s": "Reddit Subreddits",
+    "s": "Reddit Subreddit",
     "t": "subreddit",
     "u": "http://www.reddit.com/r/{{{s}}}"
   },
   {
     "d": "www.reddit.com",
-    "s": "Subreddit search",
+    "s": "Reddit Subreddit Search",
     "t": "subredditsearch",
     "u": "http://www.reddit.com/search?q=subreddit:{{{s}}}"
   },
   {
     "d": "www.reddit.com",
-    "s": "Reddit",
+    "s": "Reddit Subreddit",
     "t": "subr",
     "u": "http://www.reddit.com/r/{{{s}}}"
   },
@@ -66525,7 +66525,7 @@ export const bangs = [
   },
   {
     "d": "svenska.se",
-    "s": "Svenska Akademiens Ordböcker",
+    "s": "Svenska Akademiens ordböcker",
     "t": "svao",
     "u": "https://svenska.se/tre/?sok={{{s}}}"
   },
@@ -66543,7 +66543,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate",
+    "s": "Google Translate sv->de",
     "t": "svde",
     "u": "https://translate.google.com/#sv/de/{{{s}}}"
   },
@@ -66657,7 +66657,7 @@ export const bangs = [
   },
   {
     "d": "swappa.com",
-    "s": "swappa.com",
+    "s": "Swappa",
     "t": "swappa",
     "u": "https://swappa.com/search?q={{{s}}}"
   },
@@ -66687,7 +66687,7 @@ export const bangs = [
   },
   {
     "d": "sweetsearch.com",
-    "s": "SweetSearch4me",
+    "s": "SweetSearch",
     "t": "sweetsearch",
     "u": "http://sweetsearch.com/search?q={{{s}}}"
   },
@@ -66699,7 +66699,7 @@ export const bangs = [
   },
   {
     "d": "developer.apple.com",
-    "s": "Swift Standard Library",
+    "s": "Apple Developer",
     "t": "swift",
     "u": "https://developer.apple.com/search/?q={{{s}}}"
   },
@@ -66741,7 +66741,7 @@ export const bangs = [
   },
   {
     "d": "www.swoop.ge",
-    "s": "Swoop",
+    "s": "Swoop.ge discounts in Georgia",
     "t": "swoop",
     "u": "https://www.swoop.ge/search?query={{{s}}}"
   },
@@ -66771,7 +66771,7 @@ export const bangs = [
   },
   {
     "d": "www.sweetsearch.com",
-    "s": "Sweet Search",
+    "s": "SweetSearch",
     "t": "swtsearch",
     "u": "http://www.sweetsearch.com/search?q={{{s}}}"
   },
@@ -66825,7 +66825,7 @@ export const bangs = [
   },
   {
     "d": "symbolhound.com",
-    "s": "Symbol Hound",
+    "s": "SymbolHound",
     "t": "symbolhound",
     "u": "http://symbolhound.com/?q={{{s}}}"
   },
@@ -66879,7 +66879,7 @@ export const bangs = [
   },
   {
     "d": "www.crisco.unicaen.fr",
-    "s": "CRISCO – Dictionnaire des synonymes",
+    "s": "CRISCO Dictionnaire Electronique des Synonymes",
     "t": "synf",
     "u": "http://www.crisco.unicaen.fr/des/synonymes/{{{s}}}"
   },
@@ -66909,13 +66909,13 @@ export const bangs = [
   },
   {
     "d": "www.synonymer.se",
-    "s": "Synonymer",
+    "s": "Synonymer.se",
     "t": "synonymer",
     "u": "https://www.synonymer.se/sv-syn/{{{s}}}"
   },
   {
     "d": "synonymes.com",
-    "s": "Synonymes",
+    "s": "Synonymes.com",
     "t": "synonymes",
     "u": "http://synonymes.com/resultats.php?mot={{{s}}}"
   },
@@ -67017,7 +67017,7 @@ export const bangs = [
   },
   {
     "d": "search.seznam.cz",
-    "s": "seznam.cz",
+    "s": "Seznam",
     "t": "szn",
     "u": "http://search.seznam.cz/?q={{{s}}}"
   },
@@ -67083,7 +67083,7 @@ export const bangs = [
   },
   {
     "d": "taaladvies.net",
-    "s": "Taaladvies",
+    "s": "Taaladvies.net",
     "t": "taal",
     "u": "http://taaladvies.net/taal/advies/zoek.php?q={{{s}}}"
   },
@@ -67095,7 +67095,7 @@ export const bangs = [
   },
   {
     "d": "www.911tabs.com",
-    "s": "911 Tabs",
+    "s": "911Tabs",
     "t": "tab",
     "u": "http://www.911tabs.com/search.php?search={{{s}}}"
   },
@@ -67437,7 +67437,7 @@ export const bangs = [
   },
   {
     "d": "tatoeba.org",
-    "s": "Tatoebla",
+    "s": "Tatoeba",
     "t": "tatoebla",
     "u": "http://tatoeba.org/sentences/search?query={{{s}}}"
   },
@@ -67521,13 +67521,13 @@ export const bangs = [
   },
   {
     "d": "www.testberichte.de",
-    "s": "Tesberichte.de",
+    "s": "Testberichte.de",
     "t": "tbde",
     "u": "http://www.testberichte.de/d/search.php?searchstr={{{s}}}"
   },
   {
     "d": "www.bookdepository.com",
-    "s": "The Book Depository",
+    "s": "Book Depository",
     "t": "tbd",
     "u": "http://www.bookdepository.com/search?searchTerm={{{s}}}&search=Find+book"
   },
@@ -67719,7 +67719,7 @@ export const bangs = [
   },
   {
     "d": "www.teamliquid.net",
-    "s": "Teamliquid",
+    "s": "Team Liquid",
     "t": "teamliquid",
     "u": "http://www.teamliquid.net/forum/search.php?q={{{s}}}"
   },
@@ -67917,7 +67917,7 @@ export const bangs = [
   },
   {
     "d": "www.tensorflow.org",
-    "s": "Tensor Flow",
+    "s": "TensorFlow",
     "t": "teflo",
     "u": "https://www.tensorflow.org/s/results/?q={{{s}}}"
   },
@@ -68265,7 +68265,7 @@ export const bangs = [
   },
   {
     "d": "tex.stackexchange.com",
-    "s": "tex.stackexchange",
+    "s": "TeX Stack Exchange",
     "t": "texse",
     "u": "http://tex.stackexchange.com/search?q={{{s}}}"
   },
@@ -68289,7 +68289,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "Google Images",
+    "s": "DuckDuckGo Images (Textures)",
     "t": "texture",
     "u": "https://duckduckgo.com/?q={{{s}}}+texture&iax=images&ia=images"
   },
@@ -68325,7 +68325,7 @@ export const bangs = [
   },
   {
     "d": "wiki.teamfortress.com",
-    "s": "Team Fortress Official Wiki",
+    "s": "TF2 Wiki",
     "t": "tf2wiki",
     "u": "http://wiki.teamfortress.com/w/index.php?title=Special%3ASearch&search={{{s}}}&go=Go"
   },
@@ -68373,7 +68373,7 @@ export const bangs = [
   },
   {
     "d": "medical-dictionary.thefreedictionary.com",
-    "s": "The Free Dictionary (Medical Dictionary)",
+    "s": "The Free Dictionary (Medical)",
     "t": "tfdmedical",
     "u": "http://medical-dictionary.thefreedictionary.com/{{{s}}}"
   },
@@ -68421,7 +68421,7 @@ export const bangs = [
   },
   {
     "d": "www.tensorflow.org",
-    "s": "Tensor Flow",
+    "s": "TensorFlow",
     "t": "tf",
     "u": "https://www.tensorflow.org/s/results/?q={{{s}}}"
   },
@@ -68697,7 +68697,7 @@ export const bangs = [
   },
   {
     "d": "thenounproject.com",
-    "s": "thenounproject",
+    "s": "The Noun Project",
     "t": "thenoun",
     "u": "https://thenounproject.com/search/?q={{{s}}}"
   },
@@ -68727,7 +68727,7 @@ export const bangs = [
   },
   {
     "d": "www.openthesaurus.de",
-    "s": "Open Thesaurus",
+    "s": "OpenThesaurus",
     "t": "thesaurusde",
     "u": "http://www.openthesaurus.de/synonyme/{{{s}}}"
   },
@@ -68763,13 +68763,13 @@ export const bangs = [
   },
   {
     "d": "www.thestar.com",
-    "s": "The Star",
+    "s": "Toronto Star",
     "t": "thestar",
     "u": "https://www.thestar.com/search.html?q={{{s}}}"
   },
   {
     "d": "www.thesaurus.com",
-    "s": "Thesaurus",
+    "s": "Thesaurus.com",
     "t": "thes",
     "u": "https://www.thesaurus.com/browse/{{{s}}}"
   },
@@ -68781,7 +68781,7 @@ export const bangs = [
   },
   {
     "d": "www.thetvdb.com",
-    "s": "The TV db",
+    "s": "TheTVDB",
     "t": "thetvdb",
     "u": "https://www.thetvdb.com/search?q={{{s}}}&l=en"
   },
@@ -68895,7 +68895,7 @@ export const bangs = [
   },
   {
     "d": "www.thomann.de",
-    "s": "thomann.de",
+    "s": "Thomann",
     "t": "thm",
     "u": "http://www.thomann.de/de/search_dir.html?sw={{{s}}}"
   },
@@ -69165,7 +69165,7 @@ export const bangs = [
   },
   {
     "d": "time.is",
-    "s": "Time Is",
+    "s": "Time.is",
     "t": "timeis",
     "u": "https://time.is/{{{s}}}"
   },
@@ -69183,7 +69183,7 @@ export const bangs = [
   },
   {
     "d": "timerepublik.com",
-    "s": "Timerepubik",
+    "s": "Timerepublik",
     "t": "timerep",
     "u": "https://timerepublik.com/?q={{{s}}}"
   },
@@ -69309,7 +69309,7 @@ export const bangs = [
   },
   {
     "d": "tunein.com",
-    "s": "TuneIn Radio",
+    "s": "TuneIn",
     "t": "ti",
     "u": "http://tunein.com/search/?query={{{s}}}"
   },
@@ -69429,13 +69429,13 @@ export const bangs = [
   },
   {
     "d": "www.linguee.com",
-    "s": "Linguee English German",
+    "s": "Linguee en-de",
     "t": "tlenge",
     "u": "https://www.linguee.com/english-german/search?source=auto&query={{{s}}}"
   },
   {
     "d": "www.cnrtl.fr",
-    "s": "Trésor de la Langue Française informatisé",
+    "s": "Centre national de ressources textuelles et lexicales",
     "t": "tlfi",
     "u": "http://www.cnrtl.fr/definition/{{{s}}}"
   },
@@ -69495,7 +69495,7 @@ export const bangs = [
   },
   {
     "d": "wiki.teamliquid.net",
-    "s": "Team Liquid Wiki",
+    "s": "Liquipedia StarCraft II Wiki",
     "t": "tlw",
     "u": "http://wiki.teamliquid.net/starcraft2/index.php?title=Special%3ASearch&search={{{s}}}"
   },
@@ -69723,7 +69723,7 @@ export const bangs = [
   },
   {
     "d": "www.tokopedia.com",
-    "s": "www.tokopedia.com",
+    "s": "Tokopedia",
     "t": "tokopedia",
     "u": "https://www.tokopedia.com/search?q={{{s}}}"
   },
@@ -69747,7 +69747,7 @@ export const bangs = [
   },
   {
     "d": "tolkiengateway.net",
-    "s": "Tokien Gateway",
+    "s": "Tolkien Gateway",
     "t": "tolkien",
     "u": "http://tolkiengateway.net/wiki/Special:Search?search={{{s}}}"
   },
@@ -69849,7 +69849,7 @@ export const bangs = [
   },
   {
     "d": "pl.bab.la",
-    "s": "pl.bab.la",
+    "s": "bab.la en-pl",
     "t": "topl",
     "u": "https://pl.bab.la/slownik/angielski-polski/{{{s}}}"
   },
@@ -70113,7 +70113,7 @@ export const bangs = [
   },
   {
     "d": "www.trademe.co.nz",
-    "s": "TradeMe",
+    "s": "Trade Me",
     "t": "trademe",
     "u": "http://www.trademe.co.nz/Browse/SearchResults.aspx?searchString={{{s}}}"
   },
@@ -70131,7 +70131,7 @@ export const bangs = [
   },
   {
     "d": "dictionary.reverso.net",
-    "s": "Reverso",
+    "s": "Reverso French-English",
     "t": "trad",
     "u": "http://dictionary.reverso.net/french-english/{{{s}}}"
   },
@@ -70191,7 +70191,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate 2DE",
+    "s": "Google Translate to German",
     "t": "translatede",
     "u": "https://translate.google.com/#auto/de/{{{s}}}"
   },
@@ -70203,7 +70203,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate Dutch",
+    "s": "Google Translate to Dutch",
     "t": "translatenl",
     "u": "https://translate.google.com/#auto/nl/{{{s}}}"
   },
@@ -70215,7 +70215,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate Dutch",
+    "s": "Google Translate to Dutch",
     "t": "transnl",
     "u": "https://translate.google.com/#auto/nl/{{{s}}}"
   },
@@ -70239,7 +70239,7 @@ export const bangs = [
   },
   {
     "d": "www.trappersreport.com",
-    "s": "Trappers Report",
+    "s": "Trapper's Report",
     "t": "trap",
     "u": "https://www.trappersreport.com/?q={{{s}}}"
   },
@@ -70287,13 +70287,13 @@ export const bangs = [
   },
   {
     "d": "www.treccani.it",
-    "s": "treccani",
+    "s": "Treccani Vocabolario",
     "t": "treccani",
     "u": "http://www.treccani.it/vocabolario/tag/{{{s}}}"
   },
   {
     "d": "www.thesaurus.com",
-    "s": "Thesaurus at Reference.com",
+    "s": "Thesaurus.com",
     "t": "tref",
     "u": "https://www.thesaurus.com/browse/{{{s}}}"
   },
@@ -70371,7 +70371,7 @@ export const bangs = [
   },
   {
     "d": "www.tripadvisor.com",
-    "s": "Trip Advisor",
+    "s": "Tripadvisor",
     "t": "tripadvisor",
     "u": "http://www.tripadvisor.com/Search?q={{{s}}}&sub-search=Go"
   },
@@ -70431,7 +70431,7 @@ export const bangs = [
   },
   {
     "d": "translate.google.com",
-    "s": "Google Translate Dutch ",
+    "s": "Google Translate to Dutch",
     "t": "trnl",
     "u": "https://translate.google.com/#auto/nl/{{{s}}}"
   },
@@ -70671,7 +70671,7 @@ export const bangs = [
   },
   {
     "d": "truyendi.com",
-    "s": "ttruyen.com",
+    "s": "Truyendi",
     "t": "ttruyen",
     "u": "http://truyendi.com/tim-kiem-truyen.html?q={{{s}}}"
   },
@@ -70983,7 +70983,7 @@ export const bangs = [
   },
   {
     "d": "www.thetvdb.com",
-    "s": "TheTVDB",
+    "s": "TheTVDB (FR)",
     "t": "tvdbfr",
     "u": "https://www.thetvdb.com/search?q={{{s}}}&l=fr"
   },
@@ -71079,7 +71079,7 @@ export const bangs = [
   },
   {
     "d": "tvtropes.org",
-    "s": "tvtropes",
+    "s": "TV Tropes",
     "t": "tvt",
     "u": "http://tvtropes.org/pmwiki/search_result.php?q={{{s}}}"
   },
@@ -71133,7 +71133,7 @@ export const bangs = [
   },
   {
     "d": "www.twitch.tv",
-    "s": "Twitch TV",
+    "s": "Twitch.tv",
     "t": "twich",
     "u": "http://www.twitch.tv/search?query={{{s}}} "
   },
@@ -71187,19 +71187,19 @@ export const bangs = [
   },
   {
     "d": "www.twitch.tv",
-    "s": "Twitch Game",
+    "s": "Twitch game search",
     "t": "twitchg",
     "u": "https://www.twitch.tv/directory/game/{{{s}}}"
   },
   {
     "d": "player.twitch.tv",
-    "s": "Twitch.tv",
+    "s": "Twitch.tv Player",
     "t": "twitchpop",
     "u": "https://player.twitch.tv/?volume=0.5&channel={{{s}}}"
   },
   {
     "d": "www.twitch.tv",
-    "s": "Twitch.tv",
+    "s": "Twitch Channel",
     "t": "twitch",
     "u": "https://www.twitch.tv/{{{s}}}"
   },
@@ -71373,7 +71373,7 @@ export const bangs = [
   },
   {
     "d": "www.timeanddate.com",
-    "s": "timeanddate",
+    "s": "timeanddate.com",
     "t": "tz",
     "u": "http://www.timeanddate.com/worldclock/results.html?query={{{s}}}"
   },
@@ -71583,7 +71583,7 @@ export const bangs = [
   },
   {
     "d": "u.gg",
-    "s": "U.GG",
+    "s": "U.GG Champions",
     "t": "uchamp",
     "u": "https://u.gg/lol/champions/{{{s}}}"
   },
@@ -71751,7 +71751,7 @@ export const bangs = [
   },
   {
     "d": "ordbok.uib.no",
-    "s": "Bokmålsordboka og Nynorskordboka",
+    "s": "Nynorskordboka og Bokmålsordboka",
     "t": "uib",
     "u": "https://ordbok.uib.no/perl/ordbok.cgi?OPP={{{s}}}&ant_bokmaal=5&ant_nynorsk=5&begge=+&ordbok=begge"
   },
@@ -71865,7 +71865,7 @@ export const bangs = [
   },
   {
     "d": "www.parliament.uk",
-    "s": "UK Parliament",
+    "s": "UK Parliament (Official Site)",
     "t": "ukp",
     "u": "http://www.parliament.uk/search/results/?q={{{s}}}"
   },
@@ -72129,7 +72129,7 @@ export const bangs = [
   },
   {
     "d": "unicode-table.com",
-    "s": "Unicode Character Table",
+    "s": "Unicode Table",
     "t": "unic",
     "u": "https://unicode-table.com/en/search/?q={{{s}}}"
   },
@@ -72189,7 +72189,7 @@ export const bangs = [
   },
   {
     "d": "docs.unity3d.com",
-    "s": "Unity3D Scripting API",
+    "s": "Unity Documentation",
     "t": "unityapi",
     "u": "http://docs.unity3d.com/ScriptReference/30_search.html?q={{{s}}} "
   },
@@ -72207,7 +72207,7 @@ export const bangs = [
   },
   {
     "d": "docs.unity3d.com",
-    "s": "Unity Scripting Reference",
+    "s": "Unity Documentation",
     "t": "unitysr",
     "u": "http://docs.unity3d.com/ScriptReference/30_search.html?q={{{s}}}"
   },
@@ -72333,7 +72333,7 @@ export const bangs = [
   },
   {
     "d": "unsplash.com",
-    "s": "unsplash.com",
+    "s": "Unsplash",
     "t": "unsplash",
     "u": "https://unsplash.com/search?utf8=✓&keyword={{{s}}}"
   },
@@ -72381,7 +72381,7 @@ export const bangs = [
   },
   {
     "d": "unvis.it",
-    "s": "Unvisit.me",
+    "s": "unvis.it",
     "t": "unv",
     "u": "http://unvis.it/{{{s}}}"
   },
@@ -72429,7 +72429,7 @@ export const bangs = [
   },
   {
     "d": "onesearch.library.utoronto.ca",
-    "s": "University of Toronto Library Onesearch",
+    "s": "University of Toronto Libraries",
     "t": "uoft",
     "u": "https://onesearch.library.utoronto.ca/onesearch/{{{s}}}"
   },
@@ -72471,7 +72471,7 @@ export const bangs = [
   },
   {
     "d": "downforeveryoneorjustme.com",
-    "s": "DownForEveryone?",
+    "s": "Down for Everyone or Just Me",
     "t": "updown",
     "u": "http://downforeveryoneorjustme.com/{{{s}}}"
   },
@@ -72663,7 +72663,7 @@ export const bangs = [
   },
   {
     "d": "apps.ubuntu.com",
-    "s": "Ubuntu Software Center",
+    "s": "Ubuntu Apps Directory",
     "t": "usc",
     "u": "https://apps.ubuntu.com/cat/search/?q={{{s}}} "
   },
@@ -72741,7 +72741,7 @@ export const bangs = [
   },
   {
     "d": "docs.unity3d.com",
-    "s": "Unity3D Scripting Reference",
+    "s": "Unity Documentation",
     "t": "usr",
     "u": "https://docs.unity3d.com/ScriptReference/30_search.html?q={{{s}}}"
   },
@@ -72789,7 +72789,7 @@ export const bangs = [
   },
   {
     "d": "www.uptodate.com",
-    "s": "uptodate online",
+    "s": "UpToDate",
     "t": "utdol",
     "u": "https://www.uptodate.com/contents/search?search={{{s}}}"
   },
@@ -72861,7 +72861,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "Ubuntuusers",
+    "s": "Ubuntuusers.de",
     "t": "uude",
     "u": "https://duckduckgo.com/?q=site%3Aubuntuusers.de+{{{s}}}"
   },
@@ -72879,13 +72879,13 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "Ubuntu Users Wiki",
+    "s": "ubuntuusers.de Wiki",
     "t": "uuwiki",
     "u": "https://duckduckgo.com/?q=site:wiki.ubuntuusers.de+{{{s}}}"
   },
   {
     "d": "duckduckgo.com",
-    "s": "Ubuntuusers.de Wiki",
+    "s": "ubuntuusers.de Wiki",
     "t": "uuw",
     "u": "https://duckduckgo.com/?q=site:wiki.ubuntuusers.de+{{{s}}}"
   },
@@ -72903,7 +72903,7 @@ export const bangs = [
   },
   {
     "d": "search.lib.virginia.edu",
-    "s": "University of Virginia Library",
+    "s": "University of Virginia Library Catalog",
     "t": "uvalib",
     "u": "http://search.lib.virginia.edu/catalog?q={{{s}}}"
   },
@@ -72957,7 +72957,7 @@ export const bangs = [
   },
   {
     "d": "www.ssjoy.org",
-    "s": "SSJOY Uncharted waters Korean wiki",
+    "s": "UWO Joy",
     "t": "uwo",
     "u": "https://www.ssjoy.org/dho/?vid=&mid=home&act=IS&is_target=all&is_keyword={{{s}}}"
   },
@@ -72987,7 +72987,7 @@ export const bangs = [
   },
   {
     "d": "www.npo.nl",
-    "s": "Uitzendinggemist",
+    "s": "NPO",
     "t": "uzg",
     "u": "https://www.npo.nl/zoeken?term={{{s}}}"
   },
@@ -73041,7 +73041,7 @@ export const bangs = [
   },
   {
     "d": "db.vanillagaming.org",
-    "s": "Vanilla Gaming",
+    "s": "AoWoW VanillaGaming",
     "t": "vag",
     "u": "http://db.vanillagaming.org/?search={{{s}}}"
   },
@@ -73305,13 +73305,13 @@ export const bangs = [
   },
   {
     "d": "www.vandale.nl",
-    "s": "Vandale",
+    "s": "Van Dale nl-fr",
     "t": "vdnf",
     "u": "http://www.vandale.nl/opzoeken?pattern={{{s}}}&lang=nf"
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuckGo video search",
+    "s": "DuckDuckGo Videos",
     "t": "v",
     "u": "https://duckduckgo.com/?q={{{s}}}&ia=videos&iax=videos"
   },
@@ -73449,19 +73449,19 @@ export const bangs = [
   },
   {
     "d": "conjugator.reverso.net",
-    "s": "Verb-o-Matic",
+    "s": "Reverso Conjugator English",
     "t": "verbomatic",
     "u": "http://conjugator.reverso.net/conjugation-english-verb-{{{s}}}.html"
   },
   {
     "d": "www.verbs.cat",
-    "s": "Català, verbs i conjugació",
+    "s": "Verbs.cat",
     "t": "verbs",
     "u": "http://www.verbs.cat/ca/conjugacio.html?infinitive={{{s}}}"
   },
   {
     "d": "conjugator.reverso.net",
-    "s": "Verb-o-Matic",
+    "s": "Reverso Conjugator English",
     "t": "verb",
     "u": "http://conjugator.reverso.net/conjugation-english-verb-{{{s}}}.html"
   },
@@ -73509,7 +73509,7 @@ export const bangs = [
   },
   {
     "d": "www.bible.com",
-    "s": "Bible.com",
+    "s": "Bible YouVersion",
     "t": "verse",
     "u": "https://www.bible.com/search/bible?q={{{s}}}"
   },
@@ -73521,13 +73521,13 @@ export const bangs = [
   },
   {
     "d": "www.vertalen.nu",
-    "s": "Vertalen.nu",
+    "s": "Vertalen.nu en->nl",
     "t": "vertalennu",
     "u": "http://www.vertalen.nu/vertaal?vertaal={{{s}}}&van=en&naar=nl"
   },
   {
     "d": "www.vertalen.nu",
-    "s": "vertalen.nu",
+    "s": "Vertalen.nu nl->en",
     "t": "vertalen",
     "u": "http://www.vertalen.nu/vertaal?van=nl&naar=en&vertaal={{{s}}}"
   },
@@ -73581,7 +73581,7 @@ export const bangs = [
   },
   {
     "d": "google.com",
-    "s": "Google",
+    "s": "Google Verbatim",
     "t": "vg",
     "u": "https://google.com/search?hl=en&q={{{s}}}&tbs=li:1"
   },
@@ -73623,7 +73623,7 @@ export const bangs = [
   },
   {
     "d": "visualhunt.com",
-    "s": "visualhunt.com",
+    "s": "Visual Hunt",
     "t": "vhunt",
     "u": "https://visualhunt.com/search/instant/?q={{{s}}}"
   },
@@ -73683,7 +73683,7 @@ export const bangs = [
   },
   {
     "d": "la.wikipedia.org",
-    "s": "Vicipaedia",
+    "s": "Latin Wikipedia",
     "t": "vici",
     "u": "https://la.wikipedia.org/w/index.php?search={{{s}}} "
   },
@@ -73731,7 +73731,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuckGo video search",
+    "s": "DuckDuckGo Videos",
     "t": "video",
     "u": "https://duckduckgo.com/?q={{{s}}}&ia=videos&iax=videos"
   },
@@ -74091,7 +74091,7 @@ export const bangs = [
   },
   {
     "d": "www.vocabulary.com",
-    "s": "Vocabulary",
+    "s": "Vocabulary.com",
     "t": "vocabulary",
     "u": "https://www.vocabulary.com/dictionary/{{{s}}}"
   },
@@ -74139,7 +74139,7 @@ export const bangs = [
   },
   {
     "d": "eo.wikipedia.org",
-    "s": "Esperanta Vikipedio",
+    "s": "Vikipedio (Esperanto Wikipedia)",
     "t": "vo",
     "u": "https://eo.wikipedia.org/w/index.php?search={{{s}}}"
   },
@@ -74175,7 +74175,7 @@ export const bangs = [
   },
   {
     "d": "wiki.voidlinux.org",
-    "s": "Void GNU/Linux",
+    "s": "Void Linux Wiki",
     "t": "void",
     "u": "https://wiki.voidlinux.org/index.php?search={{{s}}}"
   },
@@ -74493,7 +74493,7 @@ export const bangs = [
   },
   {
     "d": "www.vajehyab.com",
-    "s": "Vajeh Yab",
+    "s": "Vajehyab",
     "t": "vy",
     "u": "https://www.vajehyab.com/?q={{{s}}}"
   },
@@ -74649,7 +74649,7 @@ export const bangs = [
   },
   {
     "d": "wallhaven.cc",
-    "s": "Wallhaven Alpha",
+    "s": "wallhaven",
     "t": "walla",
     "u": "https://wallhaven.cc/search?q={{{s}}}"
   },
@@ -74679,7 +74679,7 @@ export const bangs = [
   },
   {
     "d": "google.com",
-    "s": "Google Images",
+    "s": "Google Images (Wallpapers, Safe Off)",
     "t": "wallpaper",
     "u": "http://google.com/search?tbm=isch&imgsz=xxlarge&gbv=2&safe=off&q={{{s}}}+wallpaper&btnG=Search+Images&tbs=imgo:1"
   },
@@ -74721,7 +74721,7 @@ export const bangs = [
   },
   {
     "d": "www.wikiwand.com",
-    "s": "Wikiwand",
+    "s": "Wikiwand (SK)",
     "t": "wandsk",
     "u": "https://www.wikiwand.com/sk/{{{s}}}"
   },
@@ -74871,13 +74871,13 @@ export const bangs = [
   },
   {
     "d": "web.archive.org",
-    "s": "Internet Archive: Wayback Machine",
+    "s": "Wayback Machine",
     "t": "wayback",
     "u": "https://web.archive.org/web/*/{{{s}}}"
   },
   {
     "d": "web.archive.org",
-    "s": "Internet Wayback Machine",
+    "s": "Wayback Machine",
     "t": "waybackmachine",
     "u": "http://web.archive.org/web/*/{{{s}}}"
   },
@@ -74979,13 +74979,13 @@ export const bangs = [
   },
   {
     "d": "pt.wikipedia.org",
-    "s": "Wikipedia (BR)",
+    "s": "Wikipedia (PT)",
     "t": "w.br",
     "u": "https://pt.wikipedia.org/wiki/{{{s}}}"
   },
   {
     "d": "web.archive.org",
-    "s": "Wayback Maschine",
+    "s": "Wayback Machine (save)",
     "t": "wbs",
     "u": "https://web.archive.org/save/*/{{{s}}}"
   },
@@ -75105,7 +75105,7 @@ export const bangs = [
   },
   {
     "d": "de.wikipedia.org",
-    "s": "Wikipedia DE",
+    "s": "Wikipedia (DE)",
     "t": "w.de",
     "u": "https://de.wikipedia.org/w/index.php?search={{{s}}}"
   },
@@ -75135,7 +75135,7 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "Wordreference",
+    "s": "WordReference en->es",
     "t": "wdr",
     "u": "http://www.wordreference.com/es/translation.asp?tranword={{{s}}} "
   },
@@ -75219,7 +75219,7 @@ export const bangs = [
   },
   {
     "d": "web.archive.org",
-    "s": "Web Archive",
+    "s": "Wayback Machine",
     "t": "webarchive",
     "u": "https://web.archive.org/web/*/{{{s}}}"
   },
@@ -75249,7 +75249,7 @@ export const bangs = [
   },
   {
     "d": "www.webcomponents.org",
-    "s": "http://www.webcomponents.org",
+    "s": "webcomponents.org",
     "t": "webcomp",
     "u": "https://www.webcomponents.org/search/{{{s}}}"
   },
@@ -75387,13 +75387,13 @@ export const bangs = [
   },
   {
     "d": "www.webtoons.com",
-    "s": "https://www.webtoons.com",
+    "s": "Webtoon",
     "t": "webtoon",
     "u": "https://www.webtoons.com/search?keyword={{{s}}}"
   },
   {
     "d": "www.webtoons.com",
-    "s": "Line Webtoon",
+    "s": "Webtoon",
     "t": "webtoons",
     "u": "https://www.webtoons.com/search?keyword={{{s}}}"
   },
@@ -75447,7 +75447,7 @@ export const bangs = [
   },
   {
     "d": "duckduckgo.com",
-    "s": "DuckDuckGo",
+    "s": "DuckDuckGo Past Week",
     "t": "week",
     "u": "https://duckduckgo.com/?q={{{s}}}&df=w"
   },
@@ -75507,7 +75507,7 @@ export const bangs = [
   },
   {
     "d": "www.welklidwoord.nl",
-    "s": "welk lidwoord",
+    "s": "Welklidwoord",
     "t": "welklidwoord",
     "u": "https://www.welklidwoord.nl/{{{s}}}"
   },
@@ -75519,19 +75519,19 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "wordreference ",
+    "s": "WordReference en->fr",
     "t": "wenfr",
     "u": "http://www.wordreference.com/enfr/{{{s}}}"
   },
   {
     "d": "en.wikipedia.org",
-    "s": "Wikipedia (English)",
+    "s": "Wikipedia",
     "t": "w.en",
     "u": "http://en.wikipedia.org/wiki/Special:Search?search={{{s}}}"
   },
   {
     "d": "en.wikipedia.org",
-    "s": "Wikipedia (EN)",
+    "s": "Wikipedia",
     "t": "wen",
     "u": "https://en.wikipedia.org/wiki/Special:Search?search={{{s}}}&go=Go"
   },
@@ -75603,7 +75603,7 @@ export const bangs = [
   },
   {
     "d": "www.wetteronline.de",
-    "s": "Wetter Online",
+    "s": "WetterOnline",
     "t": "wetteronline",
     "u": "https://www.wetteronline.de/wetter/{{{s}}}"
   },
@@ -75621,7 +75621,7 @@ export const bangs = [
   },
   {
     "d": "eu.wikipedia.org",
-    "s": "Wikipedia",
+    "s": "Wikipedia (Basque)",
     "t": "weu",
     "u": "https://eu.wikipedia.org/wiki/{{{s}}}"
   },
@@ -75681,7 +75681,7 @@ export const bangs = [
   },
   {
     "d": "fr.wikipedia.org",
-    "s": "fr.wikipedia.org",
+    "s": "Wikipedia (FR)",
     "t": "wf",
     "u": "https://fr.wikipedia.org/wiki/Special:Search?search={{{s}}}&go=Go"
   },
@@ -75729,7 +75729,7 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "Wordreference",
+    "s": "WordReference fr->en",
     "t": "wfren",
     "u": "http://www.wordreference.com/fren/{{{s}}}"
   },
@@ -75783,19 +75783,19 @@ export const bangs = [
   },
   {
     "d": "de.wikipedia.org",
-    "s": "wikipedia german",
+    "s": "Wikipedia (DE)",
     "t": "wge",
     "u": "https://de.wikipedia.org/w/index.php?search={{{s}}}"
   },
   {
     "d": "gl.wikipedia.org",
-    "s": "Wikipedia en Galego",
+    "s": "Galipedia",
     "t": "wgl",
     "u": "https://gl.wikipedia.org/w/index.php?search={{{s}}}"
   },
   {
     "d": "forecast.weather.gov",
-    "s": "forecast.weather.gov",
+    "s": "National Weather Service",
     "t": "wgov",
     "u": "http://forecast.weather.gov/zipcity.php?inputstring={{{s}}} "
   },
@@ -75813,7 +75813,7 @@ export const bangs = [
   },
   {
     "d": "www.wunderground.com",
-    "s": "WunderGround",
+    "s": "Weather Underground",
     "t": "wg",
     "u": "https://www.wunderground.com/cgi-bin/findweather/getForecast?query={{{s}}}"
   },
@@ -75957,7 +75957,7 @@ export const bangs = [
   },
   {
     "d": "www.archives.nd.edu",
-    "s": "Whitaker's Words Latin",
+    "s": "Whitaker's Words",
     "t": "whitl",
     "u": "http://www.archives.nd.edu/cgi-bin/wordz.pl?keyword={{{s}}}"
   },
@@ -75969,7 +75969,7 @@ export const bangs = [
   },
   {
     "d": "forums.whirlpool.net.au",
-    "s": "http://whirlpool.net.au/",
+    "s": "Whirlpool Forums",
     "t": "whlp",
     "u": "https://forums.whirlpool.net.au/forum/?action=search&q={{{s}}}"
   },
@@ -76035,7 +76035,7 @@ export const bangs = [
   },
   {
     "d": "whosampled.com",
-    "s": "Who Sampled",
+    "s": "WhoSampled",
     "t": "whosampled",
     "u": "http://whosampled.com/search/?q={{{s}}}"
   },
@@ -76125,7 +76125,7 @@ export const bangs = [
   },
   {
     "d": "en.wiktionary.org",
-    "s": "Wictionary",
+    "s": "Wiktionary",
     "t": "wictionary",
     "u": "https://en.wiktionary.org/wiki/{{{s}}}"
   },
@@ -76161,7 +76161,7 @@ export const bangs = [
   },
   {
     "d": "www.whoishostingthis.com",
-    "s": "WhoIsHostingThis",
+    "s": "Who Is Hosting This?",
     "t": "wiht",
     "u": "http://www.whoishostingthis.com/?q={{{s}}}"
   },
@@ -76203,7 +76203,7 @@ export const bangs = [
   },
   {
     "d": "pt.wikipedia.org",
-    "s": "Wikipédia Brasil",
+    "s": "Wikipedia (PT)",
     "t": "wikibr",
     "u": "https://pt.wikipedia.org/wiki/{{{s}}}"
   },
@@ -76245,13 +76245,13 @@ export const bangs = [
   },
   {
     "d": "de.wikipedia.org",
-    "s": "Wikipedia DE",
+    "s": "Wikipedia (DE)",
     "t": "wiki.de",
     "u": "https://de.wikipedia.org/w/index.php?search={{{s}}}"
   },
   {
     "d": "de.wikipedia.org",
-    "s": "Wikipedia",
+    "s": "Wikipedia (DE)",
     "t": "wikide",
     "u": "https://de.wikipedia.org/w/index.php?search={{{s}}}"
   },
@@ -76305,7 +76305,7 @@ export const bangs = [
   },
   {
     "d": "id.wikipedia.org",
-    "s": "Wikipedia Bahasa Indonesia",
+    "s": "Wikipedia (ID)",
     "t": "wikiid",
     "u": "https://id.wikipedia.org/w/index.php?search={{{s}}} "
   },
@@ -76317,7 +76317,7 @@ export const bangs = [
   },
   {
     "d": "ko.wikipedia.org",
-    "s": "wikipedia(ko)",
+    "s": "Wikipedia (KO)",
     "t": "wikiko",
     "u": "https://ko.wikipedia.org/wiki/{{{s}}}"
   },
@@ -76365,7 +76365,7 @@ export const bangs = [
   },
   {
     "d": "nl.wikipedia.org",
-    "s": "Wikipedia Nederland",
+    "s": "Wikipedia (NL)",
     "t": "wikinl",
     "u": "https://nl.wikipedia.org/w/index.php?search={{{s}}}"
   },
@@ -76383,7 +76383,7 @@ export const bangs = [
   },
   {
     "d": "de.wikipedia.org",
-    "s": "Wikipedia Deutschland",
+    "s": "Wikipedia (DE)",
     "t": "wikipediade",
     "u": "https://de.wikipedia.org/w/index.php?search={{{s}}}"
   },
@@ -76413,7 +76413,7 @@ export const bangs = [
   },
   {
     "d": "pt.wikipedia.org",
-    "s": "Wikipédia PT",
+    "s": "Wikipedia (PT)",
     "t": "wikipt",
     "u": "https://pt.wikipedia.org/wiki/{{{s}}}"
   },
@@ -76437,13 +76437,13 @@ export const bangs = [
   },
   {
     "d": "ru.wikipedia.org",
-    "s": "ru.wikipedia.org",
+    "s": "Wikipedia (RU)",
     "t": "wikiru",
     "u": "https://ru.wikipedia.org/w/index.php?search={{{s}}}"
   },
   {
     "d": "sco.wikipedia.org",
-    "s": "Wikipedia-sco",
+    "s": "Wikipedia (Scots)",
     "t": "wikisco",
     "u": "https://sco.wikipedia.org/w/index.php?search={{{s}}}"
   },
@@ -76689,7 +76689,7 @@ export const bangs = [
   },
   {
     "d": "fr.wiktionary.org",
-    "s": "Wiktionnaire",
+    "s": "Wiktionary (Français)",
     "t": "wiktfr",
     "u": "https://fr.wiktionary.org/wiki/{{{s}}}"
   },
@@ -76713,7 +76713,7 @@ export const bangs = [
   },
   {
     "d": "it.wiktionary.org",
-    "s": "Wikizionario, il dizionario libero",
+    "s": "Wiktionary (IT)",
     "t": "wiktit",
     "u": "http://it.wiktionary.org/w/index.php?search={{{s}}}&title=Speciale%3ARicerca"
   },
@@ -77091,7 +77091,7 @@ export const bangs = [
   },
   {
     "d": "en.wiktionary.org",
-    "s": "Wiktionary English",
+    "s": "Wiktionary",
     "t": "wkten",
     "u": "https://en.wiktionary.org/wiki/{{{s}}}"
   },
@@ -77145,7 +77145,7 @@ export const bangs = [
   },
   {
     "d": "reference.wolfram.com",
-    "s": "Wolfram Mathematica Reference",
+    "s": "Mathematica",
     "t": "wlr",
     "u": "http://reference.wolfram.com/search/?q={{{s}}}"
   },
@@ -77385,7 +77385,7 @@ export const bangs = [
   },
   {
     "d": "www.wolframalpha.com",
-    "s": "Wolfram Alpha",
+    "s": "Wolfram|Alpha",
     "t": "wolf",
     "u": "https://www.wolframalpha.com/input/?i={{{s}}}"
   },
@@ -77499,7 +77499,7 @@ export const bangs = [
   },
   {
     "d": "www.wordhippo.com",
-    "s": "word hippo",
+    "s": "WordHippo",
     "t": "wordhippo",
     "u": "https://www.wordhippo.com/what-is/another-word-for/{{{s}}}.html"
   },
@@ -77535,7 +77535,7 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference",
+    "s": "WordReference en->es",
     "t": "wordreference",
     "u": "http://www.wordreference.com/es/translation.asp?tranword={{{s}}}"
   },
@@ -77571,7 +77571,7 @@ export const bangs = [
   },
   {
     "d": "www.world-art.ru",
-    "s": "World Art",
+    "s": "World-Art.ru",
     "t": "worldart",
     "u": "http://www.world-art.ru/search.php?public_search={{{s}}}&global_sector=all"
   },
@@ -77703,7 +77703,7 @@ export const bangs = [
   },
   {
     "d": "wiki.wargaming.net",
-    "s": "World of Tanks wiki",
+    "s": "Wargaming.net Wiki",
     "t": "wotwiki",
     "u": "http://wiki.wargaming.net/en/index.php?search={{{s}}}"
   },
@@ -77721,19 +77721,19 @@ export const bangs = [
   },
   {
     "d": "us.battle.net",
-    "s": "Battle.net",
+    "s": "WoW Armory (US)",
     "t": "wowarmoryus",
     "u": "http://us.battle.net/wow/en/search?q={{{s}}}"
   },
   {
     "d": "us.battle.net",
-    "s": "WOW Armory",
+    "s": "WoW Armory (US)",
     "t": "wowarmory",
     "u": "http://us.battle.net/wow/en/search?q={{{s}}}"
   },
   {
     "d": "eu.battle.net",
-    "s": "BattleNet",
+    "s": "WoW Armory (EU)",
     "t": "wowbattlenet",
     "u": "http://eu.battle.net/wow/en/search?q={{{s}}}"
   },
@@ -77745,7 +77745,7 @@ export const bangs = [
   },
   {
     "d": "classic.wowhead.com",
-    "s": "wowclassic",
+    "s": "Wowhead Classic",
     "t": "wowclassic",
     "u": "https://classic.wowhead.com/search?q={{{s}}}"
   },
@@ -77763,7 +77763,7 @@ export const bangs = [
   },
   {
     "d": "fr.wowhead.com",
-    "s": "Wowhead",
+    "s": "Wowhead (FR)",
     "t": "wowfr",
     "u": "https://fr.wowhead.com/search?q={{{s}}}"
   },
@@ -77781,7 +77781,7 @@ export const bangs = [
   },
   {
     "d": "fr.wowhead.com",
-    "s": "wowhead french",
+    "s": "Wowhead (FR)",
     "t": "wowheadfr",
     "u": "http://fr.wowhead.com/search?q={{{s}}}"
   },
@@ -77901,7 +77901,7 @@ export const bangs = [
   },
   {
     "d": "www.washingtonpost.com",
-    "s": "Washington Post",
+    "s": "The Washington Post",
     "t": "wpost",
     "u": "https://www.washingtonpost.com/search/?query={{{s}}}"
   },
@@ -77913,7 +77913,7 @@ export const bangs = [
   },
   {
     "d": "wordpress.org",
-    "s": "wordpress.org",
+    "s": "WordPress Plugin Directory",
     "t": "wpplugs",
     "u": "https://wordpress.org/plugins/search/{{{s}}}/"
   },
@@ -78009,19 +78009,19 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "Word Reference French Conjugate",
+    "s": "WordReference French Conjugator",
     "t": "wrcfr",
     "u": "http://www.wordreference.com/conj/FrVerbs.aspx?v={{{s}}}"
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference",
+    "s": "WordReference French Conjugator",
     "t": "wrc",
     "u": "http://www.wordreference.com/conj/FrVerbs.aspx?v={{{s}}}"
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference",
+    "s": "WordReference de->en",
     "t": "wrdeen",
     "u": "http://www.wordreference.com/deen/{{{s}}}"
   },
@@ -78029,17 +78029,17 @@ export const bangs = [
     "d": "www.wordreference.com",
     "s": "WordReference DE -> FR",
     "t": "wrdefr",
-    "u": "http://www.wordreference.com/frde/{{{s}}}"
+    "u": "http://www.wordreference.com/defr/{{{s}}}"
   },
   {
     "d": "www.wordreference.com",
-    "s": "Word Reference",
+    "s": "WordReference de->en",
     "t": "wrden",
     "u": "http://www.wordreference.com/deen/{{{s}}}"
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference",
+    "s": "WordReference (ES)",
     "t": "wrdes",
     "u": "http://www.wordreference.com/definicion/{{{s}}}"
   },
@@ -78057,7 +78057,7 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "Word Reference EN-IT",
+    "s": "WordReference en->it",
     "t": "wrei",
     "u": "http://www.wordreference.com/enit/{{{s}}}"
   },
@@ -78069,19 +78069,19 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference",
+    "s": "WordReference en->es",
     "t": "wrenes",
     "u": "http://www.wordreference.com/redirect/translation.aspx?w={{{s}}}&dict=enes"
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference",
+    "s": "WordReference en->fr",
     "t": "wrenfr",
     "u": "http://www.wordreference.com/enfr/{{{s}}}"
   },
   {
     "d": "www.wordreference.com",
-    "s": "wordreference english to greek translation",
+    "s": "WordReference en->gr",
     "t": "wrengr",
     "u": "http://www.wordreference.com/engr/{{{s}}}"
   },
@@ -78093,25 +78093,25 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference",
+    "s": "WordReference en->nl",
     "t": "wrennl",
     "u": "http://www.wordreference.com/ennl/{{{s}}}"
   },
   {
     "d": "www.wordreference.com",
-    "s": "Word Reference",
+    "s": "WordReference en->pl",
     "t": "wrenpl",
     "u": "http://www.wordreference.com/enpl/{{{s}}}"
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference",
+    "s": "WordReference en->pt",
     "t": "wrenpt",
     "u": "http://www.wordreference.com/enpt/{{{s}}} "
   },
   {
     "d": "www.wordreference.com",
-    "s": "Word Reference",
+    "s": "WordReference en->es",
     "t": "wrensp",
     "u": "http://www.wordreference.com/es/translation.asp?tranword={{{s}}}"
   },
@@ -78129,7 +78129,7 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference (EN)",
+    "s": "WordReference Definition",
     "t": "wren",
     "u": "https://www.wordreference.com/definition/{{{s}}}"
   },
@@ -78141,19 +78141,19 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "Word Reference",
+    "s": "WordReference Spanish Conjugator",
     "t": "wresconj",
     "u": "http://www.wordreference.com/conj/ESverbs.aspx?v={{{s}}}"
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference",
+    "s": "WordReference es->en",
     "t": "wresen",
     "u": "http://www.wordreference.com/es/en/translation.asp?spen={{{s}}}"
   },
   {
     "d": "www.wordreference.com",
-    "s": "Wordreference",
+    "s": "WordReference es->fr",
     "t": "wresfr",
     "u": "http://www.wordreference.com/esfr/{{{s}}}"
   },
@@ -78165,13 +78165,13 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference",
+    "s": "WordReference es->pt",
     "t": "wrespt",
     "u": "http://www.wordreference.com/espt/{{{s}}}"
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference.com sinónimos en español",
+    "s": "WordReference Sinónimos",
     "t": "wressin",
     "u": "http://www.wordreference.com/sinonimos/{{{s}}}"
   },
@@ -78195,7 +78195,7 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordRefrence",
+    "s": "WordReference French Conjugator",
     "t": "wrfrconj",
     "u": "http://www.wordreference.com/conj/FRverbs.aspx?v={{{s}}}"
   },
@@ -78207,13 +78207,13 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "Word Reference",
+    "s": "WordReference fr->en",
     "t": "wrfren",
     "u": "http://www.wordreference.com/fren/{{{s}}}"
   },
   {
     "d": "www.wordreference.com",
-    "s": "Wordreference",
+    "s": "WordReference fr->es",
     "t": "wrfres",
     "u": "http://www.wordreference.com/fres/{{{s}}}"
   },
@@ -78231,13 +78231,13 @@ export const bangs = [
   },
   {
     "d": "wikirhymer.com",
-    "s": "Wiki Rhymer",
+    "s": "WikiRhymer",
     "t": "wrhymer",
     "u": "http://wikirhymer.com/words/{{{s}}}"
   },
   {
     "d": "www.wordreference.com",
-    "s": "Word Reference IT-EN",
+    "s": "WordReference it->en",
     "t": "wrie",
     "u": "http://www.wordreference.com/iten/{{{s}}}"
   },
@@ -78261,7 +78261,7 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference",
+    "s": "WordReference it->en",
     "t": "writes",
     "u": "https://www.wordreference.com/iten/{{{s}}}"
   },
@@ -78279,13 +78279,13 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference (EN)",
+    "s": "WordReference Definition",
     "t": "wrn",
     "u": "https://www.wordreference.com/definition/{{{s}}}"
   },
   {
     "d": "ro.wikipedia.org",
-    "s": "wikipedia",
+    "s": "Wikipedia (RO)",
     "t": "wro",
     "u": "https://ro.wikipedia.org/w/index.php?search={{{s}}}&title=Special%3AC%C4%83utare"
   },
@@ -78297,13 +78297,13 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "Word Reference",
+    "s": "WordReference pl->en",
     "t": "wrplen",
     "u": "http://www.wordreference.com/plen/{{{s}}}"
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference",
+    "s": "WordReference pt->en",
     "t": "wrpten",
     "u": "http://www.wordreference.com/pten/{{{s}}} "
   },
@@ -78321,13 +78321,13 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "Wordreference",
+    "s": "WordReference en->es",
     "t": "wrse",
     "u": "http://www.wordreference.com/enes/{{{s}}}"
   },
   {
     "d": "www.wordreference.com",
-    "s": "Wordreference Spanish-French",
+    "s": "WordReference es->fr",
     "t": "wrsf",
     "u": "http://www.wordreference.com/esfr/{{{s}}}"
   },
@@ -78339,7 +78339,7 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference Spanish synonims",
+    "s": "WordReference Sinónimos",
     "t": "wrss",
     "u": "http://www.wordreference.com/sinonimos/{{{s}}}"
   },
@@ -78351,7 +78351,7 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference English-Spanish",
+    "s": "WordReference en->es",
     "t": "wrs",
     "u": "http://www.wordreference.com/es/translation.asp?tranword={{{s}}}"
   },
@@ -78363,7 +78363,7 @@ export const bangs = [
   },
   {
     "d": "ru.wikipedia.org",
-    "s": "Russian Wikipedia",
+    "s": "Wikipedia (RU)",
     "t": "w.ru",
     "u": "https://ru.wikipedia.org/w/index.php?search={{{s}}}"
   },
@@ -78381,7 +78381,7 @@ export const bangs = [
   },
   {
     "d": "www.wordreference.com",
-    "s": "WordReference",
+    "s": "WordReference zh->en",
     "t": "wrze",
     "u": "https://www.wordreference.com/zhen/{{{s}}}"
   },
@@ -78531,7 +78531,7 @@ export const bangs = [
   },
   {
     "d": "words.bighugelabs.com",
-    "s": "Big Huge Words Thesaurus",
+    "s": "Big Huge Thesaurus",
     "t": "wsyn",
     "u": "http://words.bighugelabs.com/{{{s}}}"
   },
@@ -78609,7 +78609,7 @@ export const bangs = [
   },
   {
     "d": "te.wikipedia.org",
-    "s": "Telugu Wikipedia (tewiki)",
+    "s": "Telugu Wikipedia",
     "t": "wte",
     "u": "https://te.wikipedia.org/w/index.php?search={{{s}}}"
   },
@@ -78627,7 +78627,7 @@ export const bangs = [
   },
   {
     "d": "fr.wiktionary.org",
-    "s": "Wiktionary french",
+    "s": "Wiktionary (Français)",
     "t": "wtfr",
     "u": "https://fr.wiktionary.org/wiki/{{{s}}} "
   },
@@ -78645,13 +78645,13 @@ export const bangs = [
   },
   {
     "d": "en.wiktionary.org",
-    "s": "Wikitionary",
+    "s": "Wiktionary",
     "t": "wtionary",
     "u": "https://en.wiktionary.org/w/index.php?search={{{s}}}&title=Special%3ASearch&go=Go"
   },
   {
     "d": "it.wiktionary.org",
-    "s": "Wiktionary",
+    "s": "Wiktionary (IT)",
     "t": "wtit",
     "u": "http://it.wiktionary.org/w/index.php?search={{{s}}}&title=Speciale%3ARicerca"
   },
@@ -78663,7 +78663,7 @@ export const bangs = [
   },
   {
     "d": "en.wiktionary.org",
-    "s": "Wiktionary",
+    "s": "Wiktionary (Latin)",
     "t": "wtla",
     "u": "https://en.wiktionary.org/wiki/{{{s}}}#Latin"
   },
@@ -78699,7 +78699,7 @@ export const bangs = [
   },
   {
     "d": "pt.wiktionary.org",
-    "s": "Wiktionary (portuguese)",
+    "s": "Wikcionário (PT)",
     "t": "wtpt",
     "u": "https://pt.wiktionary.org/wiki/{{{s}}}"
   },
@@ -78741,13 +78741,13 @@ export const bangs = [
   },
   {
     "d": "wttr.in",
-    "s": "wttr",
+    "s": "wttr.in",
     "t": "wttr.in",
     "u": "http://wttr.in/{{{s}}}"
   },
   {
     "d": "wttr.in",
-    "s": "Wttr.in",
+    "s": "wttr.in",
     "t": "wttr",
     "u": "http://wttr.in/{{{s}}}"
   },
@@ -78951,7 +78951,7 @@ export const bangs = [
   },
   {
     "d": "www.wikiwand.com",
-    "s": "Wikiwand in english",
+    "s": "Wikiwand",
     "t": "wwen",
     "u": "http://www.wikiwand.com/en/{{{s}}}"
   },
@@ -78969,7 +78969,7 @@ export const bangs = [
   },
   {
     "d": "www.wikiwand.com",
-    "s": "Wikiwand",
+    "s": "Wikiwand (FR)",
     "t": "wwfr",
     "u": "https://www.wikiwand.com/fr/{{{s}}}"
   },
@@ -79059,7 +79059,7 @@ export const bangs = [
   },
   {
     "d": "synonyme.woxikon.de",
-    "s": "Woxikon.de",
+    "s": "Woxikon",
     "t": "wxd",
     "u": "http://synonyme.woxikon.de/synonyme/{{{s}}}.php"
   },
@@ -79173,7 +79173,7 @@ export const bangs = [
   },
   {
     "d": "forum.xda-developers.com",
-    "s": "XDA Developers Forum",
+    "s": "XDA Developers",
     "t": "xdaf",
     "u": "http://forum.xda-developers.com/sitesearch.php?q={{{s}}}"
   },
@@ -79281,7 +79281,7 @@ export const bangs = [
   },
   {
     "d": "xivdb.com",
-    "s": "XIV:DB",
+    "s": "XIVDB",
     "t": "xiv",
     "u": "http://xivdb.com/?search={{{s}}}"
   },
@@ -79335,7 +79335,7 @@ export const bangs = [
   },
   {
     "d": "forum.xojo.com",
-    "s": "Xojo Forum",
+    "s": "Xojo Forums",
     "t": "xojo",
     "u": "https://forum.xojo.com/conversations/all?search={{{s}}}"
   },
@@ -79359,7 +79359,7 @@ export const bangs = [
   },
   {
     "d": "explainshell.com",
-    "s": "explainshell",
+    "s": "explainshell.com",
     "t": "xsh",
     "u": "http://explainshell.com/explain?cmd={{{s}}}"
   },
@@ -79503,7 +79503,7 @@ export const bangs = [
   },
   {
     "d": "market.yandex.ru",
-    "s": "Yandex Market",
+    "s": "Yandex.Market",
     "t": "yandexm",
     "u": "http://market.yandex.ru/search.xml?text={{{s}}}"
   },
@@ -79551,7 +79551,7 @@ export const bangs = [
   },
   {
     "d": "slovari.yandex.ru",
-    "s": "Yandex Slovari",
+    "s": "Yandex.Slovari",
     "t": "yaslovari",
     "u": "https://slovari.yandex.ru/{{{s}}}"
   },
@@ -79569,7 +79569,7 @@ export const bangs = [
   },
   {
     "d": "translate.yandex.com",
-    "s": "Yandex Translate",
+    "s": "Yandex.Translate",
     "t": "yat",
     "u": "https://translate.yandex.com/?text={{{s}}}"
   },
@@ -79641,7 +79641,7 @@ export const bangs = [
   },
   {
     "d": "www.yeastgenome.org",
-    "s": "Saccharomyces Genome Database (SGD)",
+    "s": "Saccharomyces Genome Database",
     "t": "yeast",
     "u": "http://www.yeastgenome.org/search?q={{{s}}}&is_quick=true"
   },
@@ -79827,7 +79827,7 @@ export const bangs = [
   },
   {
     "d": "search.yahoo.co.jp",
-    "s": "Yahoo Japan",
+    "s": "Yahoo! JAPAN",
     "t": "yj",
     "u": "https://search.yahoo.co.jp/search?p={{{s}}}"
   },
@@ -80103,7 +80103,7 @@ export const bangs = [
   },
   {
     "d": "www.youtube.com",
-    "s": "Youtube",
+    "s": "YouTube (uploaded today)",
     "t": "yt24",
     "u": "https://www.youtube.com/results?q={{{s}}}&sp=EgIIAg%253D%253D"
   },
@@ -80139,25 +80139,25 @@ export const bangs = [
   },
   {
     "d": "www.youtube.com",
-    "s": "YouTube",
+    "s": "YouTube (newest first)",
     "t": "ytdate",
     "u": "https://www.youtube.com/results?search_query={{{s}}}&search_sort=video_date_uploaded"
   },
   {
     "d": "www.youtube.com",
-    "s": "YouTube",
+    "s": "YouTube (uploaded today)",
     "t": "ytday",
     "u": "https://www.youtube.com/results?search_query={{{s}}}&sp=EgIIAg%253D%253D"
   },
   {
     "d": "www.youtube.com",
-    "s": "Youtube",
+    "s": "YouTube (DE)",
     "t": "ytde",
     "u": "https://www.youtube.com/results?search_query={{{s}}}&gl=DE&hl=de"
   },
   {
     "d": "www.youtube.com",
-    "s": "YouTube",
+    "s": "YouTube (video ID)",
     "t": "ytd",
     "u": "https://www.youtube.com/watch?v={{{s}}}"
   },
@@ -80205,7 +80205,7 @@ export const bangs = [
   },
   {
     "d": "www.youtube.com",
-    "s": "Youtube",
+    "s": "YouTube Playlists",
     "t": "ytlist",
     "u": "https://www.youtube.com/results?filters=playlist&lclk=playlist&search_query={{{s}}}"
   },
@@ -80295,7 +80295,7 @@ export const bangs = [
   },
   {
     "d": "www.youtube.com",
-    "s": "Youtube video",
+    "s": "YouTube (video ID)",
     "t": "ytvideo",
     "u": "https://www.youtube.com/watch?v={{{s}}}"
   },
@@ -80385,7 +80385,7 @@ export const bangs = [
   },
   {
     "d": "maps.yandex.ru",
-    "s": "Maps.Yandex",
+    "s": "Yandex Maps",
     "t": "yxmaps",
     "u": "https://maps.yandex.ru/?text={{{s}}}"
   },
@@ -80697,7 +80697,7 @@ export const bangs = [
   },
   {
     "d": "nciku.com",
-    "s": "Nciku",
+    "s": "Nciku Chinese",
     "t": "zhen",
     "u": "http://nciku.com/search/zh/{{{s}}}"
   },
@@ -80715,7 +80715,7 @@ export const bangs = [
   },
   {
     "d": "www.zerohedge.com",
-    "s": "Zero Hedge",
+    "s": "ZeroHedge",
     "t": "zh",
     "u": "https://www.zerohedge.com/search-content?search_api_fulltext={{{s}}}"
   },
@@ -80889,7 +80889,7 @@ export const bangs = [
   },
   {
     "d": "www.zalando.de",
-    "s": "www.zalando.de",
+    "s": "Zalando.de",
     "t": "z",
     "u": "https://www.zalando.de/katalog/?q={{{s}}}"
   },
