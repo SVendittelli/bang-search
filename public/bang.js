@@ -2354,6 +2354,12 @@ export const bangs = [
     "u": "https://aidenpromotions.com/blog/?s=phones {{{s}}}"
   },
   {
+    "d": "www.amazon.ie",
+    "s": "Amazon Ireland",
+    "t": "aie",
+    "u": "https://www.amazon.ie/s?k={{{s}}}"
+  },
+  {
     "d": "www.aifittings.com",
     "s": "Arlington Industries",
     "t": "aifit",
@@ -7508,6 +7514,12 @@ export const bangs = [
     "u": "http://www.biblegateway.com/passage/?search={{{s}}}"
   },
   {
+    "d": "bg3.wiki",
+    "s": "Baldur's Gate 3 Wiki",
+    "t": "bg3",
+    "u": "https://bg3.wiki/w/index.php?search={{{s}}}"
+  },
+  {
     "d": "www.bankgirot.se",
     "s": "Bankgirot - Search Bankgiro number by Company Name",
     "t": "bgc",
@@ -8552,6 +8564,12 @@ export const bangs = [
     "u": "https://rsw.me.uk/blueline/methods/search?q={{{s}}}"
   },
   {
+    "d": "bsky.app",
+    "s": "Bluesky",
+    "t": "bluesky",
+    "u": "https://bsky.app/search?q={{{s}}}"
+  },
+  {
     "d": "explore.bl.uk",
     "s": "The British Library Catalogue",
     "t": "bluk",
@@ -9570,6 +9588,12 @@ export const bangs = [
     "s": "BSI Shop",
     "t": "bsishop",
     "u": "https://shop.bsigroup.com/SearchResults/?q={{{s}}}"
+  },
+  {
+    "d": "bsky.app",
+    "s": "Bluesky",
+    "t": "bsky",
+    "u": "https://bsky.app/search?q={{{s}}}"
   },
   {
     "d": "www.signbsl.com",
@@ -11474,6 +11498,12 @@ export const bangs = [
     "u": "http://catalog.gpo.gov/F?func=find-b&find_code=WRD&request={{{s}}}"
   },
   {
+    "d": "www.chatgpt.com",
+    "s": "ChatGPT",
+    "t": "cgpt",
+    "u": "https://www.chatgpt.com/?q={{{s}}}"
+  },
+  {
     "d": "www.cgtrader.com",
     "s": "cgtrader",
     "t": "cgt",
@@ -11616,6 +11646,12 @@ export const bangs = [
     "s": "Duck.ai",
     "t": "chat",
     "u": "https://www.duckduckgo.com/?q={{{s}}}&ia=chat&bang=true "
+  },
+  {
+    "d": "www.chatgpt.com",
+    "s": "ChatGPT",
+    "t": "chatgpt",
+    "u": "https://www.chatgpt.com/?q={{{s}}}"
   },
   {
     "d": "chatters.ca",
@@ -12332,6 +12368,12 @@ export const bangs = [
     "u": "https://www.classrr.com/classroom/list?q={{{s}}}"
   },
   {
+    "d": "claude.ai",
+    "s": "Claude",
+    "t": "claude",
+    "u": "https://claude.ai/new?q={{{s}}}"
+  },
+  {
     "d": "clcnederland.com",
     "s": "CLC Nederland",
     "t": "clc",
@@ -12876,6 +12918,12 @@ export const bangs = [
     "s": "Code42",
     "t": "code42",
     "u": "https://support.code42.com/Special:Search?search={{{s}}}"
+  },
+  {
+    "d": "codeberg.org",
+    "s": "Codeberg",
+    "t": "codeberg",
+    "u": "https://codeberg.org/explore/repos?q={{{s}}}"
   },
   {
     "d": "codebottle.io",
@@ -14628,6 +14676,12 @@ export const bangs = [
     "s": "CurrClick",
     "t": "currclick",
     "u": "http://www.currclick.com/browse.php?keywords={{{s}}}"
+  },
+  {
+    "d": "www.currys.co.uk",
+    "s": "Currys",
+    "t": "currys",
+    "u": "https://www.currys.co.uk/search?q={{{s}}}"
   },
   {
     "d": "www.curseforge.com",
@@ -26168,6 +26222,12 @@ export const bangs = [
     "u": "https://gethuman.com/phone-number/search/{{{s}}}"
   },
   {
+    "d": "www.google.com",
+    "s": "Google AI Mode",
+    "t": "gai",
+    "u": "https://www.google.com/search?q={{{s}}}&udm=50"
+  },
+  {
     "d": "www.vn-gaia.com",
     "s": "Vila Nova de Gaia",
     "t": "gaia",
@@ -27188,6 +27248,12 @@ export const bangs = [
     "u": "https://packages.gentoo.org/packages/search?q={{{s}}}"
   },
   {
+    "d": "genshin-impact.fandom.com",
+    "s": "Genshin Impact Wiki",
+    "t": "genshin",
+    "u": "https://genshin-impact.fandom.com/wiki/Special:Search?query={{{s}}}"
+  },
+  {
     "d": "wiki.gentoo.org",
     "s": "Gentoo Wiki",
     "t": "gentoo",
@@ -27534,6 +27600,12 @@ export const bangs = [
     "s": "Google Guadeloupe",
     "t": "ggd",
     "u": "https://www.google.gp/?gws_rd=ssl#q= {{{s}}} "
+  },
+  {
+    "d": "gg.deals",
+    "s": "GG.deals",
+    "t": "ggdeals",
+    "u": "https://gg.deals/search/?title={{{s}}}"
   },
   {
     "d": "groups.google.com",
@@ -32738,6 +32810,12 @@ export const bangs = [
     "u": "http://www.haskell.org/haskellwiki/Special:Search/{{{s}}}"
   },
   {
+    "d": "community.home-assistant.io",
+    "s": "Home Assistant Community",
+    "t": "hass",
+    "u": "https://community.home-assistant.io/search?q={{{s}}}"
+  },
+  {
     "d": "www.trhastane.com",
     "s": "Hastane",
     "t": "hastane",
@@ -33192,6 +33270,12 @@ export const bangs = [
     "s": "Hex.pm",
     "t": "hexpm",
     "u": "https://hex.pm/packages?search={{{s}}}&sort=downloads"
+  },
+  {
+    "d": "huggingface.co",
+    "s": "Hugging Face",
+    "t": "hf",
+    "u": "https://huggingface.co/search/full-text?q={{{s}}}"
   },
   {
     "d": "www.hfqpdb.com",
@@ -34338,6 +34422,12 @@ export const bangs = [
     "s": "Huge Thinking",
     "t": "huge",
     "u": "https://hugethinking.com/?s={{{s}}}"
+  },
+  {
+    "d": "huggingface.co",
+    "s": "Hugging Face",
+    "t": "huggingface",
+    "u": "https://huggingface.co/search/full-text?q={{{s}}}"
   },
   {
     "d": "codewithhugo.com",
@@ -37430,6 +37520,12 @@ export const bangs = [
     "u": "https://www.jetbrains.com/search/?q={{{s}}}"
   },
   {
+    "d": "www.justetf.com",
+    "s": "justETF",
+    "t": "jetf",
+    "u": "https://www.justetf.com/search.html?query={{{s}}}"
+  },
+  {
     "d": "jet.com",
     "s": "Jet.com",
     "t": "jet",
@@ -38276,6 +38372,12 @@ export const bangs = [
     "u": "https://www.kafto.gr/?s={{{s}}}"
   },
   {
+    "d": "kagi.com",
+    "s": "Kagi",
+    "t": "kagi",
+    "u": "https://kagi.com/search?q={{{s}}}"
+  },
+  {
     "d": "create.kahoot.it",
     "s": "Kahoot",
     "t": "kahoot",
@@ -38784,6 +38886,12 @@ export const bangs = [
     "s": "Kingdom Hearts Wiki",
     "t": "khwiki",
     "u": "https://www.khwiki.com/index.php?title=Special%3ASearch&search={{{s}}}"
+  },
+  {
+    "d": "kick.com",
+    "s": "Kick",
+    "t": "kick",
+    "u": "https://kick.com/search?query={{{s}}}"
   },
   {
     "d": "www.kicker.de",
@@ -40584,6 +40692,12 @@ export const bangs = [
     "s": "Google Scholar - Legal Opinion Section",
     "t": "legal",
     "u": "http://scholar.google.com/scholar?hl=en&q={{{s}}}&btnG=Search&as_sdt=2%2C5&as_ylo=&as_vis=0"
+  },
+  {
+    "d": "www.legifrance.gouv.fr",
+    "s": "Légifrance",
+    "t": "legifr",
+    "u": "https://www.legifrance.gouv.fr/search?query={{{s}}}"
   },
   {
     "d": "www.legimi.pl",
@@ -45698,6 +45812,12 @@ export const bangs = [
     "u": "http://www.marketwatch.com/investing/stock/{{{s}}}"
   },
   {
+    "d": "makerworld.com",
+    "s": "MakerWorld",
+    "t": "mkw",
+    "u": "https://makerworld.com/en/search/models?keyword={{{s}}}"
+  },
+  {
     "d": "listado.mercadolibre.com.ar",
     "s": "Mercado Libre Argentina",
     "t": "mlar",
@@ -46170,6 +46290,12 @@ export const bangs = [
     "s": "Reddit Modhelp",
     "t": "modhelp",
     "u": "http://www.reddit.com/r/modhelp/search?q={{{s}}}"
+  },
+  {
+    "d": "modrinth.com",
+    "s": "Modrinth",
+    "t": "modrinth",
+    "u": "https://modrinth.com/discover/mods?q={{{s}}}"
   },
   {
     "d": "modarchive.org",
@@ -49574,6 +49700,12 @@ export const bangs = [
     "u": "http://forecast.weather.gov/zipcity.php?inputstring={{{s}}}"
   },
   {
+    "d": "noai.duckduckgo.com",
+    "s": "DuckDuckGo noAI",
+    "t": "noai",
+    "u": "https://noai.duckduckgo.com/?q={{{s}}}"
+  },
+  {
     "d": "duckduckgo.com",
     "s": "Node.js Documentation",
     "t": "nodejs",
@@ -50636,6 +50768,12 @@ export const bangs = [
     "u": "http://public.opendatasoft.com/explore/dataset/european-train-stations/?q={{{s}}}"
   },
   {
+    "d": "odysee.com",
+    "s": "Odysee",
+    "t": "odysee",
+    "u": "https://odysee.com/$/search?q={{{s}}}"
+  },
+  {
     "d": "www.oeconsortium.org",
     "s": "Open Education Consortium",
     "t": "oec",
@@ -50964,6 +51102,12 @@ export const bangs = [
     "s": "Dizionario Italiano Olivetti",
     "t": "olivetti",
     "u": "https://www.dizionario-italiano.it/dizionario-italiano.php?parola={{{s}}}"
+  },
+  {
+    "d": "ollama.com",
+    "s": "Ollama",
+    "t": "ollama",
+    "u": "https://ollama.com/search?q={{{s}}}"
   },
   {
     "d": "search.oregonlive.com",
@@ -53786,6 +53930,12 @@ export const bangs = [
     "u": "http://www.perlmonks.org/?node={{{s}}}"
   },
   {
+    "d": "www.perplexity.ai",
+    "s": "Perplexity",
+    "t": "perplexity",
+    "u": "https://www.perplexity.ai/search?q={{{s}}}"
+  },
+  {
     "d": "p3rl.org",
     "s": "p3rl.org",
     "t": "perl",
@@ -55814,6 +55964,12 @@ export const bangs = [
     "u": "http://emonitoring.poczta-polska.pl/?lang=en&numer={{{s}}}"
   },
   {
+    "d": "www.perplexity.ai",
+    "s": "Perplexity",
+    "t": "ppx",
+    "u": "https://www.perplexity.ai/search?q={{{s}}}"
+  },
+  {
     "d": "pr0gramm.com",
     "s": "Pr0gramm",
     "t": "pr0",
@@ -56046,6 +56202,12 @@ export const bangs = [
     "s": "Princeton Review",
     "t": "princetonreview",
     "u": "https://www.princetonreview.com/search-results?q={{{s}}}"
+  },
+  {
+    "d": "www.printables.com",
+    "s": "Printables",
+    "t": "printables",
+    "u": "https://www.printables.com/search/all-models?q={{{s}}}"
   },
   {
     "d": "printeera.com",
@@ -58793,7 +58955,7 @@ export const bangs = [
     "d": "www.resto.lu",
     "s": "Resto.lu",
     "t": "restolu",
-    "u": "http://www.resto.lu/fr/Luxembourg/guide.cfm?searchmode=classic&RESTOTYPE=isresto&nom={{{s}}}&idcuisine_type=&ville=&region=&idprix=ddg@pivert.org"
+    "u": "http://www.resto.lu/fr/Luxembourg/guide.cfm?searchmode=classic&RESTOTYPE=isresto&nom={{{s}}}&idcuisine_type=&ville=&region=&idprix="
   },
   {
     "d": "www.retailmenot.com",
@@ -59442,6 +59604,12 @@ export const bangs = [
     "s": "Road & Track",
     "t": "roadandtrack",
     "u": "https://www.roadandtrack.com/search/?q={{{s}}}"
+  },
+  {
+    "d": "dictionnaire.lerobert.com",
+    "s": "Le Robert",
+    "t": "robert",
+    "u": "https://dictionnaire.lerobert.com/search?q={{{s}}}"
   },
   {
     "d": "www.admin.ch",
@@ -68084,6 +68252,12 @@ export const bangs = [
     "u": "https://temp-mail.org/{{{s}}}/"
   },
   {
+    "d": "www.temu.com",
+    "s": "Temu",
+    "t": "temu",
+    "u": "https://www.temu.com/search_result.html?search_key={{{s}}}"
+  },
+  {
     "d": "www.tennisabstract.com",
     "s": "Tennis abstract",
     "t": "tena",
@@ -69128,6 +69302,12 @@ export const bangs = [
     "u": "http://opac.tib.uni-hannover.de/DB=5/LNG=DU/SID=40343eab-1/CMD?ACT=SRCHA&IKT=1016&SRT=YOP&TRM={{{s}}}"
   },
   {
+    "d": "www.tiktok.com",
+    "s": "TikTok",
+    "t": "tik",
+    "u": "https://www.tiktok.com/search?q={{{s}}}"
+  },
+  {
     "d": "www.tiketti.fi",
     "s": "Tiketti (English)",
     "t": "tikettien",
@@ -69144,6 +69324,12 @@ export const bangs = [
     "s": "Tiki",
     "t": "tiki",
     "u": "https://tiki.vn/search?q={{{s}}}"
+  },
+  {
+    "d": "www.tiktok.com",
+    "s": "TikTok",
+    "t": "tiktok",
+    "u": "https://www.tiktok.com/search?q={{{s}}}"
   },
   {
     "d": "llevatilde.es",
@@ -70326,6 +70512,12 @@ export const bangs = [
     "s": "TrendsTop",
     "t": "trendstop",
     "u": "http://trendstop.knack.be/nl/results.aspx?s1={{{s}}}"
+  },
+  {
+    "d": "www.trendyol.com",
+    "s": "Trendyol",
+    "t": "trendyol",
+    "u": "https://www.trendyol.com/sr?q={{{s}}}"
   },
   {
     "d": "trendyscooter.com",
